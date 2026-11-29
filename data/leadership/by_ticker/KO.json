@@ -1,6 +1,6 @@
 {
   "ticker": "KO",
-  "fetchedAt": "2026-11-22T15:00:14.195573Z",
+  "fetchedAt": "2026-11-29T15:08:36.132884Z",
   "people": [
     {
       "qid": "Q5398061",
@@ -14,22 +14,17 @@
         "birthPlace": "Gentofte",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eske%20Willerslev%20%28cropped%29.png",
         "occupations": [
-          "university teacher",
-          "biologist"
+          "biologist",
+          "university teacher"
         ],
         "education": [
           "University of Copenhagen"
         ],
         "employers": [
           {
-            "company": "University of Cambridge",
-            "start": "2015-10-01",
-            "end": null
-          },
-          {
-            "company": "University of Oxford",
-            "start": "2003-01-01",
-            "end": "2005-01-01"
+            "company": "University of California, Berkeley",
+            "start": "2015-01-01",
+            "end": "2015-03-01"
           },
           {
             "company": "University of Copenhagen",
@@ -37,9 +32,9 @@
             "end": null
           },
           {
-            "company": "University of California, Berkeley",
-            "start": "2015-01-01",
-            "end": "2015-03-01"
+            "company": "University of Cambridge",
+            "start": "2015-10-01",
+            "end": null
           },
           {
             "company": "University of Oxford",

@@ -1,6 +1,6 @@
 {
   "ticker": "MSFT",
-  "fetchedAt": "2026-11-22T15:00:14.202088Z",
+  "fetchedAt": "2026-11-29T15:08:36.141359Z",
   "people": [
     {
       "qid": "Q7426870",
@@ -17,9 +17,9 @@
           "manager",
           "electrotechnician",
           "chief executive officer",
+          "computer scientist",
           "entrepreneur",
-          "engineer",
-          "computer scientist"
+          "engineer"
         ],
         "education": [
           "Manipal Academy of Higher Education",
@@ -30,13 +30,13 @@
         ],
         "employers": [
           {
-            "company": "Microsoft",
-            "start": "1992-01-01",
+            "company": "Sun Microsystems",
+            "start": null,
             "end": null
           },
           {
-            "company": "Sun Microsystems",
-            "start": null,
+            "company": "Microsoft",
+            "start": "1992-01-01",
             "end": null
           }
         ],
@@ -81,8 +81,8 @@
         "birthPlace": "Sal\u00e9",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Catherine%20MacGregor%20at%20World%20Economic%20Forum%20Davos%202022.png",
         "occupations": [
-          "business executive",
-          "engineer"
+          "engineer",
+          "business executive"
         ],
         "education": [
           "\u00c9cole Centrale Paris"
@@ -110,11 +110,6 @@
         "education": [],
         "employers": [
           {
-            "company": "Procter & Gamble",
-            "start": "1994-01-01",
-            "end": "2013-01-01"
-          },
-          {
             "company": "Gap Inc.",
             "start": "2017-01-01",
             "end": "2020-06-01"
@@ -128,6 +123,11 @@
             "company": "Kraft Foods Group",
             "start": "2013-09-01",
             "end": "2015-05-01"
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": "1994-01-01",
+            "end": "2013-01-01"
           },
           {
             "company": "Dick's Sporting Goods",
@@ -166,17 +166,17 @@
         ],
         "employers": [
           {
-            "company": "PepsiCo",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "General Electric",
             "start": null,
             "end": null
           },
           {
             "company": "Merck & Co.",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "PepsiCo",
             "start": null,
             "end": null
           }
@@ -196,8 +196,8 @@
         "birthPlace": "Barrow-in-Furness",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Walmsley%20at%20The%20Francis%20Crick%20Institute%20%28cropped%29.jpg",
         "occupations": [
-          "executive",
-          "businessperson"
+          "businessperson",
+          "executive"
         ],
         "education": [
           "University of Oxford",
@@ -273,9 +273,9 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Penny%20Pritzker%20official%20portrait.jpg",
         "occupations": [
+          "entrepreneur",
           "politician",
-          "business executive",
-          "entrepreneur"
+          "business executive"
         ],
         "education": [
           "Stanford Graduate School of Business",
@@ -305,18 +305,18 @@
         "birthPlace": "Stanford",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2022%20Reid%20Hoffman%20%28cropped%29.jpg",
         "occupations": [
+          "financier",
           "consultant",
           "podcaster",
-          "financier",
           "investor",
           "businessperson",
           "entrepreneur",
           "writer"
         ],
         "education": [
-          "Stanford University",
           "The Putney School",
-          "Wolfson College"
+          "Wolfson College",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -398,9 +398,9 @@
           "manager",
           "electrotechnician",
           "chief executive officer",
+          "computer scientist",
           "entrepreneur",
-          "engineer",
-          "computer scientist"
+          "engineer"
         ],
         "education": [
           "Manipal Academy of Higher Education",
@@ -411,13 +411,13 @@
         ],
         "employers": [
           {
-            "company": "Microsoft",
-            "start": "1992-01-01",
+            "company": "Sun Microsystems",
+            "start": null,
             "end": null
           },
           {
-            "company": "Sun Microsystems",
-            "start": null,
+            "company": "Microsoft",
+            "start": "1992-01-01",
             "end": null
           }
         ],
@@ -443,25 +443,25 @@
         "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20G.%20Allen%20%28cropped%29.jpg",
         "occupations": [
-          "co-founder",
+          "film producer",
           "philanthropist",
           "art collector",
-          "record producer",
-          "programmer",
-          "investor",
-          "film producer",
+          "co-founder",
           "musician",
+          "programmer",
           "television producer",
+          "record producer",
           "inventor",
-          "entrepreneur",
-          "businessperson",
+          "investor",
           "computer scientist",
-          "composer"
+          "entrepreneur",
+          "composer",
+          "businessperson"
         ],
         "education": [
           "Washington State University",
-          "Harvard University",
-          "Lakeside School"
+          "Lakeside School",
+          "Harvard University"
         ],
         "employers": [
           {

@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-11-22T15:00:14.200005Z",
+  "fetchedAt": "2026-11-29T15:08:36.138678Z",
   "people": [
     {
       "qid": "Q36215",
@@ -15,10 +15,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
           "patron of the arts",
+          "philanthropist",
           "programmer",
+          "computer scientist",
           "entrepreneur",
-          "chief executive officer",
-          "computer scientist"
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
@@ -59,9 +60,9 @@
         "occupations": [
           "executive",
           "economist",
-          "businessperson",
           "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "North Miami Beach High School",
@@ -76,6 +77,24 @@
           }
         ],
         "positions": [
+          {
+            "title": "board member",
+            "company": null,
+            "start": "2012-01-01",
+            "end": null
+          },
+          {
+            "title": "research assistant",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": null,
+            "end": null
+          },
           {
             "title": "vice president",
             "company": null,
@@ -105,24 +124,6 @@
             "company": null,
             "start": "2008-03-01",
             "end": "2022-09-01"
-          },
-          {
-            "title": "board member",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "board member",
-            "company": null,
-            "start": "2012-01-01",
-            "end": null
-          },
-          {
-            "title": "research assistant",
-            "company": null,
-            "start": null,
-            "end": null
           }
         ]
       }
@@ -256,6 +257,11 @@
             "end": null
           },
           {
+            "company": "General Motors",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Broadcom",
             "start": "2006-03-01",
             "end": null
@@ -269,11 +275,6 @@
             "company": "Integrated Circuit Systems",
             "start": "1994-01-01",
             "end": "2005-01-01"
-          },
-          {
-            "company": "General Motors",
-            "start": null,
-            "end": null
           }
         ],
         "positions": [
@@ -393,8 +394,8 @@
         "birthPlace": "Logan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Kimmitt%2C%20official%20Treasury%20photo.jpg",
         "occupations": [
-          "diplomat",
-          "politician"
+          "politician",
+          "diplomat"
         ],
         "education": [
           "Georgetown University Law Center",
@@ -445,8 +446,8 @@
           "banker",
           "investor",
           "entrepreneur",
-          "writer",
-          "computer scientist"
+          "computer scientist",
+          "writer"
         ],
         "education": [
           "Stanford Law School",
@@ -488,15 +489,15 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
+          "blogger",
           "venture capitalist",
           "programmer",
           "software engineer",
-          "blogger",
           "investor",
-          "engineer",
+          "inventor",
           "entrepreneur",
           "computer scientist",
-          "inventor"
+          "engineer"
         ],
         "education": [
           "New Lisbon High School",
@@ -537,10 +538,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
           "patron of the arts",
+          "philanthropist",
           "programmer",
+          "computer scientist",
           "entrepreneur",
-          "chief executive officer",
-          "computer scientist"
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
@@ -582,8 +584,8 @@
           "angel investor"
         ],
         "education": [
-          "Harvard University",
-          "Harvard Graduate School of Education"
+          "Harvard Graduate School of Education",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -608,10 +610,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
           "patron of the arts",
+          "philanthropist",
           "programmer",
+          "computer scientist",
           "entrepreneur",
-          "chief executive officer",
-          "computer scientist"
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",

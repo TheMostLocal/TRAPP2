@@ -1,6 +1,6 @@
 {
   "ticker": "JPM",
-  "fetchedAt": "2026-11-22T15:00:14.194184Z",
+  "fetchedAt": "2026-11-29T15:08:36.131401Z",
   "people": [
     {
       "qid": "Q922169",
@@ -17,14 +17,24 @@
           "banker"
         ],
         "education": [
-          "Tufts University",
           "Harvard Business School",
+          "Tufts University",
           "Browning School",
           "Harvard University"
         ],
         "employers": [
           {
             "company": "Goldman Sachs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "JPMorgan Chase",
+            "start": "2004-07-01",
+            "end": null
+          },
+          {
+            "company": "Boston Consulting Group",
             "start": null,
             "end": null
           },
@@ -37,16 +47,6 @@
             "company": "American Express",
             "start": "1982-01-01",
             "end": "1985-01-01"
-          },
-          {
-            "company": "JPMorgan Chase",
-            "start": "2004-07-01",
-            "end": null
-          },
-          {
-            "company": "Boston Consulting Group",
-            "start": null,
-            "end": null
           }
         ],
         "positions": [
@@ -102,8 +102,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Michigan",
-          "Stanford University"
+          "Stanford University",
+          "University of Michigan"
         ],
         "employers": [],
         "positions": [
@@ -165,9 +165,9 @@
           "engineer"
         ],
         "education": [
+          "Indiana University",
           "Northwestern University",
-          "Rensselaer Polytechnic Institute",
-          "Indiana University"
+          "Rensselaer Polytechnic Institute"
         ],
         "employers": [
           {
@@ -289,10 +289,10 @@
           "politician"
         ],
         "education": [
-          "Case Western Reserve University",
-          "Georgetown University Law Center",
           "Emory University",
           "Georgetown University",
+          "Case Western Reserve University",
+          "Georgetown University Law Center",
           "Weatherhead School of Management"
         ],
         "employers": [],
@@ -503,14 +503,24 @@
           "banker"
         ],
         "education": [
-          "Tufts University",
           "Harvard Business School",
+          "Tufts University",
           "Browning School",
           "Harvard University"
         ],
         "employers": [
           {
             "company": "Goldman Sachs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "JPMorgan Chase",
+            "start": "2004-07-01",
+            "end": null
+          },
+          {
+            "company": "Boston Consulting Group",
             "start": null,
             "end": null
           },
@@ -523,16 +533,6 @@
             "company": "American Express",
             "start": "1982-01-01",
             "end": "1985-01-01"
-          },
-          {
-            "company": "JPMorgan Chase",
-            "start": "2004-07-01",
-            "end": null
-          },
-          {
-            "company": "Boston Consulting Group",
-            "start": null,
-            "end": null
           }
         ],
         "positions": [
@@ -557,8 +557,8 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ginni%20Rometty%20at%20the%20Fortune%20MPW%20Summit%20in%202011.jpg",
         "occupations": [
-          "entrepreneur",
           "computer scientist",
+          "entrepreneur",
           "businessperson"
         ],
         "education": [
