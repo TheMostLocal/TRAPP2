@@ -9,13 +9,13 @@
     "banker",
     "investor",
     "entrepreneur",
-    "writer",
-    "computer scientist"
+    "computer scientist",
+    "writer"
   ],
   "education": [
-    "Stanford University",
     "Stanford Law School",
-    "San Mateo High School"
+    "San Mateo High School",
+    "Stanford University"
   ],
   "employers": [
     {
@@ -39,8 +39,6 @@
     }
   ],
   "currentTickers": [
-    "META",
-    "PLTR",
-    "PLTR"
+    "META"
   ]
 }

@@ -1,15 +1,15 @@
 {
   "qid": "Q20638131",
   "name": "Andrea Goldsmith",
-  "dateOfBirth": "1964-01-01",
+  "dateOfBirth": "1964-07-04",
   "birthPlace": "California",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
   "occupations": [
-    "computer scientist",
+    "academic",
     "university teacher",
     "electrotechnician",
-    "academic",
-    "electrical engineer"
+    "electrical engineer",
+    "computer scientist"
   ],
   "education": [
     "University of California, Berkeley",

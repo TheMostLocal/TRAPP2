@@ -1,6 +1,6 @@
 {
   "ticker": "IBM",
-  "fetchedAt": "2026-11-22T15:00:14.190851Z",
+  "fetchedAt": "2026-11-29T15:08:36.127510Z",
   "people": [
     {
       "qid": "Q84053114",
@@ -10,7 +10,7 @@
       "career": {
         "qid": "Q84053114",
         "name": "Arvind Krishna",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1962-11-23",
         "birthPlace": "West Godavari district",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arvind%20Krishna%20%28born%201962%29%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
@@ -43,8 +43,8 @@
         "birthPlace": "Boston",
         "image": null,
         "occupations": [
-          "fighter pilot",
-          "businessperson"
+          "businessperson",
+          "fighter pilot"
         ],
         "education": [
           "Yale University"
@@ -89,8 +89,8 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ginni%20Rometty%20at%20the%20Fortune%20MPW%20Summit%20in%202011.jpg",
         "occupations": [
-          "entrepreneur",
           "computer scientist",
+          "entrepreneur",
           "businessperson"
         ],
         "education": [
@@ -253,9 +253,9 @@
           "military officer"
         ],
         "education": [
-          "Gateway High School",
           "United States Army Command and General Staff College",
-          "United States Naval Academy"
+          "United States Naval Academy",
+          "Gateway High School"
         ],
         "employers": [
           {
@@ -286,8 +286,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [],
         "employers": [],
@@ -337,7 +337,7 @@
       "career": {
         "qid": "Q84053114",
         "name": "Arvind Krishna",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1962-11-23",
         "birthPlace": "West Godavari district",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Arvind%20Krishna%20%28born%201962%29%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
@@ -371,8 +371,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Buberl%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
           "business manager",
-          "businessperson",
           "bank teller",
+          "businessperson",
           "chairperson of the executive board"
         ],
         "education": [
@@ -403,8 +403,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Kellogg School of Management",
@@ -506,8 +506,8 @@
         "birthPlace": "Darwin",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Liveris%2C%202013%20%28cropped%29.jpg",
         "occupations": [
-          "chemist",
-          "businessperson"
+          "businessperson",
+          "chemist"
         ],
         "education": [
           "Darwin High School",
@@ -537,8 +537,8 @@
         "birthPlace": "Kansas City",
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of California, San Diego"
@@ -616,8 +616,8 @@
         "birthPlace": "Campbell",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20J%20Watson%20Sr.jpg",
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Columbia University"

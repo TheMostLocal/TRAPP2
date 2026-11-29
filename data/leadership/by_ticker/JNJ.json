@@ -1,6 +1,6 @@
 {
   "ticker": "JNJ",
-  "fetchedAt": "2026-11-22T15:00:14.193548Z",
+  "fetchedAt": "2026-11-29T15:08:36.130573Z",
   "people": [
     {
       "qid": "Q113356474",
@@ -187,11 +187,11 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Jennifer%20Doudna%20ForMemRS%20%28cropped%29.jpg",
         "occupations": [
-          "molecular biologist",
-          "chemist",
           "university teacher",
+          "crystallographer",
+          "molecular biologist",
           "biochemist",
-          "crystallographer"
+          "chemist"
         ],
         "education": [
           "Pomona College",
@@ -199,6 +199,11 @@
           "Harvard University"
         ],
         "employers": [
+          {
+            "company": "University of California, Berkeley",
+            "start": "2002-01-01",
+            "end": null
+          },
           {
             "company": "University of California, San Francisco",
             "start": null,
@@ -213,11 +218,6 @@
             "company": "Yale University",
             "start": "1994-01-01",
             "end": "2002-01-01"
-          },
-          {
-            "company": "University of California, Berkeley",
-            "start": "2002-01-01",
-            "end": null
           }
         ],
         "positions": [
@@ -398,8 +398,8 @@
         "birthPlace": "Houston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/A%20Eugene%20Washington%2C%20MD%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
-          "business executive"
+          "business executive",
+          "university teacher"
         ],
         "education": [],
         "employers": [],
@@ -435,9 +435,9 @@
           "businessperson"
         ],
         "education": [
-          "Syracuse University",
           "Michigan State University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Syracuse University"
         ],
         "employers": [
           {
@@ -522,16 +522,16 @@
         "birthPlace": "Laxou",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hubert%20Joly%20headshot.jpg",
         "occupations": [
+          "lecturer",
           "executive",
           "business manager",
-          "lecturer",
-          "entrepreneur",
+          "chief executive officer",
           "merchant",
-          "chief executive officer"
+          "entrepreneur"
         ],
         "education": [
-          "Lyc\u00e9e Louis-le-Grand",
           "HEC Paris",
+          "Lyc\u00e9e Louis-le-Grand",
           "Paris Institute of Political Studies"
         ],
         "employers": [
@@ -579,10 +579,10 @@
           "politician"
         ],
         "education": [
-          "Case Western Reserve University",
-          "Georgetown University Law Center",
           "Emory University",
           "Georgetown University",
+          "Case Western Reserve University",
+          "Georgetown University Law Center",
           "Weatherhead School of Management"
         ],
         "employers": [],
@@ -713,10 +713,10 @@
           "physician"
         ],
         "education": [
-          "University of Texas at Austin",
-          "John F. Kennedy School of Government",
           "Harvard\u2013MIT Division of Health Sciences and Technology",
           "Austin High School",
+          "University of Texas at Austin",
+          "John F. Kennedy School of Government",
           "Massachusetts Institute of Technology",
           "Harvard University"
         ],
@@ -785,8 +785,8 @@
         "education": [
           "Columbia Business School",
           "University of Alabama",
-          "Harvard Business School",
-          "Columbia University"
+          "Columbia University",
+          "Harvard Business School"
         ],
         "employers": [
           {

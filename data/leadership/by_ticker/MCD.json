@@ -1,6 +1,6 @@
 {
   "ticker": "MCD",
-  "fetchedAt": "2026-11-22T15:00:14.198526Z",
+  "fetchedAt": "2026-11-29T15:08:36.136890Z",
   "people": [
     {
       "qid": "Q73426541",
@@ -76,17 +76,17 @@
         ],
         "employers": [
           {
-            "company": "McDonald's",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Lily-Tulip Cup Company",
             "start": null,
             "end": null
           },
           {
             "company": "Prince Castle",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "McDonald's",
             "start": null,
             "end": null
           }
