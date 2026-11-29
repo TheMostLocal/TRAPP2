@@ -2,26 +2,38 @@
   "qid": "Q305177",
   "name": "Jensen Huang",
   "dateOfBirth": "1963-02-17",
-  "birthPlace": "Tainan",
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jen-Hsun%20Huang%202025.jpg",
+  "birthPlace": "Taipei",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
   "occupations": [
     "founder",
-    "engineer",
     "manager",
     "electrical engineer",
-    "chief executive officer",
-    "businessperson",
     "entrepreneur",
+    "chief executive officer",
     "computer scientist"
   ],
   "education": [
+    "Ruamrudee International School",
     "Oneida Baptist Institute",
     "Aloha High School",
     "Oregon State University",
     "Stanford University"
   ],
   "employers": [],
-  "positions": [],
+  "positions": [
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": "2026-11-23",
+      "end": null
+    },
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": "1993-04-05",
+      "end": "2026-11-12"
+    }
+  ],
   "currentTickers": [
     "NVDA",
     "NVDA",

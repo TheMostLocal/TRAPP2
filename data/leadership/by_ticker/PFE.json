@@ -1,6 +1,6 @@
 {
   "ticker": "PFE",
-  "fetchedAt": "2026-11-22T15:00:14.207515Z",
+  "fetchedAt": "2026-11-29T15:16:01.886782Z",
   "people": [
     {
       "qid": "Q63400080",
@@ -52,10 +52,10 @@
         "birthPlace": "Boston",
         "image": null,
         "occupations": [
-          "molecular geneticist",
           "biochemist",
-          "researcher",
+          "molecular geneticist",
           "university teacher",
+          "researcher",
           "physician"
         ],
         "education": [
@@ -270,8 +270,8 @@
         "birthPlace": "East Brunswick",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Gottlieb%20official%20portrait.jpg",
         "occupations": [
-          "politician",
-          "physician"
+          "physician",
+          "politician"
         ],
         "education": [
           "Icahn School of Medicine at Mount Sinai",
@@ -279,17 +279,17 @@
         ],
         "employers": [
           {
-            "company": "Grossman School of Medicine",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "United States Food and Drug Administration",
             "start": null,
             "end": null
           },
           {
             "company": "American Enterprise Institute",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Grossman School of Medicine",
             "start": null,
             "end": null
           }
@@ -344,23 +344,23 @@
         "birthPlace": "Bucharest",
         "image": null,
         "occupations": [
-          "researcher",
-          "immunologist"
+          "immunologist",
+          "researcher"
         ],
         "education": [
           "Washington University in St. Louis",
           "Columbia University",
-          "Princeton University",
-          "Washington University School of Medicine"
+          "Washington University School of Medicine",
+          "Princeton University"
         ],
         "employers": [
           {
-            "company": "New York University",
+            "company": "University of California, San Francisco",
             "start": null,
             "end": null
           },
           {
-            "company": "University of California, San Francisco",
+            "company": "New York University",
             "start": null,
             "end": null
           }
@@ -380,8 +380,8 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "Haas School of Business",
@@ -457,8 +457,8 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Macri%20%26%20Quincey%20Davos%202018%2001%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "King Edward's School",
@@ -510,8 +510,8 @@
         "birthPlace": "Ludwigsburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Frederick%20Erhart%20%281821-1891%29%20portrait.jpg",
         "occupations": [
-          "businessperson",
-          "chemist"
+          "chemist",
+          "businessperson"
         ],
         "education": [],
         "employers": [

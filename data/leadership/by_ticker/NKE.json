@@ -1,6 +1,6 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-11-22T15:00:14.203866Z",
+  "fetchedAt": "2026-11-29T15:16:01.884537Z",
   "people": [
     {
       "qid": "Q130612644",
@@ -34,8 +34,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Oxford",
-          "The Wharton School"
+          "The Wharton School",
+          "University of Oxford"
         ],
         "employers": [],
         "positions": []
@@ -137,9 +137,10 @@
         "birthPlace": "Hillsboro",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Travis%20Knight%20%2830000495292%29.jpg",
         "occupations": [
-          "film producer",
           "film director",
+          "film producer",
           "rapper",
+          "chief executive officer",
           "animator"
         ],
         "education": [
@@ -170,13 +171,13 @@
         ],
         "employers": [
           {
-            "company": "New York University",
-            "start": "2010-01-01",
+            "company": "Stanford University",
+            "start": null,
             "end": null
           },
           {
-            "company": "Stanford University",
-            "start": null,
+            "company": "New York University",
+            "start": "2010-01-01",
             "end": null
           }
         ],
@@ -218,8 +219,8 @@
         "birthPlace": "Poughkeepsie",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Parker%20-%20World%20Economic%20Forum%202008.jpg",
         "occupations": [
-          "entrepreneur",
-          "director"
+          "director",
+          "entrepreneur"
         ],
         "education": [
           "Westhill High School",
@@ -253,9 +254,9 @@
           "writer"
         ],
         "education": [
-          "Stanford University",
           "Oregon State University",
           "University of Oregon",
+          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],
@@ -285,8 +286,8 @@
         ],
         "education": [
           "Dartmouth College",
-          "Stanford Graduate School of Business",
-          "Stanford University"
+          "Stanford University",
+          "Stanford Graduate School of Business"
         ],
         "employers": [
           {
@@ -310,8 +311,8 @@
         "birthPlace": "Mobile",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tim%20Cook%20in%20New%20York%20City%20-%202026%20%28cropped%29.jpg",
         "occupations": [
-          "manager",
           "presenter",
+          "manager",
           "chief executive officer",
           "computer scientist",
           "engineer",
@@ -364,9 +365,9 @@
           "writer"
         ],
         "education": [
-          "Stanford University",
           "Oregon State University",
           "University of Oregon",
+          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],

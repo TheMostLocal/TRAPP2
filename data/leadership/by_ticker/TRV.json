@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-11-22T15:00:14.218745Z",
+  "fetchedAt": "2026-11-29T15:16:01.891881Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -17,12 +17,12 @@
           "insurance executive",
           "business executive",
           "chief executive officer",
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
-          "The Wharton School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []

@@ -1,6 +1,6 @@
 {
   "ticker": "XOM",
-  "fetchedAt": "2026-11-22T15:00:14.225565Z",
+  "fetchedAt": "2026-11-29T15:16:01.895466Z",
   "people": [
     {
       "qid": "Q28018191",
@@ -14,8 +14,8 @@
         "birthPlace": "Wichita",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Darren%20Woods%20%28born%20c.%201965%29%20at%20WEF%20Special%20Meeting%20on%20Global%20Collaboration%2C%20Growth%20and%20Energy%20for%20Development%2C%202024.png",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Kellogg School of Management",
@@ -156,8 +156,8 @@
         "birthPlace": "Wichita",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Darren%20Woods%20%28born%20c.%201965%29%20at%20WEF%20Special%20Meeting%20on%20Global%20Collaboration%2C%20Growth%20and%20Energy%20for%20Development%2C%202024.png",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Kellogg School of Management",
@@ -198,8 +198,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
           "entrepreneur",
+          "businessperson",
           "hedge fund manager"
         ],
         "education": [
@@ -319,7 +319,7 @@
       "career": {
         "qid": "Q6490609",
         "name": "Larry Kellner",
-        "dateOfBirth": "1959-01-01",
+        "dateOfBirth": "1959-01-19",
         "birthPlace": "Sumter",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Kellner.jpg",
         "occupations": [
@@ -354,9 +354,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard University",
-          "Georgetown University",
           "Clark University",
+          "Georgetown University",
           "Harvard Business School",
           "Harvard University"
         ],
@@ -395,8 +394,8 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20C.%20Frazier.jpg",
         "occupations": [
-          "business executive",
           "businessperson",
+          "business executive",
           "lawyer"
         ],
         "education": [

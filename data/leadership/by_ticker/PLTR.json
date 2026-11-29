@@ -1,73 +1,7 @@
 {
   "ticker": "PLTR",
-  "fetchedAt": "2026-11-22T15:00:14.209233Z",
+  "fetchedAt": "2026-11-29T15:16:01.887787Z",
   "people": [
-    {
-      "qid": "Q19560940",
-      "name": "Alexander C. Karp",
-      "role_at_company": "Chief Executive Officer",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q19560940",
-        "name": "Alexander C. Karp",
-        "dateOfBirth": "1967-10-02",
-        "birthPlace": "New York City",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Karp%20attends%20AI%20Summit%20%2853302457013%29%204-5%20ratio.jpg",
-        "occupations": [
-          "philosopher",
-          "chief executive officer",
-          "merchant",
-          "jurist",
-          "entrepreneur"
-        ],
-        "education": [
-          "Goethe University Frankfurt",
-          "Haverford College",
-          "Stanford University"
-        ],
-        "employers": [
-          {
-            "company": "Palantir Technologies",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q19560940",
-      "name": "Alexander C. Karp",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q19560940",
-        "name": "Alexander C. Karp",
-        "dateOfBirth": "1967-10-02",
-        "birthPlace": "New York City",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Karp%20attends%20AI%20Summit%20%2853302457013%29%204-5%20ratio.jpg",
-        "occupations": [
-          "philosopher",
-          "chief executive officer",
-          "merchant",
-          "jurist",
-          "entrepreneur"
-        ],
-        "education": [
-          "Goethe University Frankfurt",
-          "Haverford College",
-          "Stanford University"
-        ],
-        "employers": [
-          {
-            "company": "Palantir Technologies",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
-      }
-    },
     {
       "qid": "Q16204157",
       "name": "Stephen Cohen",
@@ -105,9 +39,9 @@
           "manager",
           "banker",
           "investor",
+          "computer scientist",
           "entrepreneur",
-          "writer",
-          "computer scientist"
+          "writer"
         ],
         "education": [
           "Stanford Law School",
@@ -248,9 +182,9 @@
           "manager",
           "banker",
           "investor",
+          "computer scientist",
           "entrepreneur",
-          "writer",
-          "computer scientist"
+          "writer"
         ],
         "education": [
           "Stanford Law School",
@@ -278,39 +212,6 @@
             "end": "2022-05-25"
           }
         ]
-      }
-    },
-    {
-      "qid": "Q19560940",
-      "name": "Alexander C. Karp",
-      "role_at_company": "Founder",
-      "source_field": "founders",
-      "career": {
-        "qid": "Q19560940",
-        "name": "Alexander C. Karp",
-        "dateOfBirth": "1967-10-02",
-        "birthPlace": "New York City",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Karp%20attends%20AI%20Summit%20%2853302457013%29%204-5%20ratio.jpg",
-        "occupations": [
-          "philosopher",
-          "chief executive officer",
-          "merchant",
-          "jurist",
-          "entrepreneur"
-        ],
-        "education": [
-          "Goethe University Frankfurt",
-          "Haverford College",
-          "Stanford University"
-        ],
-        "employers": [
-          {
-            "company": "Palantir Technologies",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
       }
     }
   ]

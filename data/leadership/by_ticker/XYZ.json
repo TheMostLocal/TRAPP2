@@ -1,6 +1,6 @@
 {
   "ticker": "XYZ",
-  "fetchedAt": "2026-11-22T15:00:14.226055Z",
+  "fetchedAt": "2026-11-29T15:16:01.895766Z",
   "people": [
     {
       "qid": "Q335552",
@@ -15,17 +15,17 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Dorsey%202014.jpg",
         "occupations": [
           "blogger",
-          "computer scientist",
           "programmer",
-          "entrepreneur",
           "business executive",
           "billionaire",
+          "entrepreneur",
+          "computer scientist",
           "businessperson"
         ],
         "education": [
-          "New York University",
           "Bishop DuBourg High School",
-          "Missouri University of Science and Technology"
+          "Missouri University of Science and Technology",
+          "New York University"
         ],
         "employers": [
           {
@@ -75,17 +75,17 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jack%20Dorsey%202014.jpg",
         "occupations": [
           "blogger",
-          "computer scientist",
           "programmer",
-          "entrepreneur",
           "business executive",
           "billionaire",
+          "entrepreneur",
+          "computer scientist",
           "businessperson"
         ],
         "education": [
-          "New York University",
           "Bishop DuBourg High School",
-          "Missouri University of Science and Technology"
+          "Missouri University of Science and Technology",
+          "New York University"
         ],
         "employers": [
           {

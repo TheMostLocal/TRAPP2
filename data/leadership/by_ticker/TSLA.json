@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-11-22T15:00:14.219074Z",
+  "fetchedAt": "2026-11-29T15:16:01.892177Z",
   "people": [
     {
       "qid": "Q317521",
@@ -15,18 +15,17 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
           "philanthropist",
+          "technology entrepreneur",
           "dub actor",
           "programmer",
-          "technology entrepreneur",
           "financier",
           "investor",
           "civil servant",
           "entrepreneur",
           "engineer",
-          "civil servant"
+          "politician"
         ],
         "education": [
-          "Stanford University",
           "Smith School of Business",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
@@ -44,14 +43,14 @@
             "end": null
           },
           {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
-          {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
             "end": "2025-05-30"
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
           },
           {
             "company": "SolarCity",
@@ -71,6 +70,11 @@
           {
             "company": "Tesla",
             "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "SpaceX",
+            "start": "2002-06-01",
             "end": null
           }
         ],
@@ -126,19 +130,24 @@
         "birthPlace": "Milperra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2018-05-16-cebit-robyn-m-denholm-portrait.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
-          "Georges River College",
           "University of New South Wales",
-          "University of Sydney"
+          "University of Sydney",
+          "Georges River College"
         ],
         "employers": [
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
             "end": "1996-01-01"
+          },
+          {
+            "company": "Telstra",
+            "start": "2017-01-01",
+            "end": null
           },
           {
             "company": "Juniper Networks",
@@ -166,29 +175,12 @@
             "end": "2017-04-01"
           },
           {
-            "company": "Telstra",
-            "start": "2017-01-01",
-            "end": null
-          },
-          {
-            "company": "Telstra",
-            "start": "2017-01-01",
-            "end": null
+            "company": "Sun Microsystems",
+            "start": "1996-01-01",
+            "end": "2007-08-01"
           }
         ],
         "positions": [
-          {
-            "title": "board member",
-            "company": null,
-            "start": "2014-01-01",
-            "end": null
-          },
-          {
-            "title": "chief financial officer",
-            "company": null,
-            "start": "http://www",
-            "end": "2016-08-01"
-          },
           {
             "title": "chairperson",
             "company": null,
@@ -200,6 +192,18 @@
             "company": null,
             "start": "2017-01-01",
             "end": null
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": "2014-01-01",
+            "end": null
+          },
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "http://www",
+            "end": "2016-08-01"
           }
         ]
       }
@@ -247,8 +251,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%202012%20Fast%20500%20and%20VC%20of%20the%20Year%20Awards.jpg",
         "occupations": [
           "chief technology officer",
-          "businessperson",
-          "inventor"
+          "inventor",
+          "businessperson"
         ],
         "education": [
           "Stanford University",
@@ -286,9 +290,9 @@
           "venture capitalist"
         ],
         "education": [
-          "University of California, Los Angeles",
           "Stanford Law School",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "University of California, Los Angeles"
         ],
         "employers": [],
         "positions": [
@@ -389,19 +393,24 @@
         "birthPlace": "Milperra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2018-05-16-cebit-robyn-m-denholm-portrait.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
-          "Georges River College",
           "University of New South Wales",
-          "University of Sydney"
+          "University of Sydney",
+          "Georges River College"
         ],
         "employers": [
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
             "end": "1996-01-01"
+          },
+          {
+            "company": "Telstra",
+            "start": "2017-01-01",
+            "end": null
           },
           {
             "company": "Juniper Networks",
@@ -429,29 +438,12 @@
             "end": "2017-04-01"
           },
           {
-            "company": "Telstra",
-            "start": "2017-01-01",
-            "end": null
-          },
-          {
-            "company": "Telstra",
-            "start": "2017-01-01",
-            "end": null
+            "company": "Sun Microsystems",
+            "start": "1996-01-01",
+            "end": "2007-08-01"
           }
         ],
         "positions": [
-          {
-            "title": "board member",
-            "company": null,
-            "start": "2014-01-01",
-            "end": null
-          },
-          {
-            "title": "chief financial officer",
-            "company": null,
-            "start": "http://www",
-            "end": "2016-08-01"
-          },
           {
             "title": "chairperson",
             "company": null,
@@ -463,6 +455,18 @@
             "company": null,
             "start": "2017-01-01",
             "end": null
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": "2014-01-01",
+            "end": null
+          },
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "http://www",
+            "end": "2016-08-01"
           }
         ]
       }
@@ -521,18 +525,17 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
           "philanthropist",
+          "technology entrepreneur",
           "dub actor",
           "programmer",
-          "technology entrepreneur",
           "financier",
           "investor",
           "civil servant",
           "entrepreneur",
           "engineer",
-          "civil servant"
+          "politician"
         ],
         "education": [
-          "Stanford University",
           "Smith School of Business",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
@@ -550,14 +553,14 @@
             "end": null
           },
           {
-            "company": "The Boring Company",
-            "start": "2016-12-17",
-            "end": null
-          },
-          {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
             "end": "2025-05-30"
+          },
+          {
+            "company": "The Boring Company",
+            "start": "2016-12-17",
+            "end": null
           },
           {
             "company": "SolarCity",
@@ -577,6 +580,11 @@
           {
             "company": "Tesla",
             "start": "2004-04-23",
+            "end": null
+          },
+          {
+            "company": "SpaceX",
+            "start": "2002-06-01",
             "end": null
           }
         ],
@@ -635,8 +643,8 @@
           "aircraft pilot",
           "entrepreneur",
           "computer scientist",
-          "actor",
-          "businessperson"
+          "businessperson",
+          "actor"
         ],
         "education": [
           "University of Chicago",
@@ -695,13 +703,13 @@
         "birthPlace": "Wimbledon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Murdoch%202008-%20NRKbeta%20%28cropped%29.jpg",
         "occupations": [
-          "publisher",
           "businessperson",
-          "karateka"
+          "karateka",
+          "publisher"
         ],
         "education": [
-          "Horace Mann School",
-          "Harvard University"
+          "Harvard University",
+          "Horace Mann School"
         ],
         "employers": [],
         "positions": [

@@ -1,6 +1,6 @@
 {
   "ticker": "SHW",
-  "fetchedAt": "2026-11-22T15:00:14.213466Z",
+  "fetchedAt": "2026-11-29T15:16:01.889595Z",
   "people": [
     {
       "qid": "Q99694465",
@@ -15,9 +15,9 @@
         "image": null,
         "occupations": [
           "graphic artist",
-          "photographer",
+          "graphic designer",
           "painter",
-          "graphic designer"
+          "photographer"
         ],
         "education": [],
         "employers": [],

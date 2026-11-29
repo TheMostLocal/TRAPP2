@@ -1,6 +1,6 @@
 {
   "ticker": "SHOP",
-  "fetchedAt": "2026-11-22T15:00:14.213289Z",
+  "fetchedAt": "2026-11-29T15:16:01.889527Z",
   "people": [
     {
       "qid": "Q20684647",
@@ -20,12 +20,12 @@
         "education": [],
         "employers": [
           {
-            "company": "Amazon",
+            "company": "Shopify",
             "start": null,
             "end": null
           },
           {
-            "company": "Shopify",
+            "company": "Amazon",
             "start": null,
             "end": null
           }

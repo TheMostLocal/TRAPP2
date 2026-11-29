@@ -1,6 +1,6 @@
 {
   "ticker": "WBD",
-  "fetchedAt": "2026-11-22T15:00:14.223417Z",
+  "fetchedAt": "2026-11-29T15:16:01.894339Z",
   "people": [
     {
       "qid": "Q4377226",
@@ -12,7 +12,7 @@
         "name": "David Zaslav",
         "dateOfBirth": "1960-01-15",
         "birthPlace": "Rockland County",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Zaslav%20LQ%202026.jpg",
+        "image": null,
         "occupations": [
           "chief executive officer"
         ],
