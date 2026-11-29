@@ -1,6 +1,6 @@
 {
   "ticker": "GM",
-  "fetchedAt": "2026-11-22T15:00:14.187736Z",
+  "fetchedAt": "2026-11-29T15:19:36.192160Z",
   "people": [
     {
       "qid": "Q6779013",
@@ -313,8 +313,8 @@
         ],
         "education": [
           "University of Toronto",
-          "Harvard Business School",
           "University of California, Berkeley",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -490,17 +490,22 @@
         "birthPlace": "Flatbush",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dwenig.jpg",
         "occupations": [
-          "chief executive officer",
           "board member",
+          "lawyer",
           "business executive",
-          "businessperson",
-          "lawyer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Union College",
           "Columbia Law School"
         ],
         "employers": [
+          {
+            "company": "Thomson Reuters",
+            "start": "2008-01-01",
+            "end": "2011-01-01"
+          },
           {
             "company": "Reuters",
             "start": "2003-01-01",
@@ -515,11 +520,6 @@
             "company": "eBay",
             "start": "2011-01-01",
             "end": "2019-01-01"
-          },
-          {
-            "company": "Thomson Reuters",
-            "start": "2008-01-01",
-            "end": "2011-01-01"
           }
         ],
         "positions": []
@@ -560,9 +560,9 @@
         "birthPlace": "Cold Spring Harbor",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Meg%20Whitman%2C%20U.S.%20Ambassador.jpg",
         "occupations": [
+          "entrepreneur",
           "politician",
-          "business executive",
-          "entrepreneur"
+          "business executive"
         ],
         "education": [
           "Cold Spring Harbor Jr./Sr. High School",
@@ -581,6 +581,11 @@
             "end": null
           },
           {
+            "company": "Procter & Gamble",
+            "start": "1979-01-01",
+            "end": null
+          },
+          {
             "company": "Hewlett-Packard",
             "start": null,
             "end": null
@@ -596,11 +601,6 @@
             "end": null
           },
           {
-            "company": "Procter & Gamble",
-            "start": "1979-01-01",
-            "end": null
-          },
-          {
             "company": "eBay",
             "start": "1998-01-01",
             "end": "2008-01-01"
@@ -608,16 +608,6 @@
           {
             "company": "The Walt Disney Company",
             "start": null,
-            "end": null
-          },
-          {
-            "company": "Quibi",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Procter & Gamble",
-            "start": "1979-01-01",
             "end": null
           }
         ],

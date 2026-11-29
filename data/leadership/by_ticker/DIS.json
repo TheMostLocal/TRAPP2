@@ -1,6 +1,6 @@
 {
   "ticker": "DIS",
-  "fetchedAt": "2026-11-22T15:00:14.180936Z",
+  "fetchedAt": "2026-11-29T15:19:36.186234Z",
   "people": [
     {
       "qid": "Q86408516",
@@ -18,10 +18,10 @@
           "businessperson"
         ],
         "education": [
-          "Eli Broad College of Business",
-          "Clark High School",
           "Indiana University Bloomington",
-          "Michigan State University"
+          "Michigan State University",
+          "Eli Broad College of Business",
+          "Clark High School"
         ],
         "employers": [
           {
@@ -55,7 +55,7 @@
         "qid": "Q69598904",
         "name": "Josh D'Amaro",
         "dateOfBirth": "1971-02-10",
-        "birthPlace": "Medford",
+        "birthPlace": "Medfield",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Josh%20D%27Amaro%20Warrior%20Games%202022%20%28cropped%29.jpg",
         "occupations": [
           "chief executive officer",
@@ -102,12 +102,12 @@
         "qid": "Q727953",
         "name": "Michael Eisner",
         "dateOfBirth": "1942-03-07",
-        "birthPlace": "New York City",
+        "birthPlace": "Mount Kisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MichaelEisnerOct10.jpg",
         "occupations": [
           "chief executive officer",
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Lawrenceville School",
@@ -174,11 +174,6 @@
         ],
         "employers": [
           {
-            "company": "American Broadcasting Company",
-            "start": "1974-01-01",
-            "end": "1999-02-25"
-          },
-          {
             "company": "The Walt Disney Company",
             "start": "2022-11-20",
             "end": "2026-12-31"
@@ -187,6 +182,11 @@
             "company": "The Walt Disney Company",
             "start": "1996-01-01",
             "end": "2021-12-31"
+          },
+          {
+            "company": "American Broadcasting Company",
+            "start": "1974-01-01",
+            "end": "1999-02-25"
           }
         ],
         "positions": [
@@ -231,7 +231,7 @@
       "career": {
         "qid": "Q535362",
         "name": "Susan Arnold",
-        "dateOfBirth": "1954-01-01",
+        "dateOfBirth": "1954-03-08",
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
@@ -291,7 +291,7 @@
       "career": {
         "qid": "Q535362",
         "name": "Susan Arnold",
-        "dateOfBirth": "1954-01-01",
+        "dateOfBirth": "1954-03-08",
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
@@ -331,10 +331,10 @@
           "banker"
         ],
         "education": [
-          "University of Pennsylvania Carey Law School",
-          "The Wharton School",
           "Harvard Law School",
-          "Brookline High School"
+          "Brookline High School",
+          "University of Pennsylvania Carey Law School",
+          "The Wharton School"
         ],
         "employers": [
           {
@@ -404,10 +404,10 @@
           "businessperson"
         ],
         "education": [
-          "Eli Broad College of Business",
-          "Clark High School",
           "Indiana University Bloomington",
-          "Michigan State University"
+          "Michigan State University",
+          "Eli Broad College of Business",
+          "Clark High School"
         ],
         "employers": [
           {
@@ -472,18 +472,12 @@
           "Princeton School of Public and International Affairs",
           "St Antony's College",
           "Harvard Law School",
-          "The Branson School",
           "University of Oxford",
+          "The Branson School",
           "Princeton University"
         ],
         "employers": [],
         "positions": [
-          {
-            "title": "United States Trade Representative",
-            "company": null,
-            "start": "2013-06-21",
-            "end": "2017-01-20"
-          },
           {
             "title": "Deputy National Security Advisor",
             "company": null,
@@ -618,8 +612,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Indiana University",

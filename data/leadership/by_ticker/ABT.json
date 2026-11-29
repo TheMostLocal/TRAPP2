@@ -1,6 +1,6 @@
 {
   "ticker": "ABT",
-  "fetchedAt": "2026-11-22T15:00:14.164469Z",
+  "fetchedAt": "2026-11-29T15:19:36.170510Z",
   "people": [
     {
       "qid": "Q95569597",
@@ -332,9 +332,9 @@
           "business executive"
         ],
         "education": [
-          "University of Southern California",
           "University of Wisconsin\u2013Stevens Point",
-          "University of Minnesota"
+          "University of Minnesota",
+          "University of Southern California"
         ],
         "employers": [
           {
@@ -385,11 +385,11 @@
           "military officer"
         ],
         "education": [
+          "National Defense University",
+          "Virginia Military Institute",
           "Syracuse University",
           "George Washington University",
           "Air University",
-          "National Defense University",
-          "Virginia Military Institute",
           "Hampton High School",
           "Embry\u2013Riddle Aeronautical University"
         ],
@@ -458,12 +458,12 @@
             "end": null
           },
           {
-            "company": "New York University",
+            "company": "University of Chicago",
             "start": null,
             "end": null
           },
           {
-            "company": "University of Chicago",
+            "company": "New York University",
             "start": null,
             "end": null
           }

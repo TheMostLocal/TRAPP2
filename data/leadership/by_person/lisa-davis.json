@@ -8,8 +8,8 @@
     "manager"
   ],
   "education": [
-    "University of California, Berkeley",
-    "University of California, Berkeley College of Engineering"
+    "University of California, Berkeley College of Engineering",
+    "University of California, Berkeley"
   ],
   "employers": [
     {
@@ -27,7 +27,6 @@
     }
   ],
   "currentTickers": [
-    "APD",
-    "PSX"
+    "APD"
   ]
 }

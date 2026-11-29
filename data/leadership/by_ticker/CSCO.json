@@ -1,6 +1,6 @@
 {
   "ticker": "CSCO",
-  "fetchedAt": "2026-11-22T15:00:14.178047Z",
+  "fetchedAt": "2026-11-29T15:19:36.183524Z",
   "people": [
     {
       "qid": "Q21041473",
@@ -45,7 +45,7 @@
       "career": {
         "qid": "Q6249428",
         "name": "John Morgridge",
-        "dateOfBirth": "1933-01-01",
+        "dateOfBirth": "1933-07-23",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -56,9 +56,7 @@
           "Stanford University",
           "Wisconsin School of Business",
           "Wauwatosa East High School",
-          "Stanford Graduate School of Business",
-          "University of Wisconsin\u2013Madison",
-          "Stanford University"
+          "Stanford Graduate School of Business"
         ],
         "employers": [
           {
@@ -102,8 +100,8 @@
         "birthPlace": "Cleveland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20T.%20Chambers%20World%20Economic%20Forum%202013.jpg",
         "occupations": [
-          "computer scientist",
-          "entrepreneur"
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
           "Indiana University",
@@ -402,7 +400,7 @@
       "career": {
         "qid": "Q6712901",
         "name": "M. Michele Burns",
-        "dateOfBirth": "1958-01-01",
+        "dateOfBirth": "1958-02-01",
         "birthPlace": "Georgia",
         "image": null,
         "occupations": [
@@ -488,14 +486,14 @@
         ],
         "employers": [
           {
-            "company": "Duke University",
-            "start": "1999-01-01",
-            "end": "2007-01-01"
-          },
-          {
             "company": "University of Colorado Boulder",
             "start": "1985-01-01",
             "end": "1999-01-01"
+          },
+          {
+            "company": "Duke University",
+            "start": "1999-01-01",
+            "end": "2007-01-01"
           }
         ],
         "positions": []

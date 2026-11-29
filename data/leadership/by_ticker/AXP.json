@@ -1,6 +1,6 @@
 {
   "ticker": "AXP",
-  "fetchedAt": "2026-11-22T15:00:14.170419Z",
+  "fetchedAt": "2026-11-29T15:19:36.176741Z",
   "people": [
     {
       "qid": "Q52272598",
@@ -39,8 +39,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Dartmouth College",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [],
@@ -55,7 +55,7 @@
       "career": {
         "qid": "Q5081643",
         "name": "Charles Phillips",
-        "dateOfBirth": "1959-01-01",
+        "dateOfBirth": "1959-06-01",
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Phillips%20makes%20the%20introductions.jpg",
         "occupations": [
@@ -83,8 +83,8 @@
         "birthPlace": "Cedar City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Leavitt.jpg",
         "occupations": [
-          "blogger",
           "elector",
+          "blogger",
           "public figure",
           "governor",
           "economist",
@@ -129,8 +129,8 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlene%20Barshefsky%20official%20portrait.jpg",
         "occupations": [
-          "politician",
           "diplomat",
+          "politician",
           "businessperson",
           "lawyer"
         ],
@@ -154,8 +154,8 @@
         "birthPlace": "Fribourg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Vasella%20World%20Economic%20Forum%202013.jpg",
         "occupations": [
-          "physician",
-          "businessperson"
+          "businessperson",
+          "physician"
         ],
         "education": [
           "University of Bern",
@@ -202,9 +202,9 @@
           "businessperson"
         ],
         "education": [
+          "Stanford Law School",
           "Vassar College",
-          "The Wharton School",
-          "Stanford Law School"
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []
@@ -312,9 +312,9 @@
         "education": [
           "Lafayette College",
           "King's College",
-          "University of Pennsylvania",
           "University of Pennsylvania Carey Law School",
-          "Strath Haven High School"
+          "Strath Haven High School",
+          "University of Pennsylvania"
         ],
         "employers": [
           {
@@ -370,9 +370,9 @@
         "occupations": [
           "film producer",
           "financier",
+          "businessperson",
           "television producer",
-          "entrepreneur",
-          "businessperson"
+          "entrepreneur"
         ],
         "education": [
           "University of California, Berkeley"

@@ -14,16 +14,6 @@
   ],
   "employers": [
     {
-      "company": "Tiffany & Co.",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "CVS Health",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "Goldman Sachs",
       "start": null,
       "end": null
@@ -34,12 +24,28 @@
       "end": "2020-03-13"
     },
     {
+      "company": "Tiffany & Co.",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "CVS Health",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "CVS Pharmacy",
       "start": "1992-01-01",
       "end": "2018-01-01"
     }
   ],
   "positions": [
+    {
+      "title": "Governor of Rhode Island",
+      "company": null,
+      "start": "2027-01-05",
+      "end": null
+    },
     {
       "title": "president",
       "company": null,

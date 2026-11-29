@@ -1,6 +1,6 @@
 {
   "ticker": "AIG",
-  "fetchedAt": "2026-11-22T15:00:14.166431Z",
+  "fetchedAt": "2026-11-29T15:19:36.172899Z",
   "people": [
     {
       "qid": "Q20687650",
@@ -130,12 +130,12 @@
       "career": {
         "qid": "Q28873722",
         "name": "Terri Vaughan",
-        "dateOfBirth": "1956-01-01",
+        "dateOfBirth": "1956-06-12",
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "economist",
-          "university teacher"
+          "university teacher",
+          "economist"
         ],
         "education": [],
         "employers": [

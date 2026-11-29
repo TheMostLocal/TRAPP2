@@ -1,6 +1,6 @@
 {
   "ticker": "APD",
-  "fetchedAt": "2026-11-22T15:00:14.168965Z",
+  "fetchedAt": "2026-11-29T15:19:36.175496Z",
   "people": [
     {
       "qid": "Q125491129",
@@ -114,8 +114,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "engineer",
-          "business executive"
+          "business executive",
+          "engineer"
         ],
         "education": [],
         "employers": [
@@ -298,8 +298,8 @@
           "manager"
         ],
         "education": [
-          "University of California, Berkeley",
-          "University of California, Berkeley College of Engineering"
+          "University of California, Berkeley College of Engineering",
+          "University of California, Berkeley"
         ],
         "employers": [
           {

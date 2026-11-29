@@ -3,28 +3,33 @@
   "name": "Steve Wozniak",
   "dateOfBirth": "1950-08-11",
   "birthPlace": "San Jose",
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak%20%2836958698654%29%20%28cropped%29.jpg",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak.jpg",
   "occupations": [
-    "teacher",
-    "actor",
-    "businessperson",
-    "computer scientist",
     "programmer",
-    "engineer",
     "electronics technician",
+    "inventor",
     "entrepreneur",
-    "inventor"
+    "engineer",
+    "computer scientist",
+    "businessperson",
+    "teacher",
+    "actor"
   ],
   "education": [
+    "University of Colorado",
+    "De Anza College",
     "University of Colorado Boulder",
     "Homestead High School",
-    "University of California, Berkeley",
-    "University of Colorado",
-    "De Anza College"
+    "University of California, Berkeley"
   ],
   "employers": [
     {
-      "company": "Apple Inc.",
+      "company": "Hewlett-Packard",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "University of Technology Sydney",
       "start": null,
       "end": null
     },
@@ -34,12 +39,7 @@
       "end": null
     },
     {
-      "company": "Hewlett-Packard",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "University of Technology Sydney",
+      "company": "Apple Inc.",
       "start": null,
       "end": null
     }

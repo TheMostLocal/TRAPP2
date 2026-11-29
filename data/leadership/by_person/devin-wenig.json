@@ -5,17 +5,22 @@
   "birthPlace": "Flatbush",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dwenig.jpg",
   "occupations": [
-    "chief executive officer",
     "board member",
+    "lawyer",
     "business executive",
-    "businessperson",
-    "lawyer"
+    "chief executive officer",
+    "businessperson"
   ],
   "education": [
     "Union College",
     "Columbia Law School"
   ],
   "employers": [
+    {
+      "company": "Thomson Reuters",
+      "start": "2008-01-01",
+      "end": "2011-01-01"
+    },
     {
       "company": "Reuters",
       "start": "2003-01-01",
@@ -30,11 +35,6 @@
       "company": "eBay",
       "start": "2011-01-01",
       "end": "2019-01-01"
-    },
-    {
-      "company": "Thomson Reuters",
-      "start": "2008-01-01",
-      "end": "2011-01-01"
     }
   ],
   "positions": [],

@@ -1,6 +1,6 @@
 {
   "ticker": "BAC",
-  "fetchedAt": "2026-11-22T15:00:14.171559Z",
+  "fetchedAt": "2026-11-29T15:19:36.177712Z",
   "people": [
     {
       "qid": "Q912811",
@@ -18,10 +18,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame",
-          "Brown University"
+          "University of Notre Dame"
         ],
         "employers": [
           {
@@ -106,8 +106,8 @@
         "birthPlace": "Norristown",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Maria%20Zuber%2C%20MIT%20Media%20Lab%20%28cropped%29.jpg",
         "occupations": [
-          "astronomer",
-          "geophysicist"
+          "geophysicist",
+          "astronomer"
         ],
         "education": [
           "University of Pennsylvania",
@@ -115,12 +115,12 @@
         ],
         "employers": [
           {
-            "company": "Massachusetts Institute of Technology",
+            "company": "Johns Hopkins University",
             "start": null,
             "end": null
           },
           {
-            "company": "Johns Hopkins University",
+            "company": "Massachusetts Institute of Technology",
             "start": null,
             "end": null
           }
@@ -140,8 +140,8 @@
         "birthPlace": "Los Angeles",
         "image": null,
         "occupations": [
-          "editor",
-          "newspaper editor"
+          "newspaper editor",
+          "editor"
         ],
         "education": [
           "City College of San Francisco",
@@ -174,10 +174,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame",
-          "Brown University"
+          "University of Notre Dame"
         ],
         "employers": [
           {
@@ -467,8 +467,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Pennsylvania",
           "University of Chicago",
+          "University of Pennsylvania",
           "Booth School of Business"
         ],
         "employers": [

@@ -1,6 +1,6 @@
 {
   "ticker": "ELV",
-  "fetchedAt": "2026-11-22T15:00:14.183332Z",
+  "fetchedAt": "2026-11-29T15:19:36.188374Z",
   "people": [
     {
       "qid": "Q5517112",
@@ -223,8 +223,8 @@
         "birthPlace": "Bah\u00eda Blanca",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Neri%2C%20Hewlett%20Packard%20Enterprise.jpg",
         "occupations": [
-          "engineer",
-          "businessperson"
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "National Technological University"

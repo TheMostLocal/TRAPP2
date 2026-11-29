@@ -1,6 +1,6 @@
 {
   "ticker": "GS",
-  "fetchedAt": "2026-11-22T15:00:14.188854Z",
+  "fetchedAt": "2026-11-29T15:19:36.193359Z",
   "people": [
     {
       "qid": "Q29641838",
@@ -10,7 +10,7 @@
       "career": {
         "qid": "Q29641838",
         "name": "David M. Solomon",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1962-01-17",
         "birthPlace": "Hartsdale",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Solomon.jpg",
         "occupations": [
@@ -50,16 +50,16 @@
         "birthPlace": "Nigeria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adebayo%20Ogunlesi.jpg",
         "occupations": [
-          "businessperson",
           "academic",
           "investment banker",
+          "businessperson",
           "lawyer"
         ],
         "education": [
-          "Harvard Business School",
           "University of Oxford",
-          "King's College, Lagos",
-          "Harvard Law School"
+          "Harvard Business School",
+          "Harvard Law School",
+          "King's College, Lagos"
         ],
         "employers": [
           {
@@ -89,8 +89,8 @@
         "image": null,
         "occupations": [
           "computer scientist",
-          "director",
-          "businessperson"
+          "businessperson",
+          "director"
         ],
         "education": [
           "SCU Leavey School of Business",
@@ -122,11 +122,11 @@
           "business executive"
         ],
         "education": [
+          "Northwestern University",
+          "Tufts University",
           "Tufts University School of Engineering",
           "Tower Hill School",
-          "Kellogg School of Management",
-          "Northwestern University",
-          "Tufts University"
+          "Kellogg School of Management"
         ],
         "employers": [
           {
@@ -215,7 +215,7 @@
       "career": {
         "qid": "Q29641838",
         "name": "David M. Solomon",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1962-01-17",
         "birthPlace": "Hartsdale",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Solomon.jpg",
         "occupations": [
@@ -251,7 +251,7 @@
       "career": {
         "qid": "Q28037301",
         "name": "Jessica Uhl",
-        "dateOfBirth": "1960-01-01",
+        "dateOfBirth": "1968-01-29",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -292,7 +292,7 @@
       "career": {
         "qid": "Q6712901",
         "name": "M. Michele Burns",
-        "dateOfBirth": "1958-01-01",
+        "dateOfBirth": "1958-02-01",
         "birthPlace": "Georgia",
         "image": null,
         "occupations": [
@@ -321,10 +321,10 @@
           "chief financial officer"
         ],
         "education": [
-          "Harvard University",
           "Union College",
           "Bronx High School of Science",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -348,8 +348,8 @@
         "birthPlace": "Rajgarh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lakshmi%20Mittal%20LM.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Indian Institute of Social Welfare and Business Management",
