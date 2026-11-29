@@ -1,6 +1,6 @@
 {
   "ticker": "INTC",
-  "fetchedAt": "2026-11-22T15:00:14.191872Z",
+  "fetchedAt": "2026-11-29T15:08:36.128949Z",
   "people": [
     {
       "qid": "Q1148995",
@@ -43,9 +43,9 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
-          "entrepreneur",
-          "computer scientist",
           "professor",
+          "computer scientist",
+          "entrepreneur",
           "engineer",
           "scientist",
           "writer"
@@ -56,11 +56,6 @@
         ],
         "employers": [
           {
-            "company": "Stanford University",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Fairchild Semiconductor",
             "start": null,
             "end": "1968-01-01"
@@ -69,15 +64,14 @@
             "company": "Intel",
             "start": "1968-01-01",
             "end": "2004-01-01"
+          },
+          {
+            "company": "Stanford University",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
-          {
-            "title": "president",
-            "company": null,
-            "start": "1979-01-01",
-            "end": "1987-01-01"
-          },
           {
             "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
             "company": null,
@@ -89,6 +83,12 @@
             "company": null,
             "start": "1997-01-01",
             "end": "2004-01-01"
+          },
+          {
+            "title": "president",
+            "company": null,
+            "start": "1979-01-01",
+            "end": "1987-01-01"
           }
         ]
       }
@@ -106,18 +106,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "engineer",
           "physicist",
           "chemist",
-          "physicist",
-          "entrepreneur",
-          "engineer"
+          "engineer",
+          "entrepreneur"
         ],
         "education": [
+          "University of California, Berkeley",
           "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University",
-          "University of California, Berkeley"
+          "San Jos\u00e9 State University"
         ],
         "employers": [
           {
@@ -142,13 +140,13 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
           "inventor",
+          "physicist",
           "businessperson",
-          "computer scientist",
-          "physicist"
+          "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Grinnell College"
+          "Grinnell College",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -172,10 +170,10 @@
         "birthPlace": "Santa Clara County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Krzanich%2C%20Intel%20Chief%20Executive%20Officer.jpg",
         "occupations": [
-          "businessperson",
-          "engineer",
+          "entrepreneur",
           "chemist",
-          "entrepreneur"
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "Lynbrook High School",
@@ -212,9 +210,9 @@
           "engineer"
         ],
         "education": [
+          "Stanford University",
           "Lincoln Group of Schools",
-          "Santa Clara University",
-          "Stanford University"
+          "Santa Clara University"
         ],
         "employers": [
           {
@@ -246,8 +244,8 @@
           "engineer"
         ],
         "education": [
-          "Stanford University",
-          "Carlmont High School"
+          "Carlmont High School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": [
@@ -303,8 +301,8 @@
         "birthPlace": "Syracuse",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Binghamton University",
@@ -345,15 +343,15 @@
       "career": {
         "qid": "Q20638131",
         "name": "Andrea Goldsmith",
-        "dateOfBirth": "1964-01-01",
+        "dateOfBirth": "1964-07-04",
         "birthPlace": "California",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
         "occupations": [
-          "computer scientist",
+          "academic",
           "university teacher",
           "electrotechnician",
-          "academic",
-          "electrical engineer"
+          "electrical engineer",
+          "computer scientist"
         ],
         "education": [
           "University of California, Berkeley",
@@ -423,17 +421,15 @@
         ],
         "education": [
           "Stony Brook University",
-          "The Bush School",
-          "The Wharton School",
-          "Harvard University",
           "Harvard Medical School",
           "University of Pennsylvania",
-          "Stony Brook University",
+          "Harvard University",
+          "The Wharton School",
           "The Bush School"
         ],
         "employers": [
           {
-            "company": "Perelman School of Medicine at the University of Pennsylvania",
+            "company": "United States Department of Health and Human Services",
             "start": null,
             "end": null
           },
@@ -443,17 +439,17 @@
             "end": null
           },
           {
-            "company": "United States Department of Health and Human Services",
+            "company": "Perelman School of Medicine at the University of Pennsylvania",
             "start": null,
             "end": null
           }
         ],
         "positions": [
           {
-            "title": "board member",
+            "title": "board of directors member",
             "company": null,
-            "start": "2014-02-21",
-            "end": "2026-03-02"
+            "start": "2020-05-26",
+            "end": null
           },
           {
             "title": "chief executive officer",
@@ -462,10 +458,10 @@
             "end": "2017-04-01"
           },
           {
-            "title": "board of directors member",
+            "title": "board member",
             "company": null,
-            "start": "2020-05-26",
-            "end": null
+            "start": "2014-02-21",
+            "end": "2026-03-02"
           }
         ]
       }
@@ -486,9 +482,9 @@
           "engineer"
         ],
         "education": [
+          "Stanford University",
           "Lincoln Group of Schools",
-          "Santa Clara University",
-          "Stanford University"
+          "Santa Clara University"
         ],
         "employers": [
           {
@@ -605,8 +601,8 @@
         "image": null,
         "occupations": [
           "businessperson",
-          "chief financial officer",
-          "board member"
+          "board member",
+          "chief financial officer"
         ],
         "education": [],
         "employers": [],
@@ -652,9 +648,9 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
-          "entrepreneur",
-          "computer scientist",
           "professor",
+          "computer scientist",
+          "entrepreneur",
           "engineer",
           "scientist",
           "writer"
@@ -665,11 +661,6 @@
         ],
         "employers": [
           {
-            "company": "Stanford University",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Fairchild Semiconductor",
             "start": null,
             "end": "1968-01-01"
@@ -678,15 +669,14 @@
             "company": "Intel",
             "start": "1968-01-01",
             "end": "2004-01-01"
+          },
+          {
+            "company": "Stanford University",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
-          {
-            "title": "president",
-            "company": null,
-            "start": "1979-01-01",
-            "end": "1987-01-01"
-          },
           {
             "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
             "company": null,
@@ -698,6 +688,12 @@
             "company": null,
             "start": "1997-01-01",
             "end": "2004-01-01"
+          },
+          {
+            "title": "president",
+            "company": null,
+            "start": "1979-01-01",
+            "end": "1987-01-01"
           }
         ]
       }
@@ -715,18 +711,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "engineer",
           "physicist",
           "chemist",
-          "physicist",
-          "entrepreneur",
-          "engineer"
+          "engineer",
+          "entrepreneur"
         ],
         "education": [
+          "University of California, Berkeley",
           "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University",
-          "University of California, Berkeley"
+          "San Jos\u00e9 State University"
         ],
         "employers": [
           {
@@ -751,13 +745,13 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
           "inventor",
+          "physicist",
           "businessperson",
-          "computer scientist",
-          "physicist"
+          "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Grinnell College"
+          "Grinnell College",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {

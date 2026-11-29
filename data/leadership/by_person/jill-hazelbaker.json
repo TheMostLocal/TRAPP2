@@ -1,7 +1,7 @@
 {
   "qid": "Q6192865",
   "name": "Jill Hazelbaker",
-  "dateOfBirth": "1985-01-01",
+  "dateOfBirth": "1981-01-01",
   "birthPlace": "Salem",
   "image": null,
   "occupations": [
@@ -12,13 +12,13 @@
   ],
   "employers": [
     {
-      "company": "Uber",
-      "start": "2015-01-01",
+      "company": "Google",
+      "start": null,
       "end": null
     },
     {
-      "company": "Google",
-      "start": null,
+      "company": "Uber",
+      "start": "2015-01-01",
       "end": null
     }
   ],

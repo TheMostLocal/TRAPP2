@@ -9,22 +9,12 @@
     "lawyer"
   ],
   "education": [
+    "Harvard Law School",
     "Brown University",
     "James B. Dudley High School",
-    "John F. Kennedy School of Government",
-    "Harvard Law School"
+    "John F. Kennedy School of Government"
   ],
   "employers": [
-    {
-      "company": "Revlon",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Washington Gas",
-      "start": null,
-      "end": null
-    },
     {
       "company": "Ad Council",
       "start": null,
@@ -34,6 +24,16 @@
       "company": "BET Media Group",
       "start": "1986-01-01",
       "end": "2018-01-01"
+    },
+    {
+      "company": "Monsanto",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Kodak",
+      "start": null,
+      "end": null
     },
     {
       "company": "BET",
@@ -46,12 +46,12 @@
       "end": null
     },
     {
-      "company": "Monsanto",
+      "company": "Revlon",
       "start": null,
       "end": null
     },
     {
-      "company": "Kodak",
+      "company": "Washington Gas",
       "start": null,
       "end": null
     }

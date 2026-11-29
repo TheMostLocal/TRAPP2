@@ -1,6 +1,6 @@
 {
   "ticker": "HOOD",
-  "fetchedAt": "2026-11-22T15:00:14.190350Z",
+  "fetchedAt": "2026-11-29T15:08:36.126755Z",
   "people": [
     {
       "qid": "Q56248473",
@@ -17,8 +17,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Thomas Jefferson High School for Science and Technology",
-          "Stanford University"
+          "Stanford University",
+          "Thomas Jefferson High School for Science and Technology"
         ],
         "employers": [
           {
