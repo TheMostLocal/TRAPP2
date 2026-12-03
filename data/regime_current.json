@@ -3,14 +3,14 @@
   "regime": "neutral",
   "confidence": 0.981,
   "scores": {
-    "macro": 0.13,
-    "liquidity": -0.187,
-    "volatility": 0.007,
+    "macro": 0.14,
+    "liquidity": -0.151,
+    "volatility": 0.436,
     "valuation": -0.216,
-    "trend": 0.336,
+    "trend": 0.319,
     "breadth": 0.636,
-    "commodity": -0.176,
-    "crypto": -0.757
+    "commodity": -0.15,
+    "crypto": -0.761
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1335,
-    "risk_on_melt_up": 0.0093,
-    "inflation_shock": 0.0641,
-    "recession_fear": 0.0166,
-    "risk_off": 0.1255,
-    "neutral": 0.6511
+    "expansion": 0.2096,
+    "risk_on_melt_up": 0.0216,
+    "inflation_shock": 0.0388,
+    "recession_fear": 0.0063,
+    "risk_off": 0.0635,
+    "neutral": 0.6603
   },
   "drivers": [
     {
       "signal": "crypto",
-      "score": -0.757,
+      "score": -0.761,
       "confidence": 1.0,
-      "weight": 0.757,
+      "weight": 0.761,
       "direction": "bearish"
     },
     {
@@ -46,16 +46,16 @@
       "direction": "bullish"
     },
     {
-      "signal": "trend",
-      "score": 0.336,
+      "signal": "volatility",
+      "score": 0.436,
       "confidence": 1.0,
-      "weight": 0.336,
+      "weight": 0.436,
       "direction": "bullish"
     }
   ],
   "signal_notes": {
     "macro": {
-      "avg_1m_sector_return": -0.0003,
+      "avg_1m_sector_return": 0.0006,
       "n_sectors": 11,
       "indpro_yoy": 0.0166
     },
@@ -63,11 +63,11 @@
       "t10y2y": 0.19,
       "hy_spread": 3.51,
       "hy_spread_z": 1.39,
-      "hyg_minus_lqd_1m": -0.0018
+      "hyg_minus_lqd_1m": 0.0004
     },
     "volatility": {
       "vix_level": 19.26,
-      "vix9d_over_vix": 1.0078
+      "vix9d_over_vix": 0.9221
     },
     "valuation": {
       "spy_pe": 23.51,
@@ -76,10 +76,10 @@
       "fed_model_spread": 0.034
     },
     "trend": {
-      "spy_price": 739.05,
-      "sma50": 755.94,
-      "sma200": 733.89,
-      "pct_above_200dma": 0.007
+      "spy_price": 738.86,
+      "sma50": 755.25,
+      "sma200": 734.17,
+      "pct_above_200dma": 0.0064
     },
     "breadth": {
       "pct_sectors_above_50dma": 0.818,
@@ -87,19 +87,19 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1416,
-      "oil_60d_return": -0.0543,
-      "gold_oil_ratio": 42.029,
-      "gold_oil_zscore": -1.034,
+      "copper_60d_return": -0.1315,
+      "oil_60d_return": -0.0432,
+      "gold_oil_ratio": 42.153,
+      "gold_oil_zscore": -1.016,
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.2312,
-      "btc_pct_from_50dma": -0.1826,
-      "eth_30d_return": -0.2618,
+      "btc_30d_return": -0.238,
+      "btc_pct_from_50dma": -0.1764,
+      "eth_30d_return": -0.269,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-03T00:00:05+00:00",
+  "computed_at": "2026-12-03T02:53:24+00:00",
   "inputs_complete": true
 }
