@@ -1,7 +1,7 @@
 {
   "ticker": "AXP",
   "qid": "Q194360",
-  "fetchedAt": "2026-10-04T17:58:46.555539Z",
+  "fetchedAt": "2026-12-06T15:25:55.043201Z",
   "source": "wikidata",
   "name": "American Express",
   "description": "American multinational financial services corporation",
@@ -24,18 +24,6 @@
     },
     {
       "name": "Charles Phillips",
-      "role": "Board Member"
-    },
-    {
-      "name": "Mike Leavitt",
-      "role": "Board Member"
-    },
-    {
-      "name": "Charlene Barshefsky",
-      "role": "Board Member"
-    },
-    {
-      "name": "Dan Vasella",
       "role": "Board Member"
     },
     {
@@ -67,6 +55,18 @@
       "role": "Board Member"
     },
     {
+      "name": "Mike Leavitt",
+      "role": "Board Member"
+    },
+    {
+      "name": "Charlene Barshefsky",
+      "role": "Board Member"
+    },
+    {
+      "name": "Dan Vasella",
+      "role": "Board Member"
+    },
+    {
       "name": "Peter Chernin",
       "role": "Board Member"
     },
@@ -81,13 +81,13 @@
   ],
   "founders": [
     {
-      "name": "William Fargo"
-    },
-    {
       "name": "John Warren Butterfield"
     },
     {
       "name": "Henry Wells"
+    },
+    {
+      "name": "William Fargo"
     }
   ],
   "products": [],

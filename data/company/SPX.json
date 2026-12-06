@@ -1,11 +1,11 @@
 {
   "ticker": "SPX",
   "qid": "Q109676747",
-  "fetchedAt": "2026-10-04T17:32:38.322691Z",
+  "fetchedAt": "2026-12-06T15:11:58.045196Z",
   "source": "wikidata",
   "name": "SPX Express",
   "description": "Logistics services owned by Singaporean ecommerce company Shopee",
-  "website": "https://spx.tw",
+  "website": "https://shopeexpress.com.my/",
   "isin": null,
   "inception": null,
   "employees": null,
@@ -17,16 +17,13 @@
   "products": [],
   "countries": [
     {
-      "name": "Singapore"
-    },
-    {
-      "name": "Indonesia"
+      "name": "Vietnam"
     },
     {
       "name": "Philippines"
     },
     {
-      "name": "Vietnam"
+      "name": "Malaysia"
     },
     {
       "name": "Taiwan"
@@ -35,7 +32,10 @@
       "name": "Thailand"
     },
     {
-      "name": "Malaysia"
+      "name": "Singapore"
+    },
+    {
+      "name": "Indonesia"
     }
   ]
 }

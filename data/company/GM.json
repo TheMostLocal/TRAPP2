@@ -1,7 +1,7 @@
 {
   "ticker": "GM",
   "qid": "Q81965",
-  "fetchedAt": "2026-10-04T21:20:57.786098Z",
+  "fetchedAt": "2026-12-06T15:56:51.419936Z",
   "source": "wikidata",
   "name": "General Motors",
   "description": "American multinational automotive company",
@@ -19,27 +19,27 @@
   ],
   "board": [
     {
+      "name": "Joanne Crevoiserat",
+      "role": "Board Member"
+    },
+    {
+      "name": "Linda R. Gooden",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark Tatum",
+      "role": "Board Member"
+    },
+    {
+      "name": "Devin Wenig",
+      "role": "Board Member"
+    },
+    {
       "name": "Aneel Bhusri",
       "role": "Board Member"
     },
     {
       "name": "Jane Mendillo",
-      "role": "Board Member"
-    },
-    {
-      "name": "William S. Knudsen",
-      "role": "Board Member"
-    },
-    {
-      "name": "Thomas Schoewe",
-      "role": "Board Member"
-    },
-    {
-      "name": "Mary Barra",
-      "role": "Board Member"
-    },
-    {
-      "name": "Joseph Jimenez",
       "role": "Board Member"
     },
     {
@@ -63,19 +63,19 @@
       "role": "Board Member"
     },
     {
-      "name": "Joanne Crevoiserat",
+      "name": "William S. Knudsen",
       "role": "Board Member"
     },
     {
-      "name": "Linda R. Gooden",
+      "name": "Thomas Schoewe",
       "role": "Board Member"
     },
     {
-      "name": "Mark Tatum",
+      "name": "Mary Barra",
       "role": "Board Member"
     },
     {
-      "name": "Devin Wenig",
+      "name": "Joseph Jimenez",
       "role": "Board Member"
     },
     {

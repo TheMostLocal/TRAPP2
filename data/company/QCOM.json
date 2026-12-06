@@ -1,15 +1,15 @@
 {
   "ticker": "QCOM",
   "qid": "Q544847",
-  "fetchedAt": "2026-10-04T21:04:32.744915Z",
+  "fetchedAt": "2026-12-06T15:45:56.186908Z",
   "source": "wikidata",
   "name": "Qualcomm",
   "description": "American global semiconductor company",
-  "website": "https://consumerrights.wiki/w/Qualcomm",
+  "website": "https://www.qualcomm.com/",
   "isin": "US7475251036",
   "inception": "1985-07-01",
   "employees": 30500,
-  "industry": "radio",
+  "industry": "semiconductor industry",
   "headquarters": "San Diego",
   "executives": [
     {

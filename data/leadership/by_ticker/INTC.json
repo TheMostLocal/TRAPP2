@@ -109,7 +109,7 @@
           "chemist",
           "physicist",
           "engineer",
-          "entrepreneur"
+          "physicist"
         ],
         "education": [
           "University of California, Berkeley",
@@ -210,9 +210,9 @@
           "chief executive officer"
         ],
         "education": [
-          "Stanford University",
           "Lincoln Group of Schools",
-          "Santa Clara University"
+          "Santa Clara University",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -244,8 +244,8 @@
           "engineer"
         ],
         "education": [
-          "Carlmont High School",
-          "Stanford University"
+          "Stanford University",
+          "Carlmont High School"
         ],
         "employers": [],
         "positions": [
@@ -301,8 +301,8 @@
         "birthPlace": "Syracuse",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Binghamton University",
@@ -429,7 +429,7 @@
         ],
         "employers": [
           {
-            "company": "United States Department of Health and Human Services",
+            "company": "Perelman School of Medicine at the University of Pennsylvania",
             "start": null,
             "end": null
           },
@@ -446,10 +446,10 @@
         ],
         "positions": [
           {
-            "title": "board of directors member",
+            "title": "board member",
             "company": null,
-            "start": "2020-05-26",
-            "end": null
+            "start": "2014-02-21",
+            "end": "2026-03-02"
           },
           {
             "title": "board member",
@@ -482,9 +482,9 @@
           "chief executive officer"
         ],
         "education": [
-          "Stanford University",
           "Lincoln Group of Schools",
-          "Santa Clara University"
+          "Santa Clara University",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -516,9 +516,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Stanford University",
           "Strongsville High School",
-          "University of Cincinnati"
+          "University of Cincinnati",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -714,7 +714,7 @@
           "chemist",
           "physicist",
           "engineer",
-          "entrepreneur"
+          "physicist"
         ],
         "education": [
           "University of California, Berkeley",

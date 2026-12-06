@@ -129,9 +129,9 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlene%20Barshefsky%20official%20portrait.jpg",
         "occupations": [
-          "diplomat",
-          "politician",
           "businessperson",
+          "politician",
+          "diplomat",
           "lawyer"
         ],
         "education": [
@@ -180,8 +180,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Princeton University"
+          "Princeton University",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -202,9 +202,9 @@
           "businessperson"
         ],
         "education": [
-          "Stanford Law School",
           "Vassar College",
-          "The Wharton School"
+          "The Wharton School",
+          "Stanford Law School"
         ],
         "employers": [],
         "positions": []
@@ -313,6 +313,7 @@
           "University of Pennsylvania",
           "Lafayette College",
           "King's College",
+          "University of Pennsylvania",
           "University of Pennsylvania Carey Law School",
           "Strath Haven High School"
         ],

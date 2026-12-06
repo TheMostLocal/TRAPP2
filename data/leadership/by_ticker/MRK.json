@@ -19,10 +19,10 @@
           "lawyer"
         ],
         "education": [
-          "Pennsylvania State University",
-          "Harvard Law School",
           "Northeast High School",
-          "Julia R. Masterman School"
+          "Julia R. Masterman School",
+          "Pennsylvania State University",
+          "Harvard Law School"
         ],
         "employers": [
           {
@@ -274,17 +274,17 @@
         ],
         "employers": [
           {
-            "company": "General Dynamics",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Northrop Grumman Corporation",
             "start": "2008-01-01",
             "end": null
           },
           {
             "company": "General Electric",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "General Dynamics",
             "start": null,
             "end": null
           }
@@ -367,8 +367,8 @@
           "biophysicist"
         ],
         "education": [
-          "Pennsylvania State University",
-          "California Institute of Technology"
+          "California Institute of Technology",
+          "Pennsylvania State University"
         ],
         "employers": [
           {
@@ -454,7 +454,7 @@
         ],
         "employers": [
           {
-            "company": "United States Department of Health and Human Services",
+            "company": "Perelman School of Medicine at the University of Pennsylvania",
             "start": null,
             "end": null
           },
@@ -471,10 +471,10 @@
         ],
         "positions": [
           {
-            "title": "board of directors member",
+            "title": "board member",
             "company": null,
-            "start": "2020-05-26",
-            "end": null
+            "start": "2014-02-21",
+            "end": "2026-03-02"
           },
           {
             "title": "board member",
@@ -536,10 +536,10 @@
           "lawyer"
         ],
         "education": [
-          "Pennsylvania State University",
-          "Harvard Law School",
           "Northeast High School",
-          "Julia R. Masterman School"
+          "Julia R. Masterman School",
+          "Pennsylvania State University",
+          "Harvard Law School"
         ],
         "employers": [
           {

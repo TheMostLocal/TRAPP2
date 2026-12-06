@@ -1,7 +1,7 @@
 {
   "ticker": "PFE",
   "qid": "Q206921",
-  "fetchedAt": "2026-10-04T18:10:09.499566Z",
+  "fetchedAt": "2026-12-06T15:32:37.052156Z",
   "source": "wikidata",
   "name": "Pfizer",
   "description": "American multinational pharmaceutical and biotechnology corporation",
@@ -35,22 +35,6 @@
       "role": "Board Member"
     },
     {
-      "name": "Joe Echevarria",
-      "role": "Board Member"
-    },
-    {
-      "name": "Albert Bourla",
-      "role": "Board Member"
-    },
-    {
-      "name": "James C. Smith",
-      "role": "Board Member"
-    },
-    {
-      "name": "Scott Gottlieb",
-      "role": "Board Member"
-    },
-    {
       "name": "James M. Kilts",
       "role": "Board Member"
     },
@@ -64,6 +48,22 @@
     },
     {
       "name": "Susan Hockfield",
+      "role": "Board Member"
+    },
+    {
+      "name": "Joe Echevarria",
+      "role": "Board Member"
+    },
+    {
+      "name": "Albert Bourla",
+      "role": "Board Member"
+    },
+    {
+      "name": "James C. Smith",
+      "role": "Board Member"
+    },
+    {
+      "name": "Scott Gottlieb",
       "role": "Board Member"
     },
     {
@@ -85,10 +85,10 @@
   ],
   "products": [
     {
-      "name": "sildenafil"
+      "name": "fluconazole"
     },
     {
-      "name": "Pfizer\u2013BioNTech COVID-19 vaccine"
+      "name": "sildenafil"
     },
     {
       "name": "pharmaceutical product"
@@ -97,7 +97,7 @@
       "name": "atorvastatin"
     },
     {
-      "name": "fluconazole"
+      "name": "Pfizer\u2013BioNTech COVID-19 vaccine"
     }
   ],
   "countries": []

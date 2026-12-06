@@ -1,19 +1,23 @@
 {
   "ticker": "O",
-  "qid": "Q34433",
-  "fetchedAt": "2026-10-04T20:52:00.541839Z",
+  "qid": "Q1201876",
+  "fetchedAt": "2026-12-06T15:38:12.427401Z",
   "source": "wikidata",
-  "name": "University of Oxford",
-  "description": "collegiate research university in Oxford, England",
-  "website": "https://ox.ac.uk/",
+  "name": "Open Library",
+  "description": "online project for book data by the Internet Archive",
+  "website": "https://openlibrary.org",
   "isin": null,
-  "inception": "1096-01-01",
+  "inception": "2007-07-16",
   "employees": null,
   "industry": null,
-  "headquarters": "Oxford",
+  "headquarters": null,
   "executives": [],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Aaron Swartz"
+    }
+  ],
   "products": [],
   "countries": []
 }

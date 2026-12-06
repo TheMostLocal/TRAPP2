@@ -1,7 +1,7 @@
 {
   "ticker": "ADBE",
   "qid": "Q11463",
-  "fetchedAt": "2026-10-04T17:47:35.300642Z",
+  "fetchedAt": "2026-12-06T15:20:18.354310Z",
   "source": "wikidata",
   "name": "Adobe",
   "description": "American multinational computer software company",
@@ -73,6 +73,12 @@
   ],
   "products": [
     {
+      "name": "Adobe Color"
+    },
+    {
+      "name": "Adobe Aero"
+    },
+    {
       "name": "Adobe Express"
     },
     {
@@ -109,22 +115,10 @@
       "name": "Adobe Prelude"
     },
     {
-      "name": "Adobe Color"
-    },
-    {
-      "name": "Adobe Aero"
-    },
-    {
-      "name": "Adobe Capture"
-    },
-    {
       "name": "Adobe Audition"
     },
     {
       "name": "Adobe InDesign"
-    },
-    {
-      "name": "Adobe Illustrator"
     },
     {
       "name": "Adobe Premiere Pro"
@@ -139,7 +133,13 @@
       "name": "Adobe Encore"
     },
     {
+      "name": "Adobe Capture"
+    },
+    {
       "name": "software"
+    },
+    {
+      "name": "Adobe Illustrator"
     },
     {
       "name": "Adobe After Effects"

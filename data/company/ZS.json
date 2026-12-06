@@ -1,7 +1,7 @@
 {
   "ticker": "ZS",
   "qid": "Q393524",
-  "fetchedAt": "2026-10-04T21:02:52.281926Z",
+  "fetchedAt": "2026-12-06T15:45:01.968441Z",
   "source": "wikidata",
   "name": "Railways of the Slovak Republic",
   "description": "Slovak state railway infrastructure company",
@@ -11,7 +11,12 @@
   "employees": 13665,
   "industry": "railway",
   "headquarters": "Bratislava",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Ivan Bedn\u00e1rik",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [],

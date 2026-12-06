@@ -1,15 +1,15 @@
 {
   "ticker": "MCK",
   "qid": "Q570473",
-  "fetchedAt": "2026-10-04T21:14:44.800351Z",
+  "fetchedAt": "2026-12-06T15:51:50.985352Z",
   "source": "wikidata",
   "name": "McKesson Corporation",
-  "description": "U.S. healthcare supplies",
+  "description": "U.S. healthcare company",
   "website": "https://www.mckesson.com/",
   "isin": "US58155Q1031",
-  "inception": "1833-01-01",
-  "employees": 68000,
-  "industry": "product distribution",
+  "inception": "1994-01-01",
+  "employees": 43000,
+  "industry": "health care industry",
   "headquarters": "Irving",
   "executives": [
     {

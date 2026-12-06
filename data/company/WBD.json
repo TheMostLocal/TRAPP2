@@ -1,15 +1,15 @@
 {
   "ticker": "WBD",
   "qid": "Q107074885",
-  "fetchedAt": "2026-10-04T21:05:28.061396Z",
+  "fetchedAt": "2026-12-06T15:46:28.909256Z",
   "source": "wikidata",
   "name": "Warner Bros. Discovery",
-  "description": "American mass media and entertainment conglomerate",
+  "description": "former American mass media and entertainment conglomerate",
   "website": "https://www.wbd.com/",
   "isin": "US9344231041",
   "inception": "2022-04-08",
   "employees": null,
-  "industry": "mass media",
+  "industry": "media industry",
   "headquarters": "New York City",
   "executives": [
     {

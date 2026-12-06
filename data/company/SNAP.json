@@ -1,7 +1,7 @@
 {
   "ticker": "SNAP",
   "qid": "Q27022329",
-  "fetchedAt": "2026-10-04T20:58:22.560694Z",
+  "fetchedAt": "2026-12-06T15:42:33.592097Z",
   "source": "wikidata",
   "name": "Snap Inc.",
   "description": "American multinational technology company",
@@ -28,16 +28,19 @@
   ],
   "products": [
     {
+      "name": "video sharing"
+    },
+    {
+      "name": "Spectacles"
+    },
+    {
       "name": "mobile app"
     },
     {
       "name": "image sharing"
     },
     {
-      "name": "video sharing"
-    },
-    {
-      "name": "Spectacles"
+      "name": "Snapchat"
     }
   ],
   "countries": []

@@ -1,7 +1,7 @@
 {
   "ticker": "XOM",
   "qid": "Q156238",
-  "fetchedAt": "2026-10-04T17:59:56.451531Z",
+  "fetchedAt": "2026-12-06T15:27:08.150556Z",
   "source": "wikidata",
   "name": "ExxonMobil",
   "description": "American multinational oil and gas corporation",
@@ -18,6 +18,22 @@
     }
   ],
   "board": [
+    {
+      "name": "Steven A. Kandarian",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kenneth Frazier",
+      "role": "Board Member"
+    },
+    {
+      "name": "Angela Braly",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ursula Burns",
+      "role": "Board Member"
+    },
     {
       "name": "John Harris",
       "role": "Board Member"
@@ -56,22 +72,6 @@
     },
     {
       "name": "Larry Kellner",
-      "role": "Board Member"
-    },
-    {
-      "name": "Steven A. Kandarian",
-      "role": "Board Member"
-    },
-    {
-      "name": "Kenneth Frazier",
-      "role": "Board Member"
-    },
-    {
-      "name": "Angela Braly",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ursula Burns",
       "role": "Board Member"
     }
   ],

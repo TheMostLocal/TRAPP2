@@ -1,7 +1,7 @@
 {
   "ticker": "TSM",
   "qid": "Q713418",
-  "fetchedAt": "2026-10-04T17:42:32.393334Z",
+  "fetchedAt": "2026-12-06T15:17:14.821315Z",
   "source": "wikidata",
   "name": "TSMC",
   "description": "semiconductor foundry company headquartered in Taiwan",
@@ -25,10 +25,10 @@
   ],
   "products": [
     {
-      "name": "semiconductor device fabrication"
+      "name": "central processing unit"
     },
     {
-      "name": "central processing unit"
+      "name": "semiconductor device fabrication"
     }
   ],
   "countries": []

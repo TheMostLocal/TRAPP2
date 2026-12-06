@@ -1,7 +1,7 @@
 {
   "ticker": "CVS",
   "qid": "Q624375",
-  "fetchedAt": "2026-10-04T18:12:52.341272Z",
+  "fetchedAt": "2026-12-06T15:33:41.992191Z",
   "source": "wikidata",
   "name": "CVS Health",
   "description": "company",
@@ -13,19 +13,35 @@
   "headquarters": "Woonsocket",
   "executives": [
     {
+      "name": "David Joyner",
+      "role": "Chief Executive Officer"
+    },
+    {
       "name": "Karen S. Lynch",
       "role": "Chief Executive Officer"
     },
     {
       "name": "Larry Merlo",
       "role": "Chief Executive Officer"
-    },
-    {
-      "name": "David Joyner",
-      "role": "Chief Executive Officer"
     }
   ],
   "board": [
+    {
+      "name": "Tony L. White",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jean-Pierre Millon",
+      "role": "Board Member"
+    },
+    {
+      "name": "Edward J. Ludwig",
+      "role": "Board Member"
+    },
+    {
+      "name": "Roger N. Farah",
+      "role": "Board Member"
+    },
     {
       "name": "Alecia A. DeCoudreaux",
       "role": "Board Member"
@@ -44,6 +60,10 @@
     },
     {
       "name": "Anne Finucane",
+      "role": "Board Member"
+    },
+    {
+      "name": "Larry Merlo",
       "role": "Board Member"
     },
     {
@@ -72,26 +92,6 @@
     },
     {
       "name": "William C. Weldon",
-      "role": "Board Member"
-    },
-    {
-      "name": "Larry Merlo",
-      "role": "Board Member"
-    },
-    {
-      "name": "Tony L. White",
-      "role": "Board Member"
-    },
-    {
-      "name": "Jean-Pierre Millon",
-      "role": "Board Member"
-    },
-    {
-      "name": "Edward J. Ludwig",
-      "role": "Board Member"
-    },
-    {
-      "name": "Roger N. Farah",
       "role": "Board Member"
     }
   ],

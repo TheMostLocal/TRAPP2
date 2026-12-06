@@ -1,7 +1,7 @@
 {
   "ticker": "F",
   "qid": "Q44294",
-  "fetchedAt": "2026-10-04T17:51:51.248543Z",
+  "fetchedAt": "2026-12-06T15:22:16.513015Z",
   "source": "wikidata",
   "name": "Ford Motor Company",
   "description": "American multinational automotive company",
@@ -90,10 +90,10 @@
   ],
   "products": [
     {
-      "name": "passenger car"
+      "name": "truck"
     },
     {
-      "name": "truck"
+      "name": "passenger car"
     }
   ],
   "countries": [

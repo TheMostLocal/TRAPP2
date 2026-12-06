@@ -55,8 +55,8 @@
         "birthPlace": "Providence",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HelenaFoulkes%20CROP.jpg",
         "occupations": [
-          "politician",
-          "businessperson"
+          "businessperson",
+          "politician"
         ],
         "education": [
           "Harvard Business School",
@@ -72,6 +72,16 @@
             "company": "CVS Health",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Goldman Sachs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Hudson's Bay Company",
+            "start": "2018-02-19",
+            "end": "2020-03-13"
           },
           {
             "company": "CVS Pharmacy",
@@ -90,6 +100,12 @@
           }
         ],
         "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2013-09-20",
+            "end": "2021-10-12"
+          },
           {
             "title": "Governor of Rhode Island",
             "company": null,
@@ -113,12 +129,6 @@
             "company": null,
             "start": "2023-08-16",
             "end": null
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2013-09-20",
-            "end": "2021-10-12"
           }
         ]
       }
@@ -207,8 +217,8 @@
         "birthPlace": "Neptune Township",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "College of the Holy Cross"

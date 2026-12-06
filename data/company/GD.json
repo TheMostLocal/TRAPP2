@@ -1,7 +1,7 @@
 {
   "ticker": "GD",
   "qid": "Q502940",
-  "fetchedAt": "2026-10-04T20:56:01.890664Z",
+  "fetchedAt": "2026-12-06T15:40:43.687058Z",
   "source": "wikidata",
   "name": "General Dynamics",
   "description": "American aerospace and defense manufacturing conglomerate",
@@ -9,7 +9,7 @@
   "isin": "US3695501086",
   "inception": "1952-02-21",
   "employees": 83500,
-  "industry": "shipbuilding",
+  "industry": "defence industry",
   "headquarters": "Reston",
   "executives": [
     {

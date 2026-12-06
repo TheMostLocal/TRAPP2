@@ -1,37 +1,86 @@
 {
   "ticker": "NFLX",
-  "qid": "Q907311",
-  "fetchedAt": "2026-10-04T20:55:17.678865Z",
+  "qid": "Q116452644",
+  "fetchedAt": "2026-12-06T15:40:20.123152Z",
   "source": "wikidata",
-  "name": "Netflix",
-  "description": "American\u00a0subscription video on-demand\u00a0over-the-top\u00a0streaming service",
-  "website": "https://www.netflix.com/",
-  "isin": null,
+  "name": "Netflix, Inc.",
+  "description": "American media company",
+  "website": "https://ir.netflix.net/",
+  "isin": "US64110L1061",
   "inception": "1997-08-29",
-  "employees": null,
-  "industry": null,
+  "employees": 16000,
+  "industry": "DVD-by-mail",
   "headquarters": "Los Gatos",
   "executives": [
     {
       "name": "Ted Sarandos",
-      "role": "Chairperson"
+      "role": "Chief Executive Officer"
     }
   ],
-  "board": [],
+  "board": [
+    {
+      "name": "Ann Mather",
+      "role": "Board Member"
+    },
+    {
+      "name": "Rodolphe Belmer",
+      "role": "Board Member"
+    },
+    {
+      "name": "Anne Sweeney",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mathias D\u00f6pfner",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ted Sarandos",
+      "role": "Board Member"
+    },
+    {
+      "name": "Strive Masiyiwa",
+      "role": "Board Member"
+    },
+    {
+      "name": "Rich Barton",
+      "role": "Board Member"
+    },
+    {
+      "name": "Reed Hastings",
+      "role": "Board Member"
+    },
+    {
+      "name": "Brad Smith",
+      "role": "Board Member"
+    }
+  ],
   "founders": [
     {
-      "name": "Netflix, Inc."
+      "name": "Marc Randolph"
+    },
+    {
+      "name": "Reed Hastings"
     }
   ],
   "products": [
+    {
+      "name": "Netflix Direct"
+    },
+    {
+      "name": "FAST Speed Test"
+    },
+    {
+      "name": "FAST.com"
+    },
+    {
+      "name": "Netflix"
+    },
     {
       "name": "over-the-top media service"
     },
     {
       "name": "streaming media"
-    },
-    {
-      "name": "Netflix recommender system"
     }
   ],
   "countries": []

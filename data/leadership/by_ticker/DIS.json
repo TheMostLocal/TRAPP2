@@ -105,9 +105,9 @@
         "birthPlace": "Mount Kisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MichaelEisnerOct10.jpg",
         "occupations": [
+          "businessperson",
           "chief executive officer",
-          "entrepreneur",
-          "businessperson"
+          "entrepreneur"
         ],
         "education": [
           "Lawrenceville School",
@@ -239,9 +239,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Pennsylvania",
           "Joseph M. Katz Graduate School of Business",
-          "University of Pittsburgh",
-          "University of Pennsylvania"
+          "University of Pittsburgh"
         ],
         "employers": [],
         "positions": [
@@ -299,9 +299,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Pennsylvania",
           "Joseph M. Katz Graduate School of Business",
-          "University of Pittsburgh",
-          "University of Pennsylvania"
+          "University of Pittsburgh"
         ],
         "employers": [],
         "positions": [
@@ -473,6 +473,7 @@
           "St Antony's College",
           "The Branson School",
           "Harvard Law School",
+          "Princeton University",
           "University of Oxford",
           "Princeton University"
         ],

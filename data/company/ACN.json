@@ -1,7 +1,7 @@
 {
   "ticker": "ACN",
   "qid": "Q338825",
-  "fetchedAt": "2026-10-04T17:48:01.510899Z",
+  "fetchedAt": "2026-12-06T15:20:42.612559Z",
   "source": "wikidata",
   "name": "Accenture",
   "description": "multinational management consulting, technology services and outsourcing company",
@@ -9,7 +9,7 @@
   "isin": "IE00B4BNMY34",
   "inception": "2001-01-01",
   "employees": 779000,
-  "industry": "information technology",
+  "industry": "professional services industry",
   "headquarters": "Dublin",
   "executives": [
     {
@@ -67,7 +67,37 @@
   "products": [],
   "countries": [
     {
+      "name": "Argentina"
+    },
+    {
+      "name": "Ireland"
+    },
+    {
+      "name": "Latvia"
+    },
+    {
+      "name": "Philippines"
+    },
+    {
       "name": "Australia"
+    },
+    {
+      "name": "Mauritius"
+    },
+    {
+      "name": "France"
+    },
+    {
+      "name": "Bangladesh"
+    },
+    {
+      "name": "Costa Rica"
+    },
+    {
+      "name": "India"
+    },
+    {
+      "name": "Mexico"
     },
     {
       "name": "Romania"
@@ -76,61 +106,37 @@
       "name": "Malaysia"
     },
     {
-      "name": "Costa Rica"
-    },
-    {
-      "name": "Mauritius"
-    },
-    {
-      "name": "India"
-    },
-    {
-      "name": "Philippines"
-    },
-    {
-      "name": "Ireland"
-    },
-    {
-      "name": "Bangladesh"
-    },
-    {
-      "name": "Argentina"
-    },
-    {
-      "name": "Brazil"
-    },
-    {
-      "name": "Slovakia"
+      "name": "United Kingdom"
     },
     {
       "name": "Czech Republic"
     },
     {
-      "name": "Portugal"
-    },
-    {
-      "name": "United Kingdom"
-    },
-    {
-      "name": "Latvia"
+      "name": "Slovakia"
     },
     {
       "name": "Germany"
     },
     {
-      "name": "France"
+      "name": "Brazil"
+    },
+    {
+      "name": "Poland"
     },
     {
       "name": "Austria"
     },
     {
-      "name": "Mexico"
-    },
-    {
       "name": "Greece"
     },
     {
+      "name": "Portugal"
+    },
+    {
       "name": "Netherlands"
+    },
+    {
+      "name": "Sweden"
     },
     {
       "name": "Switzerland"
@@ -139,25 +145,19 @@
       "name": "Italy"
     },
     {
-      "name": "Poland"
-    },
-    {
-      "name": "Sweden"
+      "name": "Belgium"
     },
     {
       "name": "Luxembourg"
     },
     {
-      "name": "Belgium"
-    },
-    {
       "name": "Norway"
     },
     {
-      "name": "United States"
+      "name": "Spain"
     },
     {
-      "name": "Spain"
+      "name": "United States"
     }
   ]
 }

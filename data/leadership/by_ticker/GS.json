@@ -50,6 +50,7 @@
         "birthPlace": "Nigeria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adebayo%20Ogunlesi.jpg",
         "occupations": [
+          "lawyer",
           "academic",
           "investment banker",
           "lawyer",
@@ -418,8 +419,8 @@
             "end": null
           },
           {
-            "company": "Harvard University",
-            "start": "2007-10-12",
+            "company": "University of Pennsylvania",
+            "start": "1975-01-01",
             "end": null
           }
         ],

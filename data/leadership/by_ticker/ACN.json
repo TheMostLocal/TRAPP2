@@ -372,10 +372,10 @@
           "business executive"
         ],
         "education": [
-          "University of California, Berkeley",
           "Bangalore Military School",
           "Haas School of Business",
-          "Indian Institute of Technology Kharagpur"
+          "Indian Institute of Technology Kharagpur",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -540,8 +540,8 @@
           "businessperson"
         ],
         "education": [
-          "DePaul University",
-          "University of Chicago"
+          "University of Chicago",
+          "DePaul University"
         ],
         "employers": [
           {

@@ -1,7 +1,7 @@
 {
   "ticker": "NEM",
   "qid": "Q1785405",
-  "fetchedAt": "2026-10-04T21:17:27.167451Z",
+  "fetchedAt": "2026-12-06T15:53:44.664240Z",
   "source": "wikidata",
   "name": "Newmont Mining Corporation",
   "description": "American gold mining company based in Greenwood Village, Colorado. It is the world's largest gold mining corporation.",
@@ -9,7 +9,7 @@
   "isin": "US6516391066",
   "inception": "1916-01-01",
   "employees": null,
-  "industry": "mining",
+  "industry": "metal",
   "headquarters": "Denver",
   "executives": [],
   "board": [],

@@ -1,7 +1,7 @@
 {
   "ticker": "DASH",
   "qid": "Q20714323",
-  "fetchedAt": "2026-10-04T20:57:25.339898Z",
+  "fetchedAt": "2026-12-06T15:41:50.194957Z",
   "source": "wikidata",
   "name": "DoorDash",
   "description": "American food delivery company",
@@ -9,7 +9,7 @@
   "isin": "US25809K1051",
   "inception": "2012-01-01",
   "employees": null,
-  "industry": "food delivery",
+  "industry": "logistics",
   "headquarters": "San Francisco",
   "executives": [],
   "board": [],

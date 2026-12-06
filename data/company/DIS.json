@@ -1,7 +1,7 @@
 {
   "ticker": "DIS",
   "qid": "Q7414",
-  "fetchedAt": "2026-10-04T20:59:03.019963Z",
+  "fetchedAt": "2026-12-06T15:43:02.494164Z",
   "source": "wikidata",
   "name": "The Walt Disney Company",
   "description": "American multinational mass media company",
@@ -13,39 +13,7 @@
   "headquarters": "Burbank",
   "executives": [
     {
-      "name": "Bob Chapek",
-      "role": "Chief Executive Officer"
-    },
-    {
       "name": "Josh D'Amaro",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Raymond Watson",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Walt Disney",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Donn Tatum",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Roy O. Disney",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Card Walker",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Michael Eisner",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Bob Iger",
       "role": "Chief Executive Officer"
     },
     {
@@ -54,22 +22,6 @@
     }
   ],
   "board": [
-    {
-      "name": "Mark Parker",
-      "role": "Board Member"
-    },
-    {
-      "name": "Susan Arnold",
-      "role": "Board Member"
-    },
-    {
-      "name": "Safra Catz",
-      "role": "Board Member"
-    },
-    {
-      "name": "Bob Chapek",
-      "role": "Board Member"
-    },
     {
       "name": "Caroline Leonetti Ahmanson",
       "role": "Board Member"
@@ -95,11 +47,27 @@
       "role": "Board Member"
     },
     {
+      "name": "Amy Chang",
+      "role": "Board Member"
+    },
+    {
       "name": "Derica W. Rice",
       "role": "Board Member"
     },
     {
-      "name": "Amy Chang",
+      "name": "Bob Chapek",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark Parker",
+      "role": "Board Member"
+    },
+    {
+      "name": "Susan Arnold",
+      "role": "Board Member"
+    },
+    {
+      "name": "Safra Catz",
       "role": "Board Member"
     }
   ],
@@ -119,10 +87,10 @@
       "name": "video game"
     },
     {
-      "name": "software"
+      "name": "music"
     },
     {
-      "name": "music"
+      "name": "software"
     }
   ],
   "countries": [
