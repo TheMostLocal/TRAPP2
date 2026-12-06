@@ -1,6 +1,6 @@
 {
   "ticker": "KO",
-  "fetchedAt": "2026-11-29T15:08:36.132884Z",
+  "fetchedAt": "2026-12-06T15:17:22.557599Z",
   "people": [
     {
       "qid": "Q5398061",
@@ -14,8 +14,8 @@
         "birthPlace": "Gentofte",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Eske%20Willerslev%20%28cropped%29.png",
         "occupations": [
-          "biologist",
-          "university teacher"
+          "university teacher",
+          "biologist"
         ],
         "education": [
           "University of Copenhagen"

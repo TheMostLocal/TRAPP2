@@ -11,12 +11,18 @@
     "Princeton School of Public and International Affairs",
     "St Antony's College",
     "Harvard Law School",
+    "Princeton University",
     "University of Oxford",
-    "The Branson School",
-    "Princeton University"
+    "The Branson School"
   ],
   "employers": [],
   "positions": [
+    {
+      "title": "United States Trade Representative",
+      "company": null,
+      "start": "2013-06-21",
+      "end": "2017-01-20"
+    },
     {
       "title": "Deputy National Security Advisor",
       "company": null,

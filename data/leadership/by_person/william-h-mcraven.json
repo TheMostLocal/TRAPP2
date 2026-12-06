@@ -5,16 +5,16 @@
   "birthPlace": "Pinehurst",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ADM%20William%20H.%20McRaven%202012.jpg",
   "occupations": [
-    "admiral",
     "university teacher",
     "author",
+    "admiral",
     "military officer"
   ],
   "education": [
-    "Moody College of Communication",
-    "Theodore Roosevelt High School",
     "Naval Postgraduate School",
-    "University of Texas at Austin"
+    "University of Texas at Austin",
+    "Moody College of Communication",
+    "Theodore Roosevelt High School"
   ],
   "employers": [
     {

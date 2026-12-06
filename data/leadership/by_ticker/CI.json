@@ -1,6 +1,6 @@
 {
   "ticker": "CI",
-  "fetchedAt": "2026-11-29T15:19:36.180431Z",
+  "fetchedAt": "2026-12-06T15:30:12.568941Z",
   "people": [
     {
       "qid": "Q109562106",
@@ -75,7 +75,7 @@
       "career": {
         "qid": "Q109561430",
         "name": "George Kurian",
-        "dateOfBirth": null,
+        "dateOfBirth": "1966-01-01",
         "birthPlace": "Kerala",
         "image": null,
         "occupations": [
@@ -238,11 +238,11 @@
           "physician"
         ],
         "education": [
-          "Harvard\u2013MIT Division of Health Sciences and Technology",
-          "Austin High School",
+          "Massachusetts Institute of Technology",
           "University of Texas at Austin",
           "John F. Kennedy School of Government",
-          "Massachusetts Institute of Technology",
+          "Harvard\u2013MIT Division of Health Sciences and Technology",
+          "Austin High School",
           "Harvard University"
         ],
         "employers": [],
@@ -293,7 +293,7 @@
         "qid": "Q5232570",
         "name": "David Cordani",
         "dateOfBirth": "1966-02-10",
-        "birthPlace": null,
+        "birthPlace": "Waterbury",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cordani%20Cropped.jpg",
         "occupations": [
           "businessperson"

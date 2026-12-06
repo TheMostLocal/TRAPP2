@@ -1,6 +1,6 @@
 {
   "ticker": "AXP",
-  "fetchedAt": "2026-11-29T15:19:36.176741Z",
+  "fetchedAt": "2026-12-06T15:30:12.563666Z",
   "people": [
     {
       "qid": "Q52272598",
@@ -39,8 +39,8 @@
           "businessperson"
         ],
         "education": [
-          "Dartmouth College",
           "Harvard Business School",
+          "Dartmouth College",
           "Harvard University"
         ],
         "employers": [],
@@ -59,8 +59,8 @@
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Phillips%20makes%20the%20introductions.jpg",
         "occupations": [
-          "businessperson",
-          "military officer"
+          "military officer",
+          "businessperson"
         ],
         "education": [
           "New York Law School",
@@ -87,8 +87,8 @@
           "blogger",
           "public figure",
           "governor",
-          "economist",
-          "politician"
+          "politician",
+          "economist"
         ],
         "education": [
           "Cedar High School",
@@ -129,9 +129,9 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlene%20Barshefsky%20official%20portrait.jpg",
         "occupations": [
-          "diplomat",
-          "politician",
           "businessperson",
+          "politician",
+          "diplomat",
           "lawyer"
         ],
         "education": [
@@ -180,8 +180,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Princeton University"
+          "Princeton University",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -202,9 +202,9 @@
           "businessperson"
         ],
         "education": [
-          "Stanford Law School",
           "Vassar College",
-          "The Wharton School"
+          "The Wharton School",
+          "Stanford Law School"
         ],
         "employers": [],
         "positions": []
@@ -312,9 +312,9 @@
         "education": [
           "Lafayette College",
           "King's College",
+          "University of Pennsylvania",
           "University of Pennsylvania Carey Law School",
-          "Strath Haven High School",
-          "University of Pennsylvania"
+          "Strath Haven High School"
         ],
         "employers": [
           {
@@ -329,6 +329,18 @@
           }
         ],
         "positions": [
+          {
+            "title": "Director of National Intelligence",
+            "company": null,
+            "start": "2026-08-03",
+            "end": null
+          },
+          {
+            "title": "United States Attorney for the Southern District of New York",
+            "company": null,
+            "start": "2025-04-22",
+            "end": "2026-07-29"
+          },
           {
             "title": "Director of National Intelligence",
             "company": null,
@@ -370,9 +382,9 @@
         "occupations": [
           "film producer",
           "financier",
-          "businessperson",
           "television producer",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "University of California, Berkeley"
@@ -428,8 +440,8 @@
         "birthPlace": "Brooklyn",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Leonsis%20headshot%202013.jpg",
         "occupations": [
-          "journalist",
-          "inventor"
+          "inventor",
+          "journalist"
         ],
         "education": [
           "Brooklyn Technical High School",

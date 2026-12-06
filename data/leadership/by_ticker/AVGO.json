@@ -1,6 +1,6 @@
 {
   "ticker": "AVGO",
-  "fetchedAt": "2026-11-29T15:19:36.176294Z",
+  "fetchedAt": "2026-12-06T15:30:12.563132Z",
   "people": [
     {
       "qid": "Q47672827",
@@ -17,8 +17,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard Business School",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -206,8 +206,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "investor",
-          "businessperson"
+          "businessperson",
+          "investor"
         ],
         "education": [],
         "employers": [],
@@ -313,8 +313,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard Business School",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Harvard Business School"
         ],
         "employers": [
           {

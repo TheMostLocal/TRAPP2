@@ -1,6 +1,6 @@
 {
   "ticker": "A",
-  "fetchedAt": "2026-11-29T15:19:36.167871Z",
+  "fetchedAt": "2026-12-06T15:30:12.553954Z",
   "people": [
     {
       "qid": "Q125453309",
@@ -284,8 +284,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "computer scientist",
-          "business executive"
+          "business executive",
+          "computer scientist"
         ],
         "education": [],
         "employers": [
@@ -333,8 +333,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "physician",
-          "business executive"
+          "business executive",
+          "physician"
         ],
         "education": [
           "Lund University"
@@ -373,12 +373,12 @@
         "birthPlace": "Lynn",
         "image": null,
         "occupations": [
-          "business executive",
-          "biologist"
+          "biologist",
+          "business executive"
         ],
         "education": [
-          "Cornell University",
-          "University of Massachusetts"
+          "University of Massachusetts",
+          "Cornell University"
         ],
         "employers": [],
         "positions": [
@@ -421,9 +421,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "gastroenterologist",
+          "physician",
           "university teacher",
-          "physician"
+          "gastroenterologist"
         ],
         "education": [
           "Harvard College",
@@ -521,12 +521,12 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "investor",
-          "chairperson"
+          "chairperson",
+          "investor"
         ],
         "education": [
-          "Imperial College London",
           "University of London",
+          "Imperial College London",
           "Harvard Business School",
           "Harvard University"
         ],

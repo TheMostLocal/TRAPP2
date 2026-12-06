@@ -1,6 +1,6 @@
 {
   "ticker": "DIS",
-  "fetchedAt": "2026-11-29T15:19:36.186234Z",
+  "fetchedAt": "2026-12-06T15:30:12.576746Z",
   "people": [
     {
       "qid": "Q86408516",
@@ -105,9 +105,9 @@
         "birthPlace": "Mount Kisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MichaelEisnerOct10.jpg",
         "occupations": [
+          "businessperson",
           "chief executive officer",
-          "entrepreneur",
-          "businessperson"
+          "entrepreneur"
         ],
         "education": [
           "Lawrenceville School",
@@ -162,9 +162,9 @@
         "occupations": [
           "film producer",
           "business executive",
-          "television producer",
           "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "television producer"
         ],
         "education": [
           "The Center for Early Education",
@@ -174,6 +174,11 @@
         ],
         "employers": [
           {
+            "company": "American Broadcasting Company",
+            "start": "1974-01-01",
+            "end": "1999-02-25"
+          },
+          {
             "company": "The Walt Disney Company",
             "start": "2022-11-20",
             "end": "2026-12-31"
@@ -182,11 +187,6 @@
             "company": "The Walt Disney Company",
             "start": "1996-01-01",
             "end": "2021-12-31"
-          },
-          {
-            "company": "American Broadcasting Company",
-            "start": "1974-01-01",
-            "end": "1999-02-25"
           }
         ],
         "positions": [
@@ -239,9 +239,9 @@
           "manager"
         ],
         "education": [
+          "University of Pennsylvania",
           "Joseph M. Katz Graduate School of Business",
-          "University of Pittsburgh",
-          "University of Pennsylvania"
+          "University of Pittsburgh"
         ],
         "employers": [],
         "positions": [
@@ -266,8 +266,8 @@
         "birthPlace": "Poughkeepsie",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Parker%20-%20World%20Economic%20Forum%202008.jpg",
         "occupations": [
-          "director",
-          "entrepreneur"
+          "entrepreneur",
+          "director"
         ],
         "education": [
           "Westhill High School",
@@ -299,9 +299,9 @@
           "manager"
         ],
         "education": [
+          "University of Pennsylvania",
           "Joseph M. Katz Graduate School of Business",
-          "University of Pittsburgh",
-          "University of Pennsylvania"
+          "University of Pittsburgh"
         ],
         "employers": [],
         "positions": [
@@ -331,10 +331,10 @@
           "banker"
         ],
         "education": [
-          "Harvard Law School",
-          "Brookline High School",
           "University of Pennsylvania Carey Law School",
-          "The Wharton School"
+          "The Wharton School",
+          "Harvard Law School",
+          "Brookline High School"
         ],
         "employers": [
           {
@@ -472,12 +472,18 @@
           "Princeton School of Public and International Affairs",
           "St Antony's College",
           "Harvard Law School",
+          "Princeton University",
           "University of Oxford",
-          "The Branson School",
-          "Princeton University"
+          "The Branson School"
         ],
         "employers": [],
         "positions": [
+          {
+            "title": "United States Trade Representative",
+            "company": null,
+            "start": "2013-06-21",
+            "end": "2017-01-20"
+          },
           {
             "title": "Deputy National Security Advisor",
             "company": null,
@@ -612,8 +618,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "Indiana University",

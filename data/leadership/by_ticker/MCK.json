@@ -1,6 +1,6 @@
 {
   "ticker": "MCK",
-  "fetchedAt": "2026-11-29T15:08:36.137396Z",
+  "fetchedAt": "2026-12-06T15:17:22.559441Z",
   "people": [
     {
       "qid": "Q107769686",
@@ -318,10 +318,10 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20carmona.jpg",
         "occupations": [
-          "politician",
           "surgeon",
           "paramedic",
-          "nurse"
+          "nurse",
+          "politician"
         ],
         "education": [
           "DeWitt Clinton High School",

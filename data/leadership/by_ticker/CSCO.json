@@ -1,6 +1,6 @@
 {
   "ticker": "CSCO",
-  "fetchedAt": "2026-11-29T15:19:36.183524Z",
+  "fetchedAt": "2026-12-06T15:30:12.573060Z",
   "people": [
     {
       "qid": "Q21041473",
@@ -52,8 +52,8 @@
           "chief executive officer"
         ],
         "education": [
-          "University of Wisconsin\u2013Madison",
           "Stanford University",
+          "University of Wisconsin\u2013Madison",
           "Wisconsin School of Business",
           "Wauwatosa East High School",
           "Stanford Graduate School of Business"
@@ -218,8 +218,8 @@
       "career": {
         "qid": "Q114626552",
         "name": "Mark Garrett",
-        "dateOfBirth": null,
-        "birthPlace": null,
+        "dateOfBirth": "1965-08-19",
+        "birthPlace": "Gettysburg",
         "image": null,
         "occupations": [],
         "education": [
@@ -250,6 +250,11 @@
         ],
         "employers": [
           {
+            "company": "Forest Laboratories",
+            "start": "2010-01-01",
+            "end": "2014-01-01"
+          },
+          {
             "company": "Actavis",
             "start": null,
             "end": null
@@ -268,11 +273,6 @@
             "company": "Bausch & Lomb",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Forest Laboratories",
-            "start": "2010-01-01",
-            "end": "2014-01-01"
           }
         ],
         "positions": []
@@ -326,8 +326,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SXSW-2024-alih-OB7A0861-Lisa%20Su.jpg",
         "occupations": [
           "electrical engineer",
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Massachusetts Institute of Technology"
@@ -486,14 +486,14 @@
         ],
         "employers": [
           {
-            "company": "University of Colorado Boulder",
-            "start": "1985-01-01",
-            "end": "1999-01-01"
-          },
-          {
             "company": "Duke University",
             "start": "1999-01-01",
             "end": "2007-01-01"
+          },
+          {
+            "company": "University of Colorado Boulder",
+            "start": "1985-01-01",
+            "end": "1999-01-01"
           }
         ],
         "positions": []

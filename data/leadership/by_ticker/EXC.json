@@ -1,6 +1,6 @@
 {
   "ticker": "EXC",
-  "fetchedAt": "2026-11-29T15:19:36.189427Z",
+  "fetchedAt": "2026-12-06T15:30:12.581619Z",
   "people": [
     {
       "qid": "Q114959854",
@@ -165,9 +165,9 @@
           "economist"
         ],
         "education": [
-          "Francis Lewis High School",
+          "Cornell University",
           "Yale University",
-          "Cornell University"
+          "Francis Lewis High School"
         ],
         "employers": [
           {

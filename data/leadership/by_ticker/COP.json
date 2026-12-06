@@ -1,6 +1,6 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T15:19:36.181842Z",
+  "fetchedAt": "2026-12-06T15:30:12.570949Z",
   "people": [
     {
       "qid": "Q7384237",
@@ -159,8 +159,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford University",
-          "Harvard University"
+          "Harvard University",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -181,8 +181,8 @@
           "businessperson"
         ],
         "education": [
-          "The Wharton School",
-          "Stanford University"
+          "Stanford University",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []
@@ -242,8 +242,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jody%20Freeman%20at%20Metcalf%20Institute.jpg",
         "occupations": [
-          "lawyer",
-          "jurist"
+          "jurist",
+          "lawyer"
         ],
         "education": [
           "University of Toronto",
@@ -289,16 +289,16 @@
         "birthPlace": "Pinehurst",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ADM%20William%20H.%20McRaven%202012.jpg",
         "occupations": [
-          "admiral",
           "university teacher",
           "author",
+          "admiral",
           "military officer"
         ],
         "education": [
-          "Moody College of Communication",
-          "Theodore Roosevelt High School",
           "Naval Postgraduate School",
-          "University of Texas at Austin"
+          "University of Texas at Austin",
+          "Moody College of Communication",
+          "Theodore Roosevelt High School"
         ],
         "employers": [
           {
