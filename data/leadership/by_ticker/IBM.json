@@ -1,6 +1,6 @@
 {
   "ticker": "IBM",
-  "fetchedAt": "2026-12-06T15:17:22.555162Z",
+  "fetchedAt": "2026-12-06T16:02:36.222236Z",
   "people": [
     {
       "qid": "Q84053114",
@@ -202,8 +202,8 @@
         "birthPlace": "Kansas City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "business executive",
           "merchant",
+          "business executive",
           "entrepreneur"
         ],
         "education": [

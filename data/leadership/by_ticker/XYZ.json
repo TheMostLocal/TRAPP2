@@ -1,6 +1,6 @@
 {
   "ticker": "XYZ",
-  "fetchedAt": "2026-11-29T15:16:01.895766Z",
+  "fetchedAt": "2026-12-06T16:02:36.263114Z",
   "people": [
     {
       "qid": "Q335552",
@@ -16,16 +16,16 @@
         "occupations": [
           "blogger",
           "programmer",
+          "computer scientist",
           "business executive",
           "billionaire",
           "entrepreneur",
-          "computer scientist",
           "businessperson"
         ],
         "education": [
+          "New York University",
           "Bishop DuBourg High School",
-          "Missouri University of Science and Technology",
-          "New York University"
+          "Missouri University of Science and Technology"
         ],
         "employers": [
           {
@@ -76,16 +76,16 @@
         "occupations": [
           "blogger",
           "programmer",
+          "computer scientist",
           "business executive",
           "billionaire",
           "entrepreneur",
-          "computer scientist",
           "businessperson"
         ],
         "education": [
+          "New York University",
           "Bishop DuBourg High School",
-          "Missouri University of Science and Technology",
-          "New York University"
+          "Missouri University of Science and Technology"
         ],
         "employers": [
           {

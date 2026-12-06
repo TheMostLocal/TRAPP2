@@ -1,6 +1,6 @@
 {
   "ticker": "AXP",
-  "fetchedAt": "2026-12-06T15:30:12.563666Z",
+  "fetchedAt": "2026-12-06T16:02:36.197655Z",
   "people": [
     {
       "qid": "Q52272598",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Yale University"
@@ -83,9 +83,9 @@
         "birthPlace": "Cedar City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Leavitt.jpg",
         "occupations": [
-          "elector",
-          "blogger",
           "public figure",
+          "blogger",
+          "elector",
           "governor",
           "politician",
           "economist"
@@ -285,8 +285,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Yale University"
@@ -310,6 +310,7 @@
           "lawyer"
         ],
         "education": [
+          "University of Pennsylvania",
           "Lafayette College",
           "King's College",
           "University of Pennsylvania",

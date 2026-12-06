@@ -1,6 +1,6 @@
 {
   "ticker": "INTC",
-  "fetchedAt": "2026-12-06T15:17:22.555873Z",
+  "fetchedAt": "2026-12-06T16:02:36.223505Z",
   "people": [
     {
       "qid": "Q1148995",
@@ -43,9 +43,9 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
-          "computer scientist",
-          "entrepreneur",
           "professor",
+          "entrepreneur",
+          "computer scientist",
           "engineer",
           "writer",
           "scientist"
@@ -106,16 +106,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "entrepreneur",
           "chemist",
+          "physicist",
           "engineer",
           "physicist"
         ],
         "education": [
+          "University of California, Berkeley",
           "Sequoia High School",
           "San Jos\u00e9 State University",
-          "California Institute of Technology",
-          "University of California, Berkeley"
+          "California Institute of Technology"
         ],
         "employers": [
           {
@@ -139,10 +139,10 @@
         "birthPlace": "Burlington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
+          "businessperson",
           "inventor",
-          "physicist",
           "computer scientist",
-          "businessperson"
+          "physicist"
         ],
         "education": [
           "Grinnell College",
@@ -170,9 +170,9 @@
         "birthPlace": "Santa Clara County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Krzanich%2C%20Intel%20Chief%20Executive%20Officer.jpg",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "chemist",
-          "engineer",
           "businessperson"
         ],
         "education": [
@@ -364,13 +364,13 @@
             "end": null
           },
           {
-            "company": "Stanford University",
-            "start": null,
+            "company": "Princeton University",
+            "start": "2020-01-01",
             "end": null
           },
           {
-            "company": "Princeton University",
-            "start": "2020-01-01",
+            "company": "Stanford University",
+            "start": null,
             "end": null
           }
         ],
@@ -420,12 +420,12 @@
           "physician"
         ],
         "education": [
-          "Stony Brook University",
-          "The Bush School",
           "The Wharton School",
-          "University of Pennsylvania",
           "Harvard Medical School",
-          "Harvard University"
+          "University of Pennsylvania",
+          "Harvard University",
+          "Stony Brook University",
+          "The Bush School"
         ],
         "employers": [
           {
@@ -434,13 +434,13 @@
             "end": null
           },
           {
-            "company": "Robert Wood Johnson Foundation",
-            "start": "2001-04-01",
+            "company": "Perelman School of Medicine at the University of Pennsylvania",
+            "start": null,
             "end": null
           },
           {
-            "company": "United States Department of Health and Human Services",
-            "start": null,
+            "company": "Robert Wood Johnson Foundation",
+            "start": "2001-04-01",
             "end": null
           }
         ],
@@ -452,16 +452,16 @@
             "end": "2026-03-02"
           },
           {
+            "title": "board member",
+            "company": null,
+            "start": "2014-02-21",
+            "end": "2026-03-02"
+          },
+          {
             "title": "chief executive officer",
             "company": null,
             "start": "2003-01-01",
             "end": "2017-04-01"
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2020-05-26",
-            "end": null
           }
         ]
       }
@@ -648,9 +648,9 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
-          "computer scientist",
-          "entrepreneur",
           "professor",
+          "entrepreneur",
+          "computer scientist",
           "engineer",
           "writer",
           "scientist"
@@ -711,16 +711,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "entrepreneur",
           "chemist",
+          "physicist",
           "engineer",
           "physicist"
         ],
         "education": [
+          "University of California, Berkeley",
           "Sequoia High School",
           "San Jos\u00e9 State University",
-          "California Institute of Technology",
-          "University of California, Berkeley"
+          "California Institute of Technology"
         ],
         "employers": [
           {
@@ -744,10 +744,10 @@
         "birthPlace": "Burlington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
+          "businessperson",
           "inventor",
-          "physicist",
           "computer scientist",
-          "businessperson"
+          "physicist"
         ],
         "education": [
           "Grinnell College",

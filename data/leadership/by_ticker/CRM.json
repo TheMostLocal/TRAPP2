@@ -1,6 +1,6 @@
 {
   "ticker": "CRM",
-  "fetchedAt": "2026-12-06T15:30:12.572446Z",
+  "fetchedAt": "2026-12-06T16:02:36.205999Z",
   "people": [
     {
       "qid": "Q1521908",
@@ -14,9 +14,9 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Benioff.jpg",
         "occupations": [
-          "chief executive officer",
           "Internet entrepreneur",
           "philanthropist",
+          "chief executive officer",
           "businessperson",
           "chairperson"
         ],
@@ -59,9 +59,9 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Benioff.jpg",
         "occupations": [
-          "chief executive officer",
           "Internet entrepreneur",
           "philanthropist",
+          "chief executive officer",
           "businessperson",
           "chairperson"
         ],

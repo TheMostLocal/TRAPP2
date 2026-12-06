@@ -5,16 +5,16 @@
   "birthPlace": "San Francisco",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg",
   "occupations": [
+    "founder",
+    "designer",
     "technology entrepreneur",
     "film producer",
-    "designer",
     "general manager",
     "executive producer",
     "financier",
-    "founder",
-    "entrepreneur",
+    "computer scientist",
     "inventor",
-    "computer scientist"
+    "entrepreneur"
   ],
   "education": [
     "Homestead High School",
@@ -22,6 +22,11 @@
     "De Anza College"
   ],
   "employers": [
+    {
+      "company": "Atari, Inc.",
+      "start": null,
+      "end": null
+    },
     {
       "company": "Apple Inc.",
       "start": null,

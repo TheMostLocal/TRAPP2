@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-11-29T15:16:01.891881Z",
+  "fetchedAt": "2026-12-06T16:02:36.254560Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -16,9 +16,9 @@
         "occupations": [
           "insurance executive",
           "business executive",
+          "entrepreneur",
           "chief executive officer",
-          "businessperson",
-          "entrepreneur"
+          "businessperson"
         ],
         "education": [
           "University of Pennsylvania",
@@ -124,8 +124,8 @@
           "businessperson"
         ],
         "education": [
-          "Williams College",
-          "Columbia University"
+          "Columbia University",
+          "Williams College"
         ],
         "employers": [],
         "positions": []
@@ -210,8 +210,8 @@
           "lawyer"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Yale University"
+          "Yale University",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -253,9 +253,9 @@
           "entrepreneur"
         ],
         "education": [
-          "University of Johannesburg",
           "University of South Africa",
-          "University of the Witwatersrand"
+          "University of the Witwatersrand",
+          "University of Johannesburg"
         ],
         "employers": [
           {
@@ -299,7 +299,7 @@
         "qid": "Q5126682",
         "name": "Clarence Otis, Jr.",
         "dateOfBirth": "1956-04-11",
-        "birthPlace": null,
+        "birthPlace": "Vicksburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Clarence%20Otis%20Jr.png",
         "occupations": [
           "businessperson"

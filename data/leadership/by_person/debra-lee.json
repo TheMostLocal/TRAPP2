@@ -26,22 +26,22 @@
       "end": "2018-01-01"
     },
     {
-      "company": "Monsanto",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Kodak",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "BET",
       "start": null,
       "end": null
     },
     {
       "company": "Marriott International",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Monsanto",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Kodak",
       "start": null,
       "end": null
     },

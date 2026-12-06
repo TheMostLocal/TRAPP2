@@ -1,6 +1,6 @@
 {
   "ticker": "COR",
-  "fetchedAt": "2026-12-06T15:30:12.571385Z",
+  "fetchedAt": "2026-12-06T16:02:36.205009Z",
   "people": [
     {
       "qid": "Q28501080",
@@ -51,8 +51,8 @@
         "occupations": [],
         "education": [
           "Perelman School of Medicine at the University of Pennsylvania",
-          "The Wharton School",
-          "Harvard University"
+          "Harvard University",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []

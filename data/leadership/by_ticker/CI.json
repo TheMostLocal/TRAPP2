@@ -1,6 +1,6 @@
 {
   "ticker": "CI",
-  "fetchedAt": "2026-12-06T15:30:12.568941Z",
+  "fetchedAt": "2026-12-06T16:02:36.202611Z",
   "people": [
     {
       "qid": "Q109562106",
@@ -105,8 +105,8 @@
           "chief digital officer"
         ],
         "education": [
-          "University of Michigan",
-          "UCLA Anderson School of Management"
+          "UCLA Anderson School of Management",
+          "University of Michigan"
         ],
         "employers": [
           {
@@ -238,12 +238,12 @@
           "physician"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
           "University of Texas at Austin",
           "John F. Kennedy School of Government",
+          "Harvard University",
+          "Massachusetts Institute of Technology",
           "Harvard\u2013MIT Division of Health Sciences and Technology",
-          "Austin High School",
-          "Harvard University"
+          "Austin High School"
         ],
         "employers": [],
         "positions": [

@@ -10,10 +10,10 @@
     "lawyer"
   ],
   "education": [
-    "Northeast High School",
-    "Julia R. Masterman School",
     "Pennsylvania State University",
-    "Harvard Law School"
+    "Harvard Law School",
+    "Northeast High School",
+    "Julia R. Masterman School"
   ],
   "employers": [
     {
@@ -43,6 +43,7 @@
   ],
   "currentTickers": [
     "MRK",
-    "MRK"
+    "MRK",
+    "XOM"
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "BAC",
-  "fetchedAt": "2026-12-06T15:30:12.564928Z",
+  "fetchedAt": "2026-12-06T16:02:36.198877Z",
   "people": [
     {
       "qid": "Q912811",
@@ -140,8 +140,8 @@
         "birthPlace": "Los Angeles",
         "image": null,
         "occupations": [
-          "newspaper editor",
-          "editor"
+          "editor",
+          "newspaper editor"
         ],
         "education": [
           "City College of San Francisco",
@@ -220,9 +220,9 @@
         "birthPlace": "New Orleans",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Keynote%20%2826689303657%29.jpg",
         "occupations": [
+          "businessperson",
           "chief executive officer",
-          "entrepreneur",
-          "businessperson"
+          "entrepreneur"
         ],
         "education": [
           "St. Augustine High School",

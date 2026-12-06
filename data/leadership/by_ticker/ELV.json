@@ -1,6 +1,6 @@
 {
   "ticker": "ELV",
-  "fetchedAt": "2026-12-06T15:30:12.579919Z",
+  "fetchedAt": "2026-12-06T16:02:36.212964Z",
   "people": [
     {
       "qid": "Q5517112",
@@ -57,8 +57,8 @@
           "businessperson"
         ],
         "education": [
-          "Yale University",
-          "Williams College"
+          "Williams College",
+          "Yale University"
         ],
         "employers": [],
         "positions": []

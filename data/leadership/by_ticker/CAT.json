@@ -1,6 +1,6 @@
 {
   "ticker": "CAT",
-  "fetchedAt": "2026-12-06T15:30:12.567598Z",
+  "fetchedAt": "2026-12-06T16:02:36.201316Z",
   "people": [
     {
       "qid": "Q137168946",
@@ -111,10 +111,10 @@
           "politician"
         ],
         "education": [
-          "Williams College",
           "Aiglon College",
           "International School Bangkok",
           "George Washington University",
+          "Williams College",
           "Stanford University"
         ],
         "employers": [
@@ -141,9 +141,9 @@
         "occupations": [
           "adviser",
           "law clerk",
+          "politician",
           "prosecutor",
-          "lawyer",
-          "politician"
+          "lawyer"
         ],
         "education": [
           "Villanova University School of Law",
@@ -326,9 +326,9 @@
           "chief executive officer"
         ],
         "education": [
-          "Booth School of Business",
           "University of Chicago",
           "Amherst College",
+          "Booth School of Business",
           "Edina High School"
         ],
         "employers": [],

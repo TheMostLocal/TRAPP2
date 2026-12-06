@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-12-06T15:30:12.555123Z",
+  "fetchedAt": "2026-12-06T16:02:36.189350Z",
   "people": [
     {
       "qid": "Q709063",
@@ -14,9 +14,9 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
-          "molecular biologist",
+          "biochemist",
           "businessperson",
-          "biochemist"
+          "molecular biologist"
         ],
         "education": [
           "University of California, San Francisco",
@@ -53,22 +53,22 @@
         "occupations": [
           "climate activist",
           "orator",
+          "university teacher",
           "blogger",
+          "businessperson",
           "environmentalist",
           "financier",
-          "journalist",
           "farmer",
-          "university teacher",
+          "journalist",
           "politician",
-          "businessperson",
           "writer"
         ],
         "education": [
-          "Harvard College",
-          "Vanderbilt University",
           "Vanderbilt University Divinity School",
           "St. Albans School",
-          "Defense Information School"
+          "Defense Information School",
+          "Harvard College",
+          "Vanderbilt University"
         ],
         "employers": [
           {
@@ -231,9 +231,9 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
-          "molecular biologist",
+          "biochemist",
           "businessperson",
-          "biochemist"
+          "molecular biologist"
         ],
         "education": [
           "University of California, San Francisco",
@@ -317,8 +317,8 @@
           "University of Colorado",
           "De Anza College",
           "University of Colorado Boulder",
-          "Homestead High School",
-          "University of California, Berkeley"
+          "University of California, Berkeley",
+          "Homestead High School"
         ],
         "employers": [
           {
@@ -357,16 +357,16 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg",
         "occupations": [
+          "founder",
+          "designer",
           "technology entrepreneur",
           "film producer",
-          "designer",
           "general manager",
           "executive producer",
           "financier",
-          "founder",
-          "entrepreneur",
+          "computer scientist",
           "inventor",
-          "computer scientist"
+          "entrepreneur"
         ],
         "education": [
           "Homestead High School",
@@ -374,6 +374,11 @@
           "De Anza College"
         ],
         "employers": [
+          {
+            "company": "Atari, Inc.",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Apple Inc.",
             "start": null,

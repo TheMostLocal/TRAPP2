@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-11-29T15:16:01.892855Z",
+  "fetchedAt": "2026-12-06T16:02:36.256265Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -14,8 +14,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Brown University",
@@ -84,8 +84,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yasir%20Al-Rumayyan%20Argentina%20v%20Spain%2019%20July%202026-285.jpg",
         "occupations": [
           "sports executive",
-          "businessperson",
-          "chairperson"
+          "chairperson",
+          "businessperson"
         ],
         "education": [
           "King Faisal University"
@@ -107,8 +107,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford Graduate School of Business",
-          "Yale University"
+          "Yale University",
+          "Stanford Graduate School of Business"
         ],
         "employers": [],
         "positions": []
@@ -193,9 +193,9 @@
           "lawyer"
         ],
         "education": [
+          "Harvard University",
           "Stanford Law School",
-          "Bellarmine College Preparatory",
-          "Harvard University"
+          "Bellarmine College Preparatory"
         ],
         "employers": [],
         "positions": [
@@ -245,8 +245,8 @@
         ],
         "education": [
           "The Wharton School",
-          "Harvard Business School",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -302,8 +302,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Brown University",
@@ -346,14 +346,14 @@
         "birthPlace": "Antioch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Thain%20briefing.jpg",
         "occupations": [
-          "entrepreneur",
-          "investment banker"
+          "investment banker",
+          "entrepreneur"
         ],
         "education": [
-          "Yale University",
-          "Harvard Business School",
           "Antioch Community High School",
           "Howard University",
+          "Yale University",
+          "Harvard Business School",
           "Massachusetts Institute of Technology",
           "Harvard University"
         ],
@@ -383,10 +383,10 @@
           "business executive"
         ],
         "education": [
-          "Columbia University",
           "Fu Foundation School of Engineering and Applied Science",
           "Cathedral High School",
-          "New York University Tandon School of Engineering"
+          "New York University Tandon School of Engineering",
+          "Columbia University"
         ],
         "employers": [
           {

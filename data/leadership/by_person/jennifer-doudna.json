@@ -6,10 +6,10 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Jennifer%20Doudna%20ForMemRS%20%28cropped%29.jpg",
   "occupations": [
     "molecular biologist",
-    "chemist",
+    "crystallographer",
     "biochemist",
     "university teacher",
-    "crystallographer"
+    "chemist"
   ],
   "education": [
     "Pomona College",
@@ -20,6 +20,11 @@
     {
       "company": "University of California, San Francisco",
       "start": null,
+      "end": null
+    },
+    {
+      "company": "University of California, Berkeley",
+      "start": "2002-01-01",
       "end": null
     },
     {

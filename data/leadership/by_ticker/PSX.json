@@ -1,6 +1,6 @@
 {
   "ticker": "PSX",
-  "fetchedAt": "2026-11-29T15:16:01.888303Z",
+  "fetchedAt": "2026-12-06T16:02:36.244877Z",
   "people": [
     {
       "qid": "Q114393056",
@@ -206,7 +206,7 @@
         "name": "Greg Hayes",
         "dateOfBirth": "1965-01-01",
         "birthPlace": "United States",
-        "image": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
         "occupations": [
           "manager"
         ],
@@ -261,7 +261,7 @@
       "career": {
         "qid": "Q5569148",
         "name": "Glenn Tilton",
-        "dateOfBirth": "1948-01-01",
+        "dateOfBirth": "1948-04-01",
         "birthPlace": null,
         "image": null,
         "occupations": [

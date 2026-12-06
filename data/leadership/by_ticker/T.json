@@ -1,6 +1,6 @@
 {
   "ticker": "T",
-  "fetchedAt": "2026-11-29T15:16:01.890704Z",
+  "fetchedAt": "2026-12-06T16:02:36.252294Z",
   "people": [
     {
       "qid": "Q61985799",
@@ -23,12 +23,12 @@
         ],
         "employers": [
           {
-            "company": "AT&T",
+            "company": "WarnerMedia",
             "start": null,
             "end": null
           },
           {
-            "company": "WarnerMedia",
+            "company": "AT&T",
             "start": null,
             "end": null
           }
@@ -49,8 +49,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Princeton University",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -96,12 +96,12 @@
         ],
         "employers": [
           {
-            "company": "AT&T",
+            "company": "WarnerMedia",
             "start": null,
             "end": null
           },
           {
-            "company": "WarnerMedia",
+            "company": "AT&T",
             "start": null,
             "end": null
           }
@@ -235,9 +235,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Houston C.T. Bauer College of Business",
           "University of Houston",
-          "University of Alabama",
-          "University of Houston C.T. Bauer College of Business"
+          "University of Alabama"
         ],
         "employers": [],
         "positions": []
@@ -281,10 +281,10 @@
           "manager"
         ],
         "education": [
-          "Collegiate School",
-          "Allen-Stevenson School",
           "Harvard Business School",
-          "Harvard University"
+          "Harvard University",
+          "Collegiate School",
+          "Allen-Stevenson School"
         ],
         "employers": [],
         "positions": []
@@ -346,22 +346,22 @@
             "end": "2018-01-01"
           },
           {
-            "company": "Monsanto",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Kodak",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "BET",
             "start": null,
             "end": null
           },
           {
             "company": "Marriott International",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Monsanto",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Kodak",
             "start": null,
             "end": null
           },

@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-12-06T15:17:22.559897Z",
+  "fetchedAt": "2026-12-06T16:02:36.232525Z",
   "people": [
     {
       "qid": "Q36215",
@@ -17,8 +17,8 @@
           "patron of the arts",
           "programmer",
           "philanthropist",
-          "entrepreneur",
           "chief executive officer",
+          "entrepreneur",
           "computer scientist"
         ],
         "education": [
@@ -59,6 +59,7 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
         "occupations": [
           "executive",
+          "entrepreneur",
           "economist",
           "computer scientist",
           "entrepreneur",
@@ -214,8 +215,8 @@
           "businessperson"
         ],
         "education": [
-          "Lynbrook High School",
-          "Harvard University"
+          "Harvard University",
+          "Lynbrook High School"
         ],
         "employers": [
           {
@@ -247,6 +248,16 @@
         ],
         "employers": [
           {
+            "company": "Broadcom",
+            "start": "2006-03-01",
+            "end": null
+          },
+          {
+            "company": "Union Carbide",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Commodore International",
             "start": "1992-01-01",
             "end": "1994-01-01"
@@ -258,16 +269,6 @@
           },
           {
             "company": "General Motors",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Broadcom",
-            "start": "2006-03-01",
-            "end": null
-          },
-          {
-            "company": "Union Carbide",
             "start": null,
             "end": null
           },
@@ -394,8 +395,8 @@
         "birthPlace": "Logan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Kimmitt%2C%20official%20Treasury%20photo.jpg",
         "occupations": [
-          "politician",
-          "diplomat"
+          "diplomat",
+          "politician"
         ],
         "education": [
           "Georgetown University Law Center",
@@ -442,17 +443,17 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "manager",
-          "banker",
-          "writer",
           "investor",
           "entrepreneur",
-          "computer scientist"
+          "banker",
+          "manager",
+          "computer scientist",
+          "writer"
         ],
         "education": [
+          "Stanford University",
           "Stanford Law School",
-          "San Mateo High School",
-          "Stanford University"
+          "San Mateo High School"
         ],
         "employers": [
           {
@@ -489,15 +490,15 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
-          "venture capitalist",
           "programmer",
           "software engineer",
-          "investor",
-          "blogger",
           "inventor",
-          "entrepreneur",
+          "venture capitalist",
+          "blogger",
+          "investor",
           "computer scientist",
-          "engineer"
+          "engineer",
+          "entrepreneur"
         ],
         "education": [
           "New Lisbon High School",
@@ -540,8 +541,8 @@
           "patron of the arts",
           "programmer",
           "philanthropist",
-          "entrepreneur",
           "chief executive officer",
+          "entrepreneur",
           "computer scientist"
         ],
         "education": [
@@ -612,8 +613,8 @@
           "patron of the arts",
           "programmer",
           "philanthropist",
-          "entrepreneur",
           "chief executive officer",
+          "entrepreneur",
           "computer scientist"
         ],
         "education": [

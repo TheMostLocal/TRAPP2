@@ -1,6 +1,6 @@
 {
   "ticker": "PYPL",
-  "fetchedAt": "2026-11-29T15:16:01.888504Z",
+  "fetchedAt": "2026-12-06T16:02:36.245294Z",
   "people": [
     {
       "qid": "Q5214356",
@@ -47,9 +47,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Dartmouth College",
           "Stanford University",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Dartmouth College"
         ],
         "employers": [
           {

@@ -18,14 +18,14 @@
   ],
   "employers": [
     {
-      "company": "United States Navy",
-      "start": "1977-01-01",
-      "end": "2014-01-01"
-    },
-    {
       "company": "University of Texas System",
       "start": "2015-01-01",
       "end": "2018-01-01"
+    },
+    {
+      "company": "United States Navy",
+      "start": "1977-01-01",
+      "end": "2014-01-01"
     }
   ],
   "positions": [],

@@ -1,6 +1,6 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-12-06T15:30:12.571793Z",
+  "fetchedAt": "2026-12-06T16:02:36.205421Z",
   "people": [
     {
       "qid": "Q114361370",
@@ -87,6 +87,16 @@
             "company": "CVS Pharmacy",
             "start": "1992-01-01",
             "end": "2018-01-01"
+          },
+          {
+            "company": "Goldman Sachs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Hudson's Bay Company",
+            "start": "2018-02-19",
+            "end": "2020-03-13"
           }
         ],
         "positions": [
@@ -135,8 +145,8 @@
         "birthPlace": "Wyandotte",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "Choate Rosemary Hall",
@@ -289,9 +299,9 @@
         "birthPlace": "Nebraska",
         "image": null,
         "occupations": [
-          "businessperson",
+          "chief executive officer",
           "computer scientist",
-          "chief executive officer"
+          "businessperson"
         ],
         "education": [
           "Stanford University"
@@ -337,8 +347,8 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Jewell%20and%20the%20Northwest%20Youth%20Corps%20%288818705428%29.jpg",
         "occupations": [
-          "engineer",
           "politician",
+          "engineer",
           "businessperson"
         ],
         "education": [
@@ -450,9 +460,9 @@
           "investor"
         ],
         "education": [
-          "Omaha Central High School",
           "California Institute of Technology",
           "Harvard Law School",
+          "Omaha Central High School",
           "University of Michigan College of Literature, Science, and the Arts"
         ],
         "employers": [

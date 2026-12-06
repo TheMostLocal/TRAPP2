@@ -1,6 +1,6 @@
 {
   "ticker": "PLTR",
-  "fetchedAt": "2026-11-29T15:16:01.887787Z",
+  "fetchedAt": "2026-12-06T16:02:36.243511Z",
   "people": [
     {
       "qid": "Q16204157",
@@ -36,17 +36,17 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "manager",
-          "banker",
           "investor",
-          "computer scientist",
           "entrepreneur",
+          "banker",
+          "manager",
+          "computer scientist",
           "writer"
         ],
         "education": [
+          "Stanford University",
           "Stanford Law School",
-          "San Mateo High School",
-          "Stanford University"
+          "San Mateo High School"
         ],
         "employers": [
           {
@@ -179,17 +179,17 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "manager",
-          "banker",
           "investor",
-          "computer scientist",
           "entrepreneur",
+          "banker",
+          "manager",
+          "computer scientist",
           "writer"
         ],
         "education": [
+          "Stanford University",
           "Stanford Law School",
-          "San Mateo High School",
-          "Stanford University"
+          "San Mateo High School"
         ],
         "employers": [
           {

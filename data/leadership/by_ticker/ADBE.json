@@ -1,6 +1,6 @@
 {
   "ticker": "ADBE",
-  "fetchedAt": "2026-12-06T15:30:12.558014Z",
+  "fetchedAt": "2026-12-06T16:02:36.192158Z",
   "people": [
     {
       "qid": "Q2622748",
@@ -181,8 +181,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [],
         "employers": [
@@ -453,19 +453,14 @@
         "occupations": [
           "university teacher",
           "software developer",
-          "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Xavier University",
           "Carnegie Mellon University"
         ],
         "employers": [
-          {
-            "company": "Adobe",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Palo Alto Research Center",
             "start": "1972-01-01",
@@ -475,6 +470,11 @@
             "company": "John Carroll University",
             "start": "1963-01-01",
             "end": "1968-01-01"
+          },
+          {
+            "company": "Adobe",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -499,10 +499,10 @@
         "birthPlace": "Salt Lake City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Warnock%202008.jpg",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "mathematician",
           "computer scientist",
-          "engineer",
           "businessperson"
         ],
         "education": [

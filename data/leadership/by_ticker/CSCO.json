@@ -1,6 +1,6 @@
 {
   "ticker": "CSCO",
-  "fetchedAt": "2026-12-06T15:30:12.573060Z",
+  "fetchedAt": "2026-12-06T16:02:36.206512Z",
   "people": [
     {
       "qid": "Q21041473",
@@ -60,6 +60,11 @@
         ],
         "employers": [
           {
+            "company": "Cisco",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Stratus Technologies",
             "start": null,
             "end": null
@@ -71,11 +76,6 @@
           },
           {
             "company": "Honeywell",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Cisco",
             "start": null,
             "end": null
           },
@@ -106,9 +106,9 @@
         "education": [
           "Indiana University",
           "Indiana University Kelley School of Business",
+          "West Virginia University College of Law",
           "Duke University",
-          "West Virginia University",
-          "West Virginia University College of Law"
+          "West Virginia University"
         ],
         "employers": [
           {

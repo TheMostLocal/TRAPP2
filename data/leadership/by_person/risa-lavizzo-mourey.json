@@ -9,12 +9,12 @@
     "physician"
   ],
   "education": [
-    "Stony Brook University",
-    "The Bush School",
     "The Wharton School",
-    "University of Pennsylvania",
     "Harvard Medical School",
-    "Harvard University"
+    "University of Pennsylvania",
+    "Harvard University",
+    "Stony Brook University",
+    "The Bush School"
   ],
   "employers": [
     {
@@ -23,13 +23,13 @@
       "end": null
     },
     {
-      "company": "Robert Wood Johnson Foundation",
-      "start": "2001-04-01",
+      "company": "Perelman School of Medicine at the University of Pennsylvania",
+      "start": null,
       "end": null
     },
     {
-      "company": "United States Department of Health and Human Services",
-      "start": null,
+      "company": "Robert Wood Johnson Foundation",
+      "start": "2001-04-01",
       "end": null
     }
   ],
@@ -41,16 +41,16 @@
       "end": "2026-03-02"
     },
     {
+      "title": "board member",
+      "company": null,
+      "start": "2014-02-21",
+      "end": "2026-03-02"
+    },
+    {
       "title": "chief executive officer",
       "company": null,
       "start": "2003-01-01",
       "end": "2017-04-01"
-    },
-    {
-      "title": "board of directors member",
-      "company": null,
-      "start": "2020-05-26",
-      "end": null
     }
   ],
   "currentTickers": [
