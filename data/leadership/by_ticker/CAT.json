@@ -1,6 +1,6 @@
 {
   "ticker": "CAT",
-  "fetchedAt": "2026-11-29T15:19:36.179523Z",
+  "fetchedAt": "2026-12-06T15:30:12.567598Z",
   "people": [
     {
       "qid": "Q137168946",
@@ -107,8 +107,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Susan%20Schwab%2C%20USTR%20official%20photo.jpg",
         "occupations": [
           "diplomat",
-          "politician",
-          "university teacher"
+          "university teacher",
+          "politician"
         ],
         "education": [
           "Williams College",
@@ -146,10 +146,10 @@
           "politician"
         ],
         "education": [
-          "Villanova University",
-          "Pennsylvania State University",
           "Villanova University School of Law",
-          "Nashua High School South"
+          "Nashua High School South",
+          "Villanova University",
+          "Pennsylvania State University"
         ],
         "employers": [],
         "positions": [
@@ -205,8 +205,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Kettering University"
+          "Kettering University",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": []
@@ -322,8 +322,8 @@
         "birthPlace": "Boston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mauricio%20Macri%20%26%20David%20W.%20MacLennan%20Davos%202018%20%28cropped%29.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Booth School of Business",

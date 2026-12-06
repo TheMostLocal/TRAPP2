@@ -1,6 +1,6 @@
 {
   "ticker": "GS",
-  "fetchedAt": "2026-11-29T15:19:36.193359Z",
+  "fetchedAt": "2026-12-06T15:30:12.587066Z",
   "people": [
     {
       "qid": "Q29641838",
@@ -50,15 +50,15 @@
         "birthPlace": "Nigeria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adebayo%20Ogunlesi.jpg",
         "occupations": [
+          "lawyer",
           "academic",
           "investment banker",
-          "businessperson",
-          "lawyer"
+          "businessperson"
         ],
         "education": [
-          "University of Oxford",
-          "Harvard Business School",
           "Harvard Law School",
+          "Harvard Business School",
+          "University of Oxford",
           "King's College, Lagos"
         ],
         "employers": [
@@ -88,9 +88,9 @@
         "birthPlace": "La Grange",
         "image": null,
         "occupations": [
-          "computer scientist",
           "businessperson",
-          "director"
+          "director",
+          "computer scientist"
         ],
         "education": [
           "SCU Leavey School of Business",
@@ -122,11 +122,11 @@
           "business executive"
         ],
         "education": [
-          "Northwestern University",
-          "Tufts University",
           "Tufts University School of Engineering",
           "Tower Hill School",
-          "Kellogg School of Management"
+          "Kellogg School of Management",
+          "Northwestern University",
+          "Tufts University"
         ],
         "employers": [
           {
@@ -413,13 +413,13 @@
             "end": null
           },
           {
-            "company": "University of Pennsylvania",
-            "start": "1975-01-01",
+            "company": "Harvard University",
+            "start": "2007-10-12",
             "end": null
           },
           {
-            "company": "Harvard University",
-            "start": "2007-10-12",
+            "company": "University of Pennsylvania",
+            "start": "1975-01-01",
             "end": null
           }
         ],

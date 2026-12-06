@@ -6,15 +6,15 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg",
   "occupations": [
     "technology entrepreneur",
+    "film producer",
     "designer",
     "general manager",
     "executive producer",
-    "film producer",
-    "founder",
     "financier",
+    "founder",
     "entrepreneur",
-    "computer scientist",
-    "inventor"
+    "inventor",
+    "computer scientist"
   ],
   "education": [
     "Homestead High School",
@@ -23,22 +23,22 @@
   ],
   "employers": [
     {
-      "company": "NeXT",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Atari, Inc.",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "Apple Inc.",
       "start": null,
       "end": null
     },
     {
+      "company": "NeXT",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Pixar",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Atari, Inc.",
       "start": null,
       "end": null
     }

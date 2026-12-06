@@ -1,6 +1,6 @@
 {
   "ticker": "BA",
-  "fetchedAt": "2026-11-29T15:19:36.177188Z",
+  "fetchedAt": "2026-12-06T15:30:12.564180Z",
   "people": [
     {
       "qid": "Q104862847",
@@ -42,7 +42,7 @@
       "career": {
         "qid": "Q96385593",
         "name": "Keith Williams",
-        "dateOfBirth": null,
+        "dateOfBirth": "1956-05-13",
         "birthPlace": "Teesside",
         "image": null,
         "occupations": [
@@ -177,8 +177,8 @@
         "birthPlace": "Dublin",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Willie%20Walsh%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
           "literary scholar",
+          "businessperson",
           "entrepreneur"
         ],
         "education": [
@@ -248,8 +248,8 @@
           "politician"
         ],
         "education": [
-          "London School of Economics and Political Science",
-          "University of Glasgow"
+          "University of Glasgow",
+          "London School of Economics and Political Science"
         ],
         "employers": [],
         "positions": [
@@ -304,8 +304,8 @@
         "birthPlace": "Brentwood",
         "image": null,
         "occupations": [
-          "farmer",
-          "politician"
+          "politician",
+          "farmer"
         ],
         "education": [],
         "employers": [],
@@ -331,8 +331,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "association football player",
-          "businessperson"
+          "businessperson",
+          "association football player"
         ],
         "education": [
           "Westminster City School"

@@ -1,6 +1,6 @@
 {
   "ticker": "BAC",
-  "fetchedAt": "2026-11-29T15:19:36.177712Z",
+  "fetchedAt": "2026-12-06T15:30:12.564928Z",
   "people": [
     {
       "qid": "Q912811",
@@ -18,10 +18,10 @@
           "chief executive officer"
         ],
         "education": [
-          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame"
+          "University of Notre Dame",
+          "Brown University"
         ],
         "employers": [
           {
@@ -110,8 +110,8 @@
           "astronomer"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Brown University"
+          "Brown University",
+          "University of Pennsylvania"
         ],
         "employers": [
           {
@@ -174,10 +174,10 @@
           "chief executive officer"
         ],
         "education": [
-          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame"
+          "University of Notre Dame",
+          "Brown University"
         ],
         "employers": [
           {
@@ -468,8 +468,8 @@
         "occupations": [],
         "education": [
           "University of Chicago",
-          "University of Pennsylvania",
-          "Booth School of Business"
+          "Booth School of Business",
+          "University of Pennsylvania"
         ],
         "employers": [
           {

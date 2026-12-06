@@ -1,6 +1,6 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-11-29T15:19:36.182540Z",
+  "fetchedAt": "2026-12-06T15:30:12.571793Z",
   "people": [
     {
       "qid": "Q114361370",
@@ -10,8 +10,8 @@
       "career": {
         "qid": "Q114361370",
         "name": "Ron Vachris",
-        "dateOfBirth": null,
-        "birthPlace": null,
+        "dateOfBirth": "1965-01-01",
+        "birthPlace": "Staten Island",
         "image": null,
         "occupations": [],
         "education": [],
@@ -55,24 +55,14 @@
         "birthPlace": "Providence",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/HelenaFoulkes%20CROP.jpg",
         "occupations": [
-          "politician",
-          "businessperson"
+          "businessperson",
+          "politician"
         ],
         "education": [
           "Harvard Business School",
           "Harvard College"
         ],
         "employers": [
-          {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Hudson's Bay Company",
-            "start": "2018-02-19",
-            "end": "2020-03-13"
-          },
           {
             "company": "Tiffany & Co.",
             "start": null,
@@ -84,12 +74,28 @@
             "end": null
           },
           {
+            "company": "Goldman Sachs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Hudson's Bay Company",
+            "start": "2018-02-19",
+            "end": "2020-03-13"
+          },
+          {
             "company": "CVS Pharmacy",
             "start": "1992-01-01",
             "end": "2018-01-01"
           }
         ],
         "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2013-09-20",
+            "end": "2021-10-12"
+          },
           {
             "title": "Governor of Rhode Island",
             "company": null,
@@ -113,12 +119,6 @@
             "company": null,
             "start": "2023-08-16",
             "end": null
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2013-09-20",
-            "end": "2021-10-12"
           }
         ]
       }
@@ -139,9 +139,9 @@
           "business executive"
         ],
         "education": [
+          "Choate Rosemary Hall",
           "Harvard Business School",
-          "Harvard College",
-          "Choate Rosemary Hall"
+          "Harvard College"
         ],
         "employers": [],
         "positions": [
@@ -207,8 +207,8 @@
         "birthPlace": "Neptune Township",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "College of the Holy Cross"
@@ -289,9 +289,9 @@
         "birthPlace": "Nebraska",
         "image": null,
         "occupations": [
+          "businessperson",
           "computer scientist",
-          "chief executive officer",
-          "businessperson"
+          "chief executive officer"
         ],
         "education": [
           "Stanford University"
@@ -486,8 +486,8 @@
       "career": {
         "qid": "Q114361370",
         "name": "Ron Vachris",
-        "dateOfBirth": null,
-        "birthPlace": null,
+        "dateOfBirth": "1965-01-01",
+        "birthPlace": "Staten Island",
         "image": null,
         "occupations": [],
         "education": [],

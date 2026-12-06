@@ -1,5 +1,28 @@
 {
   "ticker": "FTNT",
-  "fetchedAt": "2026-11-29T15:19:36.191126Z",
-  "people": []
+  "fetchedAt": "2026-12-06T15:30:12.584011Z",
+  "people": [
+    {
+      "qid": "Q16924425",
+      "name": "Ken Xie",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q16924425",
+        "name": "Ken Xie",
+        "dateOfBirth": "1963-01-01",
+        "birthPlace": "Beijing",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ken%20Xie%20%28born%201963%29%20at%20World%20Economic%20Forum%20Davos%202021.png",
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "Stanford University",
+          "Tsinghua University"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "AIG",
-  "fetchedAt": "2026-11-29T15:19:36.172899Z",
+  "fetchedAt": "2026-12-06T15:30:12.559030Z",
   "people": [
     {
       "qid": "Q20687650",
@@ -235,8 +235,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "lawyer"
+          "lawyer",
+          "entrepreneur"
         ],
         "education": [
           "Calvin University",

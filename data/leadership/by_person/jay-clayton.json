@@ -10,9 +10,9 @@
   "education": [
     "Lafayette College",
     "King's College",
+    "University of Pennsylvania",
     "University of Pennsylvania Carey Law School",
-    "Strath Haven High School",
-    "University of Pennsylvania"
+    "Strath Haven High School"
   ],
   "employers": [
     {
@@ -27,6 +27,18 @@
     }
   ],
   "positions": [
+    {
+      "title": "Director of National Intelligence",
+      "company": null,
+      "start": "2026-08-03",
+      "end": null
+    },
+    {
+      "title": "United States Attorney for the Southern District of New York",
+      "company": null,
+      "start": "2025-04-22",
+      "end": "2026-07-29"
+    },
     {
       "title": "Director of National Intelligence",
       "company": null,

@@ -45,6 +45,12 @@
       "end": "1985-01-03"
     },
     {
+      "title": "United States senator",
+      "company": null,
+      "start": "1987-01-03",
+      "end": "1989-01-03"
+    },
+    {
       "title": "Vice President of the United States",
       "company": null,
       "start": "1993-01-20",
@@ -63,12 +69,6 @@
       "end": "1987-01-03"
     },
     {
-      "title": "United States senator",
-      "company": null,
-      "start": "1987-01-03",
-      "end": "1989-01-03"
-    },
-    {
       "title": "United States representative",
       "company": null,
       "start": "1979-01-03",
@@ -83,14 +83,14 @@
     {
       "title": "United States representative",
       "company": null,
-      "start": "1977-01-03",
-      "end": "1979-01-03"
+      "start": "1981-01-03",
+      "end": "1983-01-03"
     },
     {
       "title": "United States representative",
       "company": null,
-      "start": "1981-01-03",
-      "end": "1983-01-03"
+      "start": "1977-01-03",
+      "end": "1979-01-03"
     }
   ],
   "currentTickers": [

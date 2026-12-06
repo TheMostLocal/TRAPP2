@@ -1,6 +1,6 @@
 {
   "ticker": "ELV",
-  "fetchedAt": "2026-11-29T15:19:36.188374Z",
+  "fetchedAt": "2026-12-06T15:30:12.579919Z",
   "people": [
     {
       "qid": "Q5517112",
@@ -11,7 +11,7 @@
         "qid": "Q5517112",
         "name": "Gail Boudreaux",
         "dateOfBirth": "1960-01-01",
-        "birthPlace": null,
+        "birthPlace": "Chicopee",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gail%20Boudreaux%20headshot.jpg",
         "occupations": [
           "businessperson"
@@ -223,8 +223,8 @@
         "birthPlace": "Bah\u00eda Blanca",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Antonio%20Neri%2C%20Hewlett%20Packard%20Enterprise.jpg",
         "occupations": [
-          "businessperson",
-          "engineer"
+          "engineer",
+          "businessperson"
         ],
         "education": [
           "National Technological University"
@@ -266,7 +266,7 @@
         "qid": "Q5517112",
         "name": "Gail Boudreaux",
         "dateOfBirth": "1960-01-01",
-        "birthPlace": null,
+        "birthPlace": "Chicopee",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gail%20Boudreaux%20headshot.jpg",
         "occupations": [
           "businessperson"

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-29T15:19:36.250969Z",
-  "totalPeople": 957,
-  "totalTickers": 138,
+  "generatedAt": "2026-12-06T15:30:12.678052Z",
+  "totalPeople": 958,
+  "totalTickers": 139,
   "lastRangeFilter": "A-G",
-  "thisRunPeople": 390,
+  "thisRunPeople": 391,
   "thisRunTickers": 104,
   "index": [
     {
@@ -1630,7 +1630,7 @@
       "tickers": [
         "AXP"
       ],
-      "positionsCount": 4,
+      "positionsCount": 6,
       "employersCount": 2
     },
     {
@@ -3508,7 +3508,7 @@
       "tickers": [
         "DIS"
       ],
-      "positionsCount": 1,
+      "positionsCount": 2,
       "employersCount": 0
     },
     {
@@ -9715,6 +9715,16 @@
         "MA"
       ],
       "positionsCount": 2,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q16924425",
+      "name": "Ken Xie",
+      "slug": "ken-xie",
+      "tickers": [
+        "FTNT"
+      ],
+      "positionsCount": 0,
       "employersCount": 0
     }
   ]
