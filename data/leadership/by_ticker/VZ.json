@@ -1,6 +1,6 @@
 {
   "ticker": "VZ",
-  "fetchedAt": "2026-11-29T15:16:01.894124Z",
+  "fetchedAt": "2026-12-06T16:02:36.259777Z",
   "people": [
     {
       "qid": "Q1582880",
@@ -66,8 +66,8 @@
         "birthPlace": "Detroit",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Bertolini%20%28cropped%29.jpg",
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
           "Samuel Curtis Johnson Graduate School of Management",
@@ -128,7 +128,7 @@
         "qid": "Q5126682",
         "name": "Clarence Otis, Jr.",
         "dateOfBirth": "1956-04-11",
-        "birthPlace": null,
+        "birthPlace": "Vicksburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Clarence%20Otis%20Jr.png",
         "occupations": [
           "businessperson"
@@ -237,7 +237,7 @@
       "career": {
         "qid": "Q109625577",
         "name": "Melanie Healey",
-        "dateOfBirth": null,
+        "dateOfBirth": "1961-01-01",
         "birthPlace": null,
         "image": null,
         "occupations": [

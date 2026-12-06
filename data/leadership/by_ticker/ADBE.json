@@ -1,6 +1,6 @@
 {
   "ticker": "ADBE",
-  "fetchedAt": "2026-11-29T15:19:36.171975Z",
+  "fetchedAt": "2026-12-06T16:02:36.192158Z",
   "people": [
     {
       "qid": "Q2622748",
@@ -14,8 +14,8 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "computer scientist",
-          "businessperson"
+          "businessperson",
+          "computer scientist"
         ],
         "education": [
           "Haas School of Business",
@@ -181,8 +181,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [],
         "employers": [
@@ -412,8 +412,8 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "computer scientist",
-          "businessperson"
+          "businessperson",
+          "computer scientist"
         ],
         "education": [
           "Haas School of Business",
@@ -453,19 +453,14 @@
         "occupations": [
           "university teacher",
           "software developer",
-          "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Xavier University",
           "Carnegie Mellon University"
         ],
         "employers": [
-          {
-            "company": "Adobe",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Palo Alto Research Center",
             "start": "1972-01-01",
@@ -475,6 +470,11 @@
             "company": "John Carroll University",
             "start": "1963-01-01",
             "end": "1968-01-01"
+          },
+          {
+            "company": "Adobe",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -499,10 +499,10 @@
         "birthPlace": "Salt Lake City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Warnock%202008.jpg",
         "occupations": [
-          "entrepreneur",
-          "computer scientist",
-          "mathematician",
           "engineer",
+          "entrepreneur",
+          "mathematician",
+          "computer scientist",
           "businessperson"
         ],
         "education": [

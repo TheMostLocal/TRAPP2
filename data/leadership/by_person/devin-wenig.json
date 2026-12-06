@@ -6,26 +6,16 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dwenig.jpg",
   "occupations": [
     "board member",
-    "lawyer",
+    "businessperson",
     "business executive",
-    "chief executive officer",
-    "businessperson"
+    "lawyer",
+    "chief executive officer"
   ],
   "education": [
     "Union College",
     "Columbia Law School"
   ],
   "employers": [
-    {
-      "company": "Thomson Reuters",
-      "start": "2008-01-01",
-      "end": "2011-01-01"
-    },
-    {
-      "company": "Reuters",
-      "start": "2003-01-01",
-      "end": "2008-01-01"
-    },
     {
       "company": "General Motors",
       "start": "2018-01-01",
@@ -35,6 +25,16 @@
       "company": "eBay",
       "start": "2011-01-01",
       "end": "2019-01-01"
+    },
+    {
+      "company": "Reuters",
+      "start": "2003-01-01",
+      "end": "2008-01-01"
+    },
+    {
+      "company": "Thomson Reuters",
+      "start": "2008-01-01",
+      "end": "2011-01-01"
     }
   ],
   "positions": [],

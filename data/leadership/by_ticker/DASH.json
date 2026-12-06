@@ -1,6 +1,6 @@
 {
   "ticker": "DASH",
-  "fetchedAt": "2026-11-29T15:19:36.185528Z",
+  "fetchedAt": "2026-12-06T16:02:36.208887Z",
   "people": [
     {
       "qid": "Q105038817",
@@ -18,8 +18,8 @@
           "businessperson"
         ],
         "education": [
-          "Lynbrook High School",
-          "Harvard University"
+          "Harvard University",
+          "Lynbrook High School"
         ],
         "employers": [
           {

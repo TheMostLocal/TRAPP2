@@ -5,12 +5,12 @@
   "birthPlace": "Bucharest",
   "image": null,
   "occupations": [
-    "immunologist",
-    "researcher"
+    "researcher",
+    "immunologist"
   ],
   "education": [
-    "Washington University in St. Louis",
     "Columbia University",
+    "Washington University in St. Louis",
     "Washington University School of Medicine",
     "Princeton University"
   ],

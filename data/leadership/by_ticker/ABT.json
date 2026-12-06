@@ -1,6 +1,6 @@
 {
   "ticker": "ABT",
-  "fetchedAt": "2026-11-29T15:19:36.170510Z",
+  "fetchedAt": "2026-12-06T16:02:36.190891Z",
   "people": [
     {
       "qid": "Q95569597",
@@ -63,8 +63,8 @@
           "business executive"
         ],
         "education": [
-          "Stanford University",
-          "Culver Academies"
+          "Culver Academies",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -175,9 +175,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Notre Dame Mendoza College of Business",
           "Harvard Business School",
-          "University of Lima",
-          "University of Notre Dame Mendoza College of Business"
+          "University of Lima"
         ],
         "employers": [
           {
@@ -385,13 +385,13 @@
           "military officer"
         ],
         "education": [
+          "Hampton High School",
+          "Embry\u2013Riddle Aeronautical University",
           "National Defense University",
           "Virginia Military Institute",
           "Syracuse University",
           "George Washington University",
-          "Air University",
-          "Hampton High School",
-          "Embry\u2013Riddle Aeronautical University"
+          "Air University"
         ],
         "employers": [],
         "positions": [
@@ -486,7 +486,7 @@
       "career": {
         "qid": "Q5569148",
         "name": "Glenn Tilton",
-        "dateOfBirth": "1948-01-01",
+        "dateOfBirth": "1948-04-01",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -530,8 +530,8 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NancyMcKinstry.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "University of Rhode Island",

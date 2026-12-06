@@ -1,6 +1,6 @@
 {
   "ticker": "RTX",
-  "fetchedAt": "2026-11-29T15:16:01.889068Z",
+  "fetchedAt": "2026-12-06T16:02:36.247143Z",
   "people": [
     {
       "qid": "Q28922190",
@@ -12,7 +12,7 @@
         "name": "Greg Hayes",
         "dateOfBirth": "1965-01-01",
         "birthPlace": "United States",
-        "image": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
         "occupations": [
           "manager"
         ],
@@ -80,8 +80,8 @@
         "birthPlace": "Dubuque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ortberg-Senate%20%28cropped%29.png",
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of Iowa"
@@ -160,7 +160,7 @@
         "name": "Greg Hayes",
         "dateOfBirth": "1965-01-01",
         "birthPlace": "United States",
-        "image": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
         "occupations": [
           "manager"
         ],
@@ -242,17 +242,17 @@
         ],
         "employers": [
           {
+            "company": "United States Department of the Navy",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "United States Department of Defense",
             "start": null,
             "end": null
           },
           {
             "company": "George Washington University",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "United States Department of the Navy",
             "start": null,
             "end": null
           }
@@ -285,8 +285,8 @@
         "birthPlace": "Lexington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mosullivan-100.jpg",
         "occupations": [
-          "political scientist",
-          "civil servant"
+          "civil servant",
+          "political scientist"
         ],
         "education": [
           "Georgetown University",
@@ -375,8 +375,8 @@
         "birthPlace": "Agra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DPaliwal%20Sep009.JPG",
         "occupations": [
-          "manager",
-          "businessperson"
+          "businessperson",
+          "manager"
         ],
         "education": [
           "Dr. Hari Singh Gour University",

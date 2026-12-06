@@ -1,6 +1,6 @@
 {
   "ticker": "KO",
-  "fetchedAt": "2026-11-29T15:08:36.132884Z",
+  "fetchedAt": "2026-12-06T16:02:36.227207Z",
   "people": [
     {
       "qid": "Q5398061",
@@ -22,14 +22,14 @@
         ],
         "employers": [
           {
+            "company": "University of Oxford",
+            "start": "2003-01-01",
+            "end": "2005-01-01"
+          },
+          {
             "company": "University of California, Berkeley",
             "start": "2015-01-01",
             "end": "2015-03-01"
-          },
-          {
-            "company": "University of Copenhagen",
-            "start": null,
-            "end": null
           },
           {
             "company": "University of Cambridge",
@@ -37,9 +37,9 @@
             "end": null
           },
           {
-            "company": "University of Oxford",
-            "start": "2003-01-01",
-            "end": "2005-01-01"
+            "company": "University of Copenhagen",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [

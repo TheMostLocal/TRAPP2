@@ -2,7 +2,7 @@
   "qid": "Q16185302",
   "name": "James Crown",
   "dateOfBirth": "1953-06-25",
-  "birthPlace": null,
+  "birthPlace": "Chicago",
   "image": null,
   "occupations": [
     "businessperson"
@@ -21,6 +21,7 @@
     }
   ],
   "currentTickers": [
-    "GD"
+    "GD",
+    "JPM"
   ]
 }

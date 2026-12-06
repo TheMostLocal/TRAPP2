@@ -1,6 +1,6 @@
 {
   "ticker": "GOOGL",
-  "fetchedAt": "2026-11-29T15:19:36.193143Z",
+  "fetchedAt": "2026-12-06T16:02:36.219411Z",
   "people": [
     {
       "qid": "Q3503829",
@@ -14,9 +14,9 @@
         "birthPlace": "Madurai",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sundar%20Pichai%20-%202023%20%28cropped%29.jpg",
         "occupations": [
+          "executive",
           "chief executive officer",
-          "computer scientist",
-          "executive"
+          "computer scientist"
         ],
         "education": [
           "Vanavani Matriculation Higher Secondary School",
@@ -26,13 +26,13 @@
         ],
         "employers": [
           {
-            "company": "Alphabet Inc.",
-            "start": "2019-01-01",
+            "company": "Google",
+            "start": "2004-01-01",
             "end": null
           },
           {
-            "company": "Google",
-            "start": "2004-01-01",
+            "company": "Alphabet Inc.",
+            "start": "2019-01-01",
             "end": null
           }
         ],
@@ -64,8 +64,8 @@
         "birthPlace": "East Lansing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Page%20in%20the%20European%20Parliament%2C%2017.06.2009.jpg",
         "occupations": [
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "engineer"
         ],
         "education": [

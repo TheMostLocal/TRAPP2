@@ -1,6 +1,6 @@
 {
   "ticker": "ABBV",
-  "fetchedAt": "2026-11-29T15:19:36.169662Z",
+  "fetchedAt": "2026-12-06T16:02:36.189871Z",
   "people": [
     {
       "qid": "Q125257078",
@@ -164,7 +164,7 @@
       "career": {
         "qid": "Q5569148",
         "name": "Glenn Tilton",
-        "dateOfBirth": "1948-01-01",
+        "dateOfBirth": "1948-04-01",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -509,8 +509,8 @@
         "image": null,
         "occupations": [
           "researcher",
-          "academic",
-          "nephrologist"
+          "nephrologist",
+          "academic"
         ],
         "education": [
           "Yale School of Medicine"

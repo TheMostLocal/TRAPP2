@@ -1,6 +1,6 @@
 {
   "ticker": "CI",
-  "fetchedAt": "2026-11-29T15:19:36.180431Z",
+  "fetchedAt": "2026-12-06T16:02:36.202611Z",
   "people": [
     {
       "qid": "Q109562106",
@@ -75,7 +75,7 @@
       "career": {
         "qid": "Q109561430",
         "name": "George Kurian",
-        "dateOfBirth": null,
+        "dateOfBirth": "1966-01-01",
         "birthPlace": "Kerala",
         "image": null,
         "occupations": [
@@ -105,8 +105,8 @@
           "chief digital officer"
         ],
         "education": [
-          "University of Michigan",
-          "UCLA Anderson School of Management"
+          "UCLA Anderson School of Management",
+          "University of Michigan"
         ],
         "employers": [
           {
@@ -238,12 +238,12 @@
           "physician"
         ],
         "education": [
-          "Harvard\u2013MIT Division of Health Sciences and Technology",
-          "Austin High School",
           "University of Texas at Austin",
           "John F. Kennedy School of Government",
+          "Harvard University",
           "Massachusetts Institute of Technology",
-          "Harvard University"
+          "Harvard\u2013MIT Division of Health Sciences and Technology",
+          "Austin High School"
         ],
         "employers": [],
         "positions": [
@@ -293,7 +293,7 @@
         "qid": "Q5232570",
         "name": "David Cordani",
         "dateOfBirth": "1966-02-10",
-        "birthPlace": null,
+        "birthPlace": "Waterbury",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cordani%20Cropped.jpg",
         "occupations": [
           "businessperson"

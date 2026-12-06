@@ -1,6 +1,6 @@
 {
   "ticker": "INTC",
-  "fetchedAt": "2026-11-29T15:08:36.128949Z",
+  "fetchedAt": "2026-12-06T16:02:36.223505Z",
   "people": [
     {
       "qid": "Q1148995",
@@ -44,11 +44,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
           "professor",
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "engineer",
-          "scientist",
-          "writer"
+          "writer",
+          "scientist"
         ],
         "education": [
           "University of California, Berkeley",
@@ -106,16 +106,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "physicist",
           "chemist",
+          "physicist",
           "engineer",
           "entrepreneur"
         ],
         "education": [
           "University of California, Berkeley",
-          "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University"
+          "San Jos\u00e9 State University",
+          "California Institute of Technology"
         ],
         "employers": [
           {
@@ -139,10 +139,10 @@
         "birthPlace": "Burlington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
-          "inventor",
-          "physicist",
           "businessperson",
-          "computer scientist"
+          "inventor",
+          "computer scientist",
+          "physicist"
         ],
         "education": [
           "Grinnell College",
@@ -170,10 +170,10 @@
         "birthPlace": "Santa Clara County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Krzanich%2C%20Intel%20Chief%20Executive%20Officer.jpg",
         "occupations": [
+          "engineer",
           "entrepreneur",
           "chemist",
-          "businessperson",
-          "engineer"
+          "businessperson"
         ],
         "education": [
           "Lynbrook High School",
@@ -206,8 +206,8 @@
         "birthPlace": "Robesonia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Gelsinger.jpg",
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "Stanford University",
@@ -347,9 +347,9 @@
         "birthPlace": "California",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
         "occupations": [
-          "academic",
           "university teacher",
           "electrotechnician",
+          "academic",
           "electrical engineer",
           "computer scientist"
         ],
@@ -364,13 +364,13 @@
             "end": null
           },
           {
-            "company": "Stanford University",
-            "start": null,
+            "company": "Princeton University",
+            "start": "2020-01-01",
             "end": null
           },
           {
-            "company": "Princeton University",
-            "start": "2020-01-01",
+            "company": "Stanford University",
+            "start": null,
             "end": null
           }
         ],
@@ -420,11 +420,11 @@
           "physician"
         ],
         "education": [
-          "Stony Brook University",
+          "The Wharton School",
           "Harvard Medical School",
           "University of Pennsylvania",
           "Harvard University",
-          "The Wharton School",
+          "Stony Brook University",
           "The Bush School"
         ],
         "employers": [
@@ -434,13 +434,13 @@
             "end": null
           },
           {
-            "company": "Robert Wood Johnson Foundation",
-            "start": "2001-04-01",
+            "company": "Perelman School of Medicine at the University of Pennsylvania",
+            "start": null,
             "end": null
           },
           {
-            "company": "Perelman School of Medicine at the University of Pennsylvania",
-            "start": null,
+            "company": "Robert Wood Johnson Foundation",
+            "start": "2001-04-01",
             "end": null
           }
         ],
@@ -452,16 +452,16 @@
             "end": null
           },
           {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2003-01-01",
-            "end": "2017-04-01"
-          },
-          {
             "title": "board member",
             "company": null,
             "start": "2014-02-21",
             "end": "2026-03-02"
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2003-01-01",
+            "end": "2017-04-01"
           }
         ]
       }
@@ -478,8 +478,8 @@
         "birthPlace": "Robesonia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Gelsinger.jpg",
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "Stanford University",
@@ -536,8 +536,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "University of California, Berkeley"
@@ -649,11 +649,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
           "professor",
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "engineer",
-          "scientist",
-          "writer"
+          "writer",
+          "scientist"
         ],
         "education": [
           "University of California, Berkeley",
@@ -711,16 +711,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "physicist",
           "chemist",
+          "physicist",
           "engineer",
           "entrepreneur"
         ],
         "education": [
           "University of California, Berkeley",
-          "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University"
+          "San Jos\u00e9 State University",
+          "California Institute of Technology"
         ],
         "employers": [
           {
@@ -744,10 +744,10 @@
         "birthPlace": "Burlington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
-          "inventor",
-          "physicist",
           "businessperson",
-          "computer scientist"
+          "inventor",
+          "computer scientist",
+          "physicist"
         ],
         "education": [
           "Grinnell College",

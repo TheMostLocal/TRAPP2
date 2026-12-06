@@ -1,6 +1,6 @@
 {
   "ticker": "MSFT",
-  "fetchedAt": "2026-11-29T15:08:36.141359Z",
+  "fetchedAt": "2026-12-06T16:02:36.234969Z",
   "people": [
     {
       "qid": "Q7426870",
@@ -17,8 +17,8 @@
           "manager",
           "electrotechnician",
           "chief executive officer",
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "engineer"
         ],
         "education": [
@@ -30,13 +30,13 @@
         ],
         "employers": [
           {
-            "company": "Sun Microsystems",
-            "start": null,
+            "company": "Microsoft",
+            "start": "1992-01-01",
             "end": null
           },
           {
-            "company": "Microsoft",
-            "start": "1992-01-01",
+            "company": "Sun Microsystems",
+            "start": null,
             "end": null
           }
         ],
@@ -104,8 +104,8 @@
         "image": null,
         "occupations": [
           "manager",
-          "accountant",
-          "business executive"
+          "business executive",
+          "accountant"
         ],
         "education": [],
         "employers": [
@@ -157,8 +157,8 @@
         "birthPlace": "Jersey City",
         "image": null,
         "occupations": [
-          "manager",
-          "entrepreneur"
+          "entrepreneur",
+          "manager"
         ],
         "education": [
           "Syracuse University",
@@ -196,12 +196,12 @@
         "birthPlace": "Barrow-in-Furness",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Emma%20Walmsley%20at%20The%20Francis%20Crick%20Institute%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "executive"
+          "executive",
+          "businessperson"
         ],
         "education": [
-          "University of Oxford",
-          "St Swithun's School"
+          "St Swithun's School",
+          "University of Oxford"
         ],
         "employers": [
           {
@@ -273,9 +273,9 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Penny%20Pritzker%20official%20portrait.jpg",
         "occupations": [
+          "business executive",
           "entrepreneur",
-          "politician",
-          "business executive"
+          "politician"
         ],
         "education": [
           "Stanford Graduate School of Business",
@@ -398,8 +398,8 @@
           "manager",
           "electrotechnician",
           "chief executive officer",
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "engineer"
         ],
         "education": [
@@ -411,13 +411,13 @@
         ],
         "employers": [
           {
-            "company": "Sun Microsystems",
-            "start": null,
+            "company": "Microsoft",
+            "start": "1992-01-01",
             "end": null
           },
           {
-            "company": "Microsoft",
-            "start": "1992-01-01",
+            "company": "Sun Microsystems",
+            "start": null,
             "end": null
           }
         ],
@@ -443,25 +443,25 @@
         "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20G.%20Allen%20%28cropped%29.jpg",
         "occupations": [
-          "film producer",
+          "programmer",
           "philanthropist",
           "art collector",
+          "investor",
           "co-founder",
           "musician",
-          "programmer",
-          "television producer",
           "record producer",
+          "film producer",
           "inventor",
-          "investor",
-          "computer scientist",
+          "television producer",
           "entrepreneur",
           "composer",
-          "businessperson"
+          "businessperson",
+          "computer scientist"
         ],
         "education": [
           "Washington State University",
-          "Lakeside School",
-          "Harvard University"
+          "Harvard University",
+          "Lakeside School"
         ],
         "employers": [
           {

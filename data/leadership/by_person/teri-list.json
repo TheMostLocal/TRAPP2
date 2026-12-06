@@ -6,8 +6,8 @@
   "image": null,
   "occupations": [
     "manager",
-    "accountant",
-    "business executive"
+    "business executive",
+    "accountant"
   ],
   "education": [],
   "employers": [
@@ -46,6 +46,7 @@
     }
   ],
   "currentTickers": [
+    "MSFT",
     "V"
   ]
 }

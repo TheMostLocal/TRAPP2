@@ -5,17 +5,17 @@
   "birthPlace": "Frankfurt",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
   "occupations": [
-    "manager",
-    "banker",
     "investor",
-    "computer scientist",
     "entrepreneur",
+    "banker",
+    "manager",
+    "computer scientist",
     "writer"
   ],
   "education": [
+    "Stanford University",
     "Stanford Law School",
-    "San Mateo High School",
-    "Stanford University"
+    "San Mateo High School"
   ],
   "employers": [
     {
@@ -39,6 +39,7 @@
     }
   ],
   "currentTickers": [
+    "META",
     "PLTR",
     "PLTR"
   ]

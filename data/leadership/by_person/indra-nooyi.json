@@ -17,9 +17,14 @@
   ],
   "employers": [
     {
-      "company": "PepsiCo",
-      "start": "1994-01-01",
-      "end": "2018-01-01"
+      "company": "Motorola",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Johnson & Johnson",
+      "start": null,
+      "end": null
     },
     {
       "company": "Boston Consulting Group",
@@ -32,14 +37,9 @@
       "end": null
     },
     {
-      "company": "Motorola",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Johnson & Johnson",
-      "start": null,
-      "end": null
+      "company": "PepsiCo",
+      "start": "1994-01-01",
+      "end": "2018-01-01"
     },
     {
       "company": "Booz Allen Hamilton",

@@ -1,6 +1,6 @@
 {
   "ticker": "JPM",
-  "fetchedAt": "2026-11-29T15:08:36.131401Z",
+  "fetchedAt": "2026-12-06T16:02:36.225784Z",
   "people": [
     {
       "qid": "Q922169",
@@ -24,17 +24,17 @@
         ],
         "employers": [
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           },
@@ -102,8 +102,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "University of Michigan"
+          "University of Michigan",
+          "Stanford University"
         ],
         "employers": [],
         "positions": [
@@ -208,8 +208,8 @@
         "birthPlace": "Kansas City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "business executive",
           "merchant",
+          "business executive",
           "entrepreneur"
         ],
         "education": [
@@ -253,7 +253,7 @@
         "qid": "Q16185302",
         "name": "James Crown",
         "dateOfBirth": "1953-06-25",
-        "birthPlace": null,
+        "birthPlace": "Chicago",
         "image": null,
         "occupations": [
           "businessperson"
@@ -285,14 +285,14 @@
         "birthPlace": "Scranton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Weinberger%20at%20the%20EY%20World%20Entrepreneur%20of%20the%20Year%202016.png",
         "occupations": [
-          "entrepreneur",
-          "politician"
+          "politician",
+          "entrepreneur"
         ],
         "education": [
-          "Emory University",
-          "Georgetown University",
           "Case Western Reserve University",
           "Georgetown University Law Center",
+          "Emory University",
+          "Georgetown University",
           "Weatherhead School of Management"
         ],
         "employers": [],
@@ -457,8 +457,8 @@
         "birthPlace": "Birmingham",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20burke%20comcast%20coo.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Colgate University",
@@ -510,17 +510,17 @@
         ],
         "employers": [
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           },

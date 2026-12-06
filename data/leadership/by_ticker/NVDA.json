@@ -1,6 +1,6 @@
 {
   "ticker": "NVDA",
-  "fetchedAt": "2026-11-29T15:16:01.885319Z",
+  "fetchedAt": "2026-12-06T16:02:36.238503Z",
   "people": [
     {
       "qid": "Q305177",
@@ -11,36 +11,36 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Taipei",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
-          "manager",
           "electrical engineer",
-          "entrepreneur",
           "chief executive officer",
-          "computer scientist"
+          "entrepreneur",
+          "computer scientist",
+          "founder",
+          "manager"
         ],
         "education": [
+          "Oregon State University",
+          "Stanford University",
           "Ruamrudee International School",
           "Oneida Baptist Institute",
-          "Aloha High School",
-          "Oregon State University",
-          "Stanford University"
+          "Aloha High School"
         ],
         "employers": [],
         "positions": [
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "2026-11-23",
-            "end": null
+            "start": "1993-04-05",
+            "end": "2026-11-12"
           },
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "1993-04-05",
-            "end": "2026-11-12"
+            "start": "2026-11-23",
+            "end": null
           }
         ]
       }
@@ -247,8 +247,8 @@
         "education": [
           "Harvard University",
           "University of Southern California",
-          "Harvard Business School",
-          "USC Viterbi School of Engineering"
+          "USC Viterbi School of Engineering",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": [
@@ -313,36 +313,36 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Taipei",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
-          "manager",
           "electrical engineer",
-          "entrepreneur",
           "chief executive officer",
-          "computer scientist"
+          "entrepreneur",
+          "computer scientist",
+          "founder",
+          "manager"
         ],
         "education": [
+          "Oregon State University",
+          "Stanford University",
           "Ruamrudee International School",
           "Oneida Baptist Institute",
-          "Aloha High School",
-          "Oregon State University",
-          "Stanford University"
+          "Aloha High School"
         ],
         "employers": [],
         "positions": [
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "2026-11-23",
-            "end": null
+            "start": "1993-04-05",
+            "end": "2026-11-12"
           },
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "1993-04-05",
-            "end": "2026-11-12"
+            "start": "2026-11-23",
+            "end": null
           }
         ]
       }
@@ -356,36 +356,36 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Taipei",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
-          "manager",
           "electrical engineer",
-          "entrepreneur",
           "chief executive officer",
-          "computer scientist"
+          "entrepreneur",
+          "computer scientist",
+          "founder",
+          "manager"
         ],
         "education": [
+          "Oregon State University",
+          "Stanford University",
           "Ruamrudee International School",
           "Oneida Baptist Institute",
-          "Aloha High School",
-          "Oregon State University",
-          "Stanford University"
+          "Aloha High School"
         ],
         "employers": [],
         "positions": [
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "2026-11-23",
-            "end": null
+            "start": "1993-04-05",
+            "end": "2026-11-12"
           },
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "1993-04-05",
-            "end": "2026-11-12"
+            "start": "2026-11-23",
+            "end": null
           }
         ]
       }

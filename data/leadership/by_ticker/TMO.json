@@ -1,6 +1,6 @@
 {
   "ticker": "TMO",
-  "fetchedAt": "2026-11-29T15:16:01.891574Z",
+  "fetchedAt": "2026-12-06T16:02:36.253961Z",
   "people": [
     {
       "qid": "Q114890303",
@@ -37,8 +37,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "director"
+          "director",
+          "businessperson"
         ],
         "education": [
           "Northwestern University",
@@ -96,7 +96,7 @@
       "career": {
         "qid": "Q56222987",
         "name": "R. Alexandra Keith",
-        "dateOfBirth": "1965-01-01",
+        "dateOfBirth": "1968-01-01",
         "birthPlace": null,
         "image": null,
         "occupations": [
@@ -182,7 +182,7 @@
         "qid": "Q12323903",
         "name": "Lars Rebien S\u00f8rensen",
         "dateOfBirth": "1954-10-10",
-        "birthPlace": null,
+        "birthPlace": "Hvidovre",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lars-rebien-s%C3%B8rensen.jpg",
         "occupations": [
           "manager",
@@ -225,8 +225,8 @@
         ],
         "education": [
           "The Wharton School",
-          "Harvard Business School",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Business School"
         ],
         "employers": [
           {

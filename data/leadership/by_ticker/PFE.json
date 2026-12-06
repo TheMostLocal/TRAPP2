@@ -1,6 +1,6 @@
 {
   "ticker": "PFE",
-  "fetchedAt": "2026-11-29T15:16:01.886782Z",
+  "fetchedAt": "2026-12-06T16:02:36.241594Z",
   "people": [
     {
       "qid": "Q63400080",
@@ -54,8 +54,8 @@
         "occupations": [
           "biochemist",
           "molecular geneticist",
-          "university teacher",
           "researcher",
+          "university teacher",
           "physician"
         ],
         "education": [
@@ -270,8 +270,8 @@
         "birthPlace": "East Brunswick",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Scott%20Gottlieb%20official%20portrait.jpg",
         "occupations": [
-          "physician",
-          "politician"
+          "politician",
+          "physician"
         ],
         "education": [
           "Icahn School of Medicine at Mount Sinai",
@@ -344,12 +344,12 @@
         "birthPlace": "Bucharest",
         "image": null,
         "occupations": [
-          "immunologist",
-          "researcher"
+          "researcher",
+          "immunologist"
         ],
         "education": [
-          "Washington University in St. Louis",
           "Columbia University",
+          "Washington University in St. Louis",
           "Washington University School of Medicine",
           "Princeton University"
         ],
@@ -380,8 +380,8 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "computer scientist",
-          "businessperson"
+          "businessperson",
+          "computer scientist"
         ],
         "education": [
           "Haas School of Business",
@@ -424,9 +424,9 @@
           "university teacher"
         ],
         "education": [
+          "Horace Greeley High School",
           "Georgetown University",
-          "University of Rochester",
-          "Horace Greeley High School"
+          "University of Rochester"
         ],
         "employers": [
           {

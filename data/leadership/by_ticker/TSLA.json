@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-11-29T15:16:01.892177Z",
+  "fetchedAt": "2026-12-06T16:02:36.254975Z",
   "people": [
     {
       "qid": "Q317521",
@@ -14,25 +14,25 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "philanthropist",
           "technology entrepreneur",
-          "dub actor",
-          "programmer",
           "financier",
-          "investor",
-          "civil servant",
-          "entrepreneur",
+          "dub actor",
+          "philanthropist",
           "engineer",
-          "politician"
+          "investor",
+          "programmer",
+          "politician",
+          "civil servant",
+          "entrepreneur"
         ],
         "education": [
-          "Smith School of Business",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
           "Queen's University",
           "The Wharton School",
           "University of Pretoria",
+          "Smith School of Business",
           "University of Pennsylvania",
           "Stanford University"
         ],
@@ -134,9 +134,9 @@
           "businessperson"
         ],
         "education": [
-          "University of New South Wales",
           "University of Sydney",
-          "Georges River College"
+          "Georges River College",
+          "University of New South Wales"
         ],
         "employers": [
           {
@@ -251,8 +251,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%202012%20Fast%20500%20and%20VC%20of%20the%20Year%20Awards.jpg",
         "occupations": [
           "chief technology officer",
-          "inventor",
-          "businessperson"
+          "businessperson",
+          "inventor"
         ],
         "education": [
           "Stanford University",
@@ -290,9 +290,9 @@
           "venture capitalist"
         ],
         "education": [
+          "University of California, Los Angeles",
           "Stanford Law School",
-          "Stanford Graduate School of Business",
-          "University of California, Los Angeles"
+          "Stanford Graduate School of Business"
         ],
         "employers": [],
         "positions": [
@@ -397,9 +397,9 @@
           "businessperson"
         ],
         "education": [
-          "University of New South Wales",
           "University of Sydney",
-          "Georges River College"
+          "Georges River College",
+          "University of New South Wales"
         ],
         "employers": [
           {
@@ -498,6 +498,12 @@
         ],
         "positions": [
           {
+            "title": "United States Chief Design Officer",
+            "company": null,
+            "start": "2025-08-21",
+            "end": null
+          },
+          {
             "title": "board of directors member",
             "company": null,
             "start": "2022-09-25",
@@ -524,25 +530,25 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "philanthropist",
           "technology entrepreneur",
-          "dub actor",
-          "programmer",
           "financier",
-          "investor",
-          "civil servant",
-          "entrepreneur",
+          "dub actor",
+          "philanthropist",
           "engineer",
-          "politician"
+          "investor",
+          "programmer",
+          "politician",
+          "civil servant",
+          "entrepreneur"
         ],
         "education": [
-          "Smith School of Business",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
           "Queen's University",
           "The Wharton School",
           "University of Pretoria",
+          "Smith School of Business",
           "University of Pennsylvania",
           "Stanford University"
         ],
@@ -642,8 +648,8 @@
         "occupations": [
           "aircraft pilot",
           "entrepreneur",
-          "computer scientist",
           "businessperson",
+          "computer scientist",
           "actor"
         ],
         "education": [
@@ -703,13 +709,13 @@
         "birthPlace": "Wimbledon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Murdoch%202008-%20NRKbeta%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
           "karateka",
+          "businessperson",
           "publisher"
         ],
         "education": [
-          "Harvard University",
-          "Horace Mann School"
+          "Horace Mann School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [

@@ -1,7 +1,7 @@
 {
   "qid": "Q20684647",
   "name": "Tobias L\u00fctke",
-  "dateOfBirth": "1980-01-01",
+  "dateOfBirth": "1981-07-16",
   "birthPlace": "Koblenz",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tobias%20L%C3%BCtke%2C%20Shopify.jpg",
   "occupations": [
@@ -11,12 +11,12 @@
   "education": [],
   "employers": [
     {
-      "company": "Shopify",
+      "company": "Amazon",
       "start": null,
       "end": null
     },
     {
-      "company": "Amazon",
+      "company": "Shopify",
       "start": null,
       "end": null
     }

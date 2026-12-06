@@ -5,25 +5,25 @@
   "birthPlace": "Pretoria",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
   "occupations": [
-    "philanthropist",
     "technology entrepreneur",
-    "dub actor",
-    "programmer",
     "financier",
-    "investor",
-    "civil servant",
-    "entrepreneur",
+    "dub actor",
+    "philanthropist",
     "engineer",
-    "politician"
+    "investor",
+    "programmer",
+    "politician",
+    "civil servant",
+    "entrepreneur"
   ],
   "education": [
-    "Smith School of Business",
     "Bryanston High School",
     "Waterkloof House Preparatory School",
     "Pretoria Boys High School",
     "Queen's University",
     "The Wharton School",
     "University of Pretoria",
+    "Smith School of Business",
     "University of Pennsylvania",
     "Stanford University"
   ],

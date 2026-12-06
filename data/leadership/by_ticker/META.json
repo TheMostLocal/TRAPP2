@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-11-29T15:08:36.138678Z",
+  "fetchedAt": "2026-12-06T16:02:36.232525Z",
   "people": [
     {
       "qid": "Q36215",
@@ -15,11 +15,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
           "patron of the arts",
-          "philanthropist",
           "programmer",
-          "computer scientist",
+          "philanthropist",
+          "chief executive officer",
           "entrepreneur",
-          "chief executive officer"
+          "computer scientist"
         ],
         "education": [
           "Mercy University",
@@ -59,8 +59,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
         "occupations": [
           "executive",
-          "economist",
           "entrepreneur",
+          "economist",
           "computer scientist",
           "businessperson"
         ],
@@ -214,8 +214,8 @@
           "businessperson"
         ],
         "education": [
-          "Lynbrook High School",
-          "Harvard University"
+          "Harvard University",
+          "Lynbrook High School"
         ],
         "employers": [
           {
@@ -247,6 +247,16 @@
         ],
         "employers": [
           {
+            "company": "Broadcom",
+            "start": "2006-03-01",
+            "end": null
+          },
+          {
+            "company": "Union Carbide",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Commodore International",
             "start": "1992-01-01",
             "end": "1994-01-01"
@@ -258,16 +268,6 @@
           },
           {
             "company": "General Motors",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Broadcom",
-            "start": "2006-03-01",
-            "end": null
-          },
-          {
-            "company": "Union Carbide",
             "start": null,
             "end": null
           },
@@ -394,8 +394,8 @@
         "birthPlace": "Logan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Kimmitt%2C%20official%20Treasury%20photo.jpg",
         "occupations": [
-          "politician",
-          "diplomat"
+          "diplomat",
+          "politician"
         ],
         "education": [
           "Georgetown University Law Center",
@@ -442,17 +442,17 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "manager",
-          "banker",
           "investor",
           "entrepreneur",
+          "banker",
+          "manager",
           "computer scientist",
           "writer"
         ],
         "education": [
+          "Stanford University",
           "Stanford Law School",
-          "San Mateo High School",
-          "Stanford University"
+          "San Mateo High School"
         ],
         "employers": [
           {
@@ -489,15 +489,15 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
-          "blogger",
-          "venture capitalist",
           "programmer",
           "software engineer",
-          "investor",
           "inventor",
-          "entrepreneur",
+          "venture capitalist",
+          "blogger",
+          "investor",
           "computer scientist",
-          "engineer"
+          "engineer",
+          "entrepreneur"
         ],
         "education": [
           "New Lisbon High School",
@@ -538,11 +538,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
           "patron of the arts",
-          "philanthropist",
           "programmer",
-          "computer scientist",
+          "philanthropist",
+          "chief executive officer",
           "entrepreneur",
-          "chief executive officer"
+          "computer scientist"
         ],
         "education": [
           "Mercy University",
@@ -610,11 +610,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
           "patron of the arts",
-          "philanthropist",
           "programmer",
-          "computer scientist",
+          "philanthropist",
+          "chief executive officer",
           "entrepreneur",
-          "chief executive officer"
+          "computer scientist"
         ],
         "education": [
           "Mercy University",

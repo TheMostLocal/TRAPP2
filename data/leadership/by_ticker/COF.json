@@ -1,6 +1,6 @@
 {
   "ticker": "COF",
-  "fetchedAt": "2026-11-29T15:19:36.181507Z",
+  "fetchedAt": "2026-12-06T16:02:36.204012Z",
   "people": [
     {
       "qid": "Q7325595",
@@ -15,12 +15,12 @@
         "image": null,
         "occupations": [
           "banker",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
-          "Stanford University",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -52,12 +52,12 @@
         "image": null,
         "occupations": [
           "banker",
-          "chief executive officer",
-          "entrepreneur"
+          "entrepreneur",
+          "chief executive officer"
         ],
         "education": [
-          "Stanford University",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Stanford University"
         ],
         "employers": [
           {

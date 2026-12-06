@@ -1,6 +1,6 @@
 {
   "ticker": "AMZN",
-  "fetchedAt": "2026-11-29T15:19:36.174793Z",
+  "fetchedAt": "2026-12-06T16:02:36.195237Z",
   "people": [
     {
       "qid": "Q41812531",
@@ -17,19 +17,19 @@
           "business executive"
         ],
         "education": [
-          "Harvard University",
           "Harvard Business School",
-          "Scarsdale High School"
+          "Scarsdale High School",
+          "Harvard University"
         ],
         "employers": [
           {
-            "company": "Amazon Web Services",
-            "start": null,
+            "company": "Amazon",
+            "start": "1997-01-01",
             "end": null
           },
           {
-            "company": "Amazon",
-            "start": "1997-01-01",
+            "company": "Amazon Web Services",
+            "start": null,
             "end": null
           }
         ],
@@ -55,11 +55,11 @@
         "birthPlace": "Albuquerque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Bezos%20at%20Amazon%20Spheres%20Grand%20Opening%20in%20Seattle%20-%202018%20%2839074799225%29%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "programmer",
           "commercial astronaut",
-          "entrepreneur",
           "business oligarch",
-          "computer scientist"
+          "entrepreneur"
         ],
         "education": [
           "Miami Palmetto High School",
@@ -119,19 +119,19 @@
           "business executive"
         ],
         "education": [
-          "Harvard University",
           "Harvard Business School",
-          "Scarsdale High School"
+          "Scarsdale High School",
+          "Harvard University"
         ],
         "employers": [
           {
-            "company": "Amazon Web Services",
-            "start": null,
+            "company": "Amazon",
+            "start": "1997-01-01",
             "end": null
           },
           {
-            "company": "Amazon",
-            "start": "1997-01-01",
+            "company": "Amazon Web Services",
+            "start": null,
             "end": null
           }
         ],
@@ -240,8 +240,8 @@
       "career": {
         "qid": "Q4953873",
         "name": "Brad Smith",
-        "dateOfBirth": null,
-        "birthPlace": null,
+        "dateOfBirth": "1964-04-06",
+        "birthPlace": "Kenova",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20D.%20Smith%20at%20Web%20Summit%202014.jpg",
         "occupations": [
           "business executive"
@@ -299,9 +299,9 @@
           "soldier"
         ],
         "education": [
+          "Naval Postgraduate School",
           "Boston University",
           "United States Military Academy",
-          "Naval Postgraduate School",
           "Westhill Senior High School",
           "Questrom School of Business"
         ],
@@ -341,8 +341,8 @@
           "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "University of Michigan"
+          "University of Michigan",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -370,10 +370,10 @@
           "computer scientist"
         ],
         "education": [
+          "Cornell University",
           "Horace Mann School",
           "Cornell University College of Engineering",
-          "Colorado State University",
-          "Cornell University"
+          "Colorado State University"
         ],
         "employers": [
           {
@@ -417,11 +417,11 @@
         "birthPlace": "Albuquerque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Bezos%20at%20Amazon%20Spheres%20Grand%20Opening%20in%20Seattle%20-%202018%20%2839074799225%29%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "programmer",
           "commercial astronaut",
-          "entrepreneur",
           "business oligarch",
-          "computer scientist"
+          "entrepreneur"
         ],
         "education": [
           "Miami Palmetto High School",
@@ -490,9 +490,14 @@
         ],
         "employers": [
           {
-            "company": "PepsiCo",
-            "start": "1994-01-01",
-            "end": "2018-01-01"
+            "company": "Motorola",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Johnson & Johnson",
+            "start": null,
+            "end": null
           },
           {
             "company": "Boston Consulting Group",
@@ -505,14 +510,9 @@
             "end": null
           },
           {
-            "company": "Motorola",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Johnson & Johnson",
-            "start": null,
-            "end": null
+            "company": "PepsiCo",
+            "start": "1994-01-01",
+            "end": "2018-01-01"
           },
           {
             "company": "Booz Allen Hamilton",
@@ -589,11 +589,11 @@
         "birthPlace": "Albuquerque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Bezos%20at%20Amazon%20Spheres%20Grand%20Opening%20in%20Seattle%20-%202018%20%2839074799225%29%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "programmer",
           "commercial astronaut",
-          "entrepreneur",
           "business oligarch",
-          "computer scientist"
+          "entrepreneur"
         ],
         "education": [
           "Miami Palmetto High School",

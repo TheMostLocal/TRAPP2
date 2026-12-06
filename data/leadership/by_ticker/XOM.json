@@ -1,6 +1,6 @@
 {
   "ticker": "XOM",
-  "fetchedAt": "2026-11-29T15:16:01.895466Z",
+  "fetchedAt": "2026-12-06T16:02:36.262607Z",
   "people": [
     {
       "qid": "Q28018191",
@@ -194,13 +194,13 @@
       "career": {
         "qid": "Q21266693",
         "name": "Jeffrey W. Ubben",
-        "dateOfBirth": "1962-01-01",
+        "dateOfBirth": "1961-07-19",
         "birthPlace": null,
         "image": null,
         "occupations": [
+          "hedge fund manager",
           "entrepreneur",
-          "businessperson",
-          "hedge fund manager"
+          "businessperson"
         ],
         "education": [
           "Duke University",
@@ -226,7 +226,7 @@
         "qid": "Q19816316",
         "name": "Andy Karsner",
         "dateOfBirth": "1967-04-05",
-        "birthPlace": "Victorville",
+        "birthPlace": "George Air Force Base",
         "image": null,
         "occupations": [],
         "education": [
@@ -355,8 +355,8 @@
         ],
         "education": [
           "Clark University",
-          "Georgetown University",
           "Harvard Business School",
+          "Georgetown University",
           "Harvard University"
         ],
         "employers": [
@@ -399,10 +399,10 @@
           "lawyer"
         ],
         "education": [
-          "Northeast High School",
-          "Julia R. Masterman School",
           "Pennsylvania State University",
-          "Harvard Law School"
+          "Harvard Law School",
+          "Northeast High School",
+          "Julia R. Masterman School"
         ],
         "employers": [
           {
@@ -486,10 +486,10 @@
           "business executive"
         ],
         "education": [
-          "Columbia University",
           "Fu Foundation School of Engineering and Applied Science",
           "Cathedral High School",
-          "New York University Tandon School of Engineering"
+          "New York University Tandon School of Engineering",
+          "Columbia University"
         ],
         "employers": [
           {
