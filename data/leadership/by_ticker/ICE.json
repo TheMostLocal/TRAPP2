@@ -1,6 +1,6 @@
 {
   "ticker": "ICE",
-  "fetchedAt": "2026-11-29T15:08:36.128269Z",
+  "fetchedAt": "2026-12-06T15:17:22.555622Z",
   "people": [
     {
       "qid": "Q6175884",
@@ -23,12 +23,12 @@
         ],
         "employers": [
           {
-            "company": "New York Stock Exchange",
+            "company": "Intercontinental Exchange",
             "start": null,
             "end": null
           },
           {
-            "company": "Intercontinental Exchange",
+            "company": "New York Stock Exchange",
             "start": null,
             "end": null
           }
@@ -57,12 +57,12 @@
         ],
         "employers": [
           {
-            "company": "New York Stock Exchange",
+            "company": "Intercontinental Exchange",
             "start": null,
             "end": null
           },
           {
-            "company": "Intercontinental Exchange",
+            "company": "New York Stock Exchange",
             "start": null,
             "end": null
           }

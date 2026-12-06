@@ -1,6 +1,6 @@
 {
   "ticker": "JNJ",
-  "fetchedAt": "2026-11-29T15:08:36.130573Z",
+  "fetchedAt": "2026-12-06T15:17:22.556545Z",
   "people": [
     {
       "qid": "Q113356474",
@@ -145,8 +145,8 @@
         "birthPlace": "Rockville Centre",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Marymount College, Tarrytown",
@@ -187,11 +187,11 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Jennifer%20Doudna%20ForMemRS%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
-          "crystallographer",
           "molecular biologist",
+          "chemist",
           "biochemist",
-          "chemist"
+          "university teacher",
+          "crystallographer"
         ],
         "education": [
           "Pomona College",
@@ -200,17 +200,7 @@
         ],
         "employers": [
           {
-            "company": "University of California, Berkeley",
-            "start": "2002-01-01",
-            "end": null
-          },
-          {
             "company": "University of California, San Francisco",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Howard Hughes Medical Institute",
             "start": null,
             "end": null
           },
@@ -218,6 +208,16 @@
             "company": "Yale University",
             "start": "1994-01-01",
             "end": "2002-01-01"
+          },
+          {
+            "company": "Howard Hughes Medical Institute",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "University of California, Berkeley",
+            "start": "2002-01-01",
+            "end": null
           }
         ],
         "positions": [
@@ -242,13 +242,13 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "cardiologist",
-          "university teacher"
+          "university teacher",
+          "cardiologist"
         ],
         "education": [
+          "Harvard T.H. Chan School of Public Health",
           "Radcliffe College",
-          "Harvard Medical School",
-          "Harvard T.H. Chan School of Public Health"
+          "Harvard Medical School"
         ],
         "employers": [
           {
@@ -282,12 +282,18 @@
           "physician"
         ],
         "education": [
+          "George Washington University Medical School",
           "George Washington University",
-          "United States Military Academy",
-          "George Washington University Medical School"
+          "United States Military Academy"
         ],
         "employers": [],
         "positions": [
+          {
+            "title": "Surgeon General of the United States Army",
+            "company": null,
+            "start": "2015-12-11",
+            "end": "2019-08-01"
+          },
           {
             "title": "board of directors member",
             "company": null,
@@ -431,13 +437,13 @@
         "birthPlace": "Poland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Darius%20Adamczyk.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
+          "Syracuse University",
           "Michigan State University",
-          "Harvard Business School",
-          "Syracuse University"
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -575,14 +581,14 @@
         "birthPlace": "Scranton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Weinberger%20at%20the%20EY%20World%20Entrepreneur%20of%20the%20Year%202016.png",
         "occupations": [
-          "entrepreneur",
-          "politician"
+          "politician",
+          "entrepreneur"
         ],
         "education": [
-          "Emory University",
-          "Georgetown University",
           "Case Western Reserve University",
           "Georgetown University Law Center",
+          "Emory University",
+          "Georgetown University",
           "Weatherhead School of Management"
         ],
         "employers": [],
@@ -713,11 +719,11 @@
           "physician"
         ],
         "education": [
-          "Harvard\u2013MIT Division of Health Sciences and Technology",
-          "Austin High School",
           "University of Texas at Austin",
           "John F. Kennedy School of Government",
           "Massachusetts Institute of Technology",
+          "Harvard\u2013MIT Division of Health Sciences and Technology",
+          "Austin High School",
           "Harvard University"
         ],
         "employers": [],

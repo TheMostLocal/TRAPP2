@@ -7,10 +7,10 @@
   "occupations": [
     "manager",
     "banker",
+    "writer",
     "investor",
-    "computer scientist",
     "entrepreneur",
-    "writer"
+    "computer scientist"
   ],
   "education": [
     "Stanford Law School",
@@ -39,7 +39,6 @@
     }
   ],
   "currentTickers": [
-    "PLTR",
-    "PLTR"
+    "META"
   ]
 }

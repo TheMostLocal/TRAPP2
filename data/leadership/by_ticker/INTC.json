@@ -1,6 +1,6 @@
 {
   "ticker": "INTC",
-  "fetchedAt": "2026-11-29T15:08:36.128949Z",
+  "fetchedAt": "2026-12-06T15:17:22.555873Z",
   "people": [
     {
       "qid": "Q1148995",
@@ -43,12 +43,12 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
-          "professor",
           "computer scientist",
           "entrepreneur",
+          "professor",
           "engineer",
-          "scientist",
-          "writer"
+          "writer",
+          "scientist"
         ],
         "education": [
           "University of California, Berkeley",
@@ -106,16 +106,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "physicist",
+          "entrepreneur",
           "chemist",
           "engineer",
-          "entrepreneur"
+          "physicist"
         ],
         "education": [
-          "University of California, Berkeley",
-          "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University"
+          "San Jos\u00e9 State University",
+          "California Institute of Technology",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -141,8 +141,8 @@
         "occupations": [
           "inventor",
           "physicist",
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "Grinnell College",
@@ -172,8 +172,8 @@
         "occupations": [
           "entrepreneur",
           "chemist",
-          "businessperson",
-          "engineer"
+          "engineer",
+          "businessperson"
         ],
         "education": [
           "Lynbrook High School",
@@ -206,13 +206,13 @@
         "birthPlace": "Robesonia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Gelsinger.jpg",
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
-          "Stanford University",
           "Lincoln Group of Schools",
-          "Santa Clara University"
+          "Santa Clara University",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -244,8 +244,8 @@
           "engineer"
         ],
         "education": [
-          "Carlmont High School",
-          "Stanford University"
+          "Stanford University",
+          "Carlmont High School"
         ],
         "employers": [],
         "positions": [
@@ -301,8 +301,8 @@
         "birthPlace": "Syracuse",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Binghamton University",
@@ -347,9 +347,9 @@
         "birthPlace": "California",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
         "occupations": [
-          "academic",
           "university teacher",
           "electrotechnician",
+          "academic",
           "electrical engineer",
           "computer scientist"
         ],
@@ -421,15 +421,15 @@
         ],
         "education": [
           "Stony Brook University",
-          "Harvard Medical School",
-          "University of Pennsylvania",
-          "Harvard University",
+          "The Bush School",
           "The Wharton School",
-          "The Bush School"
+          "University of Pennsylvania",
+          "Harvard Medical School",
+          "Harvard University"
         ],
         "employers": [
           {
-            "company": "United States Department of Health and Human Services",
+            "company": "Perelman School of Medicine at the University of Pennsylvania",
             "start": null,
             "end": null
           },
@@ -439,17 +439,17 @@
             "end": null
           },
           {
-            "company": "Perelman School of Medicine at the University of Pennsylvania",
+            "company": "United States Department of Health and Human Services",
             "start": null,
             "end": null
           }
         ],
         "positions": [
           {
-            "title": "board of directors member",
+            "title": "board member",
             "company": null,
-            "start": "2020-05-26",
-            "end": null
+            "start": "2014-02-21",
+            "end": "2026-03-02"
           },
           {
             "title": "chief executive officer",
@@ -458,10 +458,10 @@
             "end": "2017-04-01"
           },
           {
-            "title": "board member",
+            "title": "board of directors member",
             "company": null,
-            "start": "2014-02-21",
-            "end": "2026-03-02"
+            "start": "2020-05-26",
+            "end": null
           }
         ]
       }
@@ -478,13 +478,13 @@
         "birthPlace": "Robesonia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Gelsinger.jpg",
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
-          "Stanford University",
           "Lincoln Group of Schools",
-          "Santa Clara University"
+          "Santa Clara University",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -516,9 +516,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Stanford University",
           "Strongsville High School",
-          "University of Cincinnati"
+          "University of Cincinnati",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -536,8 +536,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "University of California, Berkeley"
@@ -648,12 +648,12 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
-          "professor",
           "computer scientist",
           "entrepreneur",
+          "professor",
           "engineer",
-          "scientist",
-          "writer"
+          "writer",
+          "scientist"
         ],
         "education": [
           "University of California, Berkeley",
@@ -711,16 +711,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "physicist",
+          "entrepreneur",
           "chemist",
           "engineer",
-          "entrepreneur"
+          "physicist"
         ],
         "education": [
-          "University of California, Berkeley",
-          "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University"
+          "San Jos\u00e9 State University",
+          "California Institute of Technology",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -746,8 +746,8 @@
         "occupations": [
           "inventor",
           "physicist",
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
           "Grinnell College",
