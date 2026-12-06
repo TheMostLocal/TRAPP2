@@ -10,15 +10,15 @@
   ],
   "education": [
     "Stony Brook University",
-    "Harvard Medical School",
-    "University of Pennsylvania",
-    "Harvard University",
+    "The Bush School",
     "The Wharton School",
-    "The Bush School"
+    "University of Pennsylvania",
+    "Harvard Medical School",
+    "Harvard University"
   ],
   "employers": [
     {
-      "company": "United States Department of Health and Human Services",
+      "company": "Perelman School of Medicine at the University of Pennsylvania",
       "start": null,
       "end": null
     },
@@ -28,17 +28,17 @@
       "end": null
     },
     {
-      "company": "Perelman School of Medicine at the University of Pennsylvania",
+      "company": "United States Department of Health and Human Services",
       "start": null,
       "end": null
     }
   ],
   "positions": [
     {
-      "title": "board of directors member",
+      "title": "board member",
       "company": null,
-      "start": "2020-05-26",
-      "end": null
+      "start": "2014-02-21",
+      "end": "2026-03-02"
     },
     {
       "title": "chief executive officer",
@@ -47,10 +47,10 @@
       "end": "2017-04-01"
     },
     {
-      "title": "board member",
+      "title": "board of directors member",
       "company": null,
-      "start": "2014-02-21",
-      "end": "2026-03-02"
+      "start": "2020-05-26",
+      "end": null
     }
   ],
   "currentTickers": [
