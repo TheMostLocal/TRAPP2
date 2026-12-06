@@ -1,0 +1,84 @@
+{
+  "ticker": "ANT",
+  "qid": "Q116758847",
+  "fetchedAt": "2026-12-06T15:11:45.294685Z",
+  "source": "wikidata",
+  "name": "Anthropic",
+  "description": "American artificial intelligence corporation",
+  "website": "https://www.anthropic.com/",
+  "isin": "US03703U1079",
+  "inception": "2021-01-26",
+  "employees": 5300,
+  "industry": "artificial intelligence",
+  "headquarters": "San Francisco",
+  "executives": [
+    {
+      "name": "Dario Amodei",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Daniela Amodei",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [
+    {
+      "name": "Dario Amodei",
+      "role": "Board Member"
+    },
+    {
+      "name": "Vasant Narasimhan",
+      "role": "Board Member"
+    },
+    {
+      "name": "Reed Hastings",
+      "role": "Board Member"
+    },
+    {
+      "name": "Chris Liddell",
+      "role": "Board Member"
+    },
+    {
+      "name": "Daniela Amodei",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Chris Olah"
+    },
+    {
+      "name": "Jack Clark"
+    },
+    {
+      "name": "Daniela Amodei"
+    },
+    {
+      "name": "Tom B. Brown"
+    },
+    {
+      "name": "Sam McCandlish"
+    },
+    {
+      "name": "Dario Amodei"
+    },
+    {
+      "name": "Jared Kaplan"
+    }
+  ],
+  "products": [
+    {
+      "name": "Claude"
+    },
+    {
+      "name": "artificial intelligence"
+    },
+    {
+      "name": "Model Hardware Standard"
+    },
+    {
+      "name": "Claude Code"
+    }
+  ],
+  "countries": []
+}

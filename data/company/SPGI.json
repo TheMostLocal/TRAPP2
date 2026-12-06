@@ -1,7 +1,7 @@
 {
   "ticker": "SPGI",
   "qid": "Q868587",
-  "fetchedAt": "2026-10-04T17:59:51.554769Z",
+  "fetchedAt": "2026-12-06T15:27:03.462494Z",
   "source": "wikidata",
   "name": "S&P Global",
   "description": "American publicly traded corporation, formerly McGraw Hill Financial, Inc",
@@ -10,8 +10,13 @@
   "inception": null,
   "employees": 17000,
   "industry": "financial services",
-  "headquarters": "Rockefeller Center",
-  "executives": [],
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Martina Cheung",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [],

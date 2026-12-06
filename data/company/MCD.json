@@ -1,7 +1,7 @@
 {
   "ticker": "MCD",
   "qid": "Q38076",
-  "fetchedAt": "2026-10-04T17:50:32.352200Z",
+  "fetchedAt": "2026-12-06T15:21:06.893622Z",
   "source": "wikidata",
   "name": "McDonald's",
   "description": "American fast food restaurant chain",
@@ -20,15 +20,81 @@
   "board": [],
   "founders": [
     {
-      "name": "Richard and Maurice McDonald"
+      "name": "Ray Kroc"
     },
     {
-      "name": "Ray Kroc"
+      "name": "Richard and Maurice McDonald"
     }
   ],
   "products": [
     {
+      "name": "apple turnover"
+    },
+    {
+      "name": "soft drink"
+    },
+    {
+      "name": "Chicken McNuggets"
+    },
+    {
+      "name": "fries"
+    },
+    {
+      "name": "Quarter Pounder"
+    },
+    {
+      "name": "McFlurry"
+    },
+    {
+      "name": "Big Mac"
+    },
+    {
+      "name": "cheeseburger"
+    },
+    {
+      "name": "chicken burger"
+    },
+    {
+      "name": "hamburger"
+    },
+    {
       "name": "fast food"
+    },
+    {
+      "name": "McNifico Bacon"
+    },
+    {
+      "name": "McMelt Cheddar"
+    },
+    {
+      "name": "McFiesta"
+    },
+    {
+      "name": "McWrap"
+    },
+    {
+      "name": "Sausage McMuffin with Egg"
+    },
+    {
+      "name": "McWings"
+    },
+    {
+      "name": "Grilled Chicken Burger"
+    },
+    {
+      "name": "cherry tomato"
+    },
+    {
+      "name": "McRib"
+    },
+    {
+      "name": "Big N' Tasty"
+    },
+    {
+      "name": "McChicken"
+    },
+    {
+      "name": "Filet-O-Fish"
     }
   ],
   "countries": []

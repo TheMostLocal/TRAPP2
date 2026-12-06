@@ -1,13 +1,13 @@
 {
   "ticker": "GIS",
   "qid": "Q629998",
-  "fetchedAt": "2026-10-04T18:08:45.846358Z",
+  "fetchedAt": "2026-12-06T15:31:42.317683Z",
   "source": "wikidata",
   "name": "General Mills",
   "description": "American consumer goods manufacturer",
   "website": "http://www.generalmills.com",
   "isin": "ISIN GM0000230124",
-  "inception": "1856-01-01",
+  "inception": null,
   "employees": 35000,
   "industry": "food industry",
   "headquarters": "Golden Valley",
@@ -15,7 +15,7 @@
   "board": [],
   "founders": [
     {
-      "name": "Cadwallader C. Washburn"
+      "name": "James Ford Bell"
     }
   ],
   "products": [

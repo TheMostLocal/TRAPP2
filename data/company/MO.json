@@ -1,82 +1,34 @@
 {
   "ticker": "MO",
-  "qid": "Q445007",
-  "fetchedAt": "2026-10-04T18:06:47.399966Z",
+  "qid": "Q188740",
+  "fetchedAt": "2026-12-06T15:30:45.095210Z",
   "source": "wikidata",
-  "name": "Altria",
-  "description": "American multinational company",
-  "website": "http://www.altria.com",
-  "isin": "US02209S1033",
-  "inception": "1985-01-01",
-  "employees": 9900,
-  "industry": "tobacco industry",
-  "headquarters": "Richmond",
+  "name": "Museum of Modern Art",
+  "description": "art museum in Manhattan in New York City, New York, United States",
+  "website": "https://www.moma.org/",
+  "isin": null,
+  "inception": "1929-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
   "executives": [
     {
-      "name": "William F. Gifford, Jr.",
-      "role": "Chief Executive Officer"
+      "name": "Marie-Jos\u00e9e Kravis",
+      "role": "Chairperson"
     }
   ],
-  "board": [
-    {
-      "name": "M. Max Yzaguirre",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ellen R. Strahlman",
-      "role": "Board Member"
-    },
-    {
-      "name": "Virginia E. Shanks",
-      "role": "Board Member"
-    },
-    {
-      "name": "Kathryn B. McQuade",
-      "role": "Board Member"
-    },
-    {
-      "name": "Debra J. Kelly-Ennis",
-      "role": "Board Member"
-    },
-    {
-      "name": "R. Matt Davis",
-      "role": "Board Member"
-    },
-    {
-      "name": "Marjorie M. Connelly",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ian L.T. Clarke",
-      "role": "Board Member"
-    },
-    {
-      "name": "William F. Gifford, Jr.",
-      "role": "Board Member"
-    },
-    {
-      "name": "George Mu\u00f1oz",
-      "role": "Board Member"
-    }
-  ],
+  "board": [],
   "founders": [
     {
-      "name": "Philip Morris USA"
+      "name": "Mary Quinn Sullivan"
     },
     {
-      "name": "Nabisco"
+      "name": "Lillie P. Bliss"
     },
     {
-      "name": "Kraft Foods Group"
+      "name": "Abigail Greene Aldrich"
     }
   ],
-  "products": [
-    {
-      "name": "tobacco product"
-    },
-    {
-      "name": "tobacco"
-    }
-  ],
+  "products": [],
   "countries": []
 }

@@ -1,1291 +1,1291 @@
 {
-  "generatedAt": "2026-11-01T12:37:18.586020Z",
+  "generatedAt": "2026-12-06T15:57:22.834906Z",
   "source": "wikidata",
   "tickers": {
     "INDA": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:27:45.975908Z"
+      "fetchedAt": "2026-12-06T15:09:28.050165Z"
     },
     "PICK": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:28:03.387735Z"
+      "fetchedAt": "2026-12-06T15:09:43.258258Z"
     },
     "SOXX": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:28:16.052473Z"
+      "fetchedAt": "2026-12-06T15:09:55.091253Z"
     },
     "AAPL": {
       "ok": true,
       "msg": "QID=Q312, 1 execs, 6 board, 19 products",
-      "fetchedAt": "2026-10-04T17:31:17.409914Z"
+      "fetchedAt": "2026-12-06T15:10:22.029405Z"
     },
     "MSFT": {
       "ok": true,
       "msg": "QID=Q2283, 1 execs, 11 board, 11 products",
-      "fetchedAt": "2026-10-04T17:31:23.823868Z"
+      "fetchedAt": "2026-12-06T15:10:28.771346Z"
     },
     "NVDA": {
       "ok": true,
-      "msg": "QID=Q182477, 1 execs, 10 board, 3 products",
-      "fetchedAt": "2026-10-04T17:31:30.886664Z"
+      "msg": "QID=Q182477, 1 execs, 9 board, 3 products",
+      "fetchedAt": "2026-12-06T15:10:35.393402Z"
     },
     "GOOGL": {
       "ok": true,
       "msg": "QID=Q95, 1 execs, 0 board, 6 products",
-      "fetchedAt": "2026-10-04T17:31:38.313898Z"
+      "fetchedAt": "2026-12-06T15:10:43.956260Z"
     },
     "GOOG": {
       "ok": true,
       "msg": "QID=Q95, 1 execs, 0 board, 6 products",
-      "fetchedAt": "2026-10-04T17:31:42.216193Z"
+      "fetchedAt": "2026-12-06T15:10:48.186456Z"
     },
     "META": {
       "ok": true,
       "msg": "QID=Q380, 1 execs, 12 board, 5 products",
-      "fetchedAt": "2026-10-04T17:31:50.202729Z"
+      "fetchedAt": "2026-12-06T15:10:57.134927Z"
     },
     "AMZN": {
       "ok": true,
       "msg": "QID=Q3884, 2 execs, 13 board, 13 products",
-      "fetchedAt": "2026-10-04T17:31:54.495556Z"
+      "fetchedAt": "2026-12-06T15:11:04.584948Z"
     },
     "TSLA": {
       "ok": true,
       "msg": "QID=Q478214, 2 execs, 10 board, 0 products",
-      "fetchedAt": "2026-10-04T17:31:58.579598Z"
+      "fetchedAt": "2026-12-06T15:11:10.658027Z"
     },
     "AVGO": {
       "ok": true,
       "msg": "QID=Q790060, 2 execs, 9 board, 1 products",
-      "fetchedAt": "2026-10-04T17:32:15.661225Z"
+      "fetchedAt": "2026-12-06T15:11:15.305335Z"
     },
     "ORCL": {
       "ok": true,
-      "msg": "QID=Q19900, 1 execs, 15 board, 4 products",
-      "fetchedAt": "2026-10-04T17:32:20.694194Z"
+      "msg": "QID=Q19900, 2 execs, 15 board, 4 products",
+      "fetchedAt": "2026-12-06T15:11:19.584507Z"
     },
     "SPX": {
       "ok": true,
       "msg": "QID=Q109676747, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:32:38.323312Z"
+      "fetchedAt": "2026-12-06T15:11:58.045741Z"
     },
     "VIX": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:32:59.559206Z"
+      "fetchedAt": "2026-12-06T15:12:18.289839Z"
     },
     "RKT": {
       "ok": true,
       "msg": "QID=Q105887484, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:33:05.497773Z"
+      "fetchedAt": "2026-12-06T15:12:25.027246Z"
     },
     "VELO": {
       "ok": true,
       "msg": "QID=Q7919317, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:33:31.556679Z"
+      "fetchedAt": "2026-12-06T15:12:43.891494Z"
     },
     "BIGGQ": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:33:34.465122Z"
+      "fetchedAt": "2026-12-06T15:12:46.417652Z"
     },
     "SOFI": {
       "ok": true,
       "msg": "QID=Q17020720, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:33:42.820294Z"
+      "fetchedAt": "2026-12-06T15:12:52.195227Z"
     },
     "DOGE": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:34:05.966589Z"
+      "fetchedAt": "2026-12-06T15:13:10.000432Z"
     },
     "DJT": {
       "ok": true,
-      "msg": "QID=Q127389553, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:34:21.581917Z"
+      "msg": "QID=Q109030760, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-06T15:13:17.681771Z"
     },
     "FTSE": {
       "ok": true,
       "msg": "QID=Q1355823, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:34:27.727958Z"
+      "fetchedAt": "2026-12-06T15:13:23.887205Z"
     },
     "OPY": {
       "ok": true,
       "msg": "QID=Q7098552, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:34:53.127755Z"
+      "fetchedAt": "2026-12-06T15:13:44.356001Z"
     },
     "MCHB": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:35:03.196693Z"
+      "fetchedAt": "2026-12-06T15:13:54.728632Z"
     },
     "PYPL": {
       "ok": true,
       "msg": "QID=Q135683211, 2 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:35:48.558120Z"
+      "fetchedAt": "2026-12-06T15:14:14.583104Z"
     },
     "UPLD": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:36:00.164081Z"
+      "fetchedAt": "2026-12-06T15:14:18.432544Z"
     },
     "LPRO": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:36:37.072522Z"
+      "fetchedAt": "2026-12-06T15:14:31.653262Z"
     },
     "TMUS": {
       "ok": true,
       "msg": "QID=Q3511885, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:36:44.226247Z"
+      "fetchedAt": "2026-12-06T15:14:36.416662Z"
     },
     "V": {
       "ok": true,
       "msg": "QID=Q328840, 3 execs, 12 board, 1 products",
-      "fetchedAt": "2026-10-04T17:37:19.667593Z"
+      "fetchedAt": "2026-12-06T15:14:59.848699Z"
     },
     "HIMX": {
       "ok": true,
       "msg": "QID=Q5765159, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:37:30.045101Z"
+      "fetchedAt": "2026-12-06T15:15:07.986035Z"
     },
     "ANET": {
       "ok": true,
       "msg": "QID=Q2861324, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:38:00.259140Z"
+      "fetchedAt": "2026-12-06T15:15:28.513838Z"
     },
     "STX": {
       "ok": true,
       "msg": "QID=Q19868261, 0 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T17:38:06.343546Z"
+      "fetchedAt": "2026-12-06T15:15:32.931180Z"
     },
     "GDXG": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:38:08.931443Z"
+      "fetchedAt": "2026-12-06T15:15:35.572011Z"
     },
     "CTM": {
       "ok": true,
       "msg": "QID=Q2990317, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:40:43.485833Z"
+      "fetchedAt": "2026-12-06T15:15:46.768504Z"
     },
     "BZFD": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:41:01.995589Z"
+      "fetchedAt": "2026-12-06T15:15:51.593825Z"
     },
     "USBC": {
       "ok": true,
       "msg": "QID=Q10831954, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:41:19.555618Z"
+      "fetchedAt": "2026-12-06T15:16:07.341998Z"
     },
     "MGTN": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:41:22.600743Z"
+      "fetchedAt": "2026-12-06T15:16:09.942635Z"
     },
     "XLRSR": {
       "ok": false,
       "msg": "no Wikidata QID found",
-      "fetchedAt": "2026-10-04T17:41:25.027828Z"
+      "fetchedAt": "2026-12-06T15:16:12.471727Z"
     },
     "CVNA": {
       "ok": true,
       "msg": "QID=Q16247191, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:41:45.930245Z"
+      "fetchedAt": "2026-12-06T15:16:33.083775Z"
     },
     "LI": {
       "ok": true,
       "msg": "QID=Q3197950, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:42:15.893705Z"
+      "fetchedAt": "2026-12-06T15:16:54.884677Z"
     },
     "MTRX": {
       "ok": true,
       "msg": "QID=Q6963295, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:42:28.156536Z"
+      "fetchedAt": "2026-12-06T15:17:07.919246Z"
     },
     "TSM": {
       "ok": true,
       "msg": "QID=Q713418, 1 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T17:42:32.393984Z"
+      "fetchedAt": "2026-12-06T15:17:14.821744Z"
     },
     "COIN": {
       "ok": true,
       "msg": "QID=Q16972754, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:42:55.438984Z"
+      "fetchedAt": "2026-12-06T15:17:22.467184Z"
     },
     "XYZ": {
       "ok": true,
       "msg": "QID=Q110778747, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:43:06.681111Z"
+      "fetchedAt": "2026-12-06T15:17:33.943268Z"
     },
     "NFG": {
       "ok": true,
       "msg": "QID=Q127059037, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:43:15.704965Z"
+      "fetchedAt": "2026-12-06T15:17:48.271773Z"
     },
     "LYFT": {
       "ok": true,
       "msg": "QID=Q17077936, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:43:21.270311Z"
+      "fetchedAt": "2026-12-06T15:17:52.744985Z"
     },
     "EU": {
       "ok": true,
       "msg": "QID=Q5412157, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:43:29.503513Z"
+      "fetchedAt": "2026-12-06T15:18:04.863953Z"
     },
     "PLTR": {
       "ok": true,
       "msg": "QID=Q2047336, 1 execs, 3 board, 0 products",
-      "fetchedAt": "2026-10-04T17:43:33.900456Z"
+      "fetchedAt": "2026-12-06T15:18:09.285502Z"
     },
     "AMD": {
       "ok": true,
       "msg": "QID=Q128896, 1 execs, 9 board, 6 products",
-      "fetchedAt": "2026-10-04T17:43:39.125927Z"
+      "fetchedAt": "2026-12-06T15:18:16.782193Z"
     },
     "AM": {
       "ok": true,
       "msg": "QID=Q464767, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:45:07.466204Z"
+      "fetchedAt": "2026-12-06T15:18:40.233550Z"
     },
     "TEM": {
       "ok": true,
       "msg": "QID=Q1420239, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:45:12.017683Z"
+      "fetchedAt": "2026-12-06T15:18:47.696056Z"
     },
     "CRWD": {
       "ok": true,
       "msg": "QID=Q24890758, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:45:16.547122Z"
+      "fetchedAt": "2026-12-06T15:18:53.486621Z"
     },
     "VST": {
       "ok": true,
       "msg": "QID=Q130556514, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:45:20.642241Z"
+      "fetchedAt": "2026-12-06T15:18:59.656984Z"
     },
     "PANW": {
       "ok": true,
-      "msg": "QID=Q7128508, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:45:25.380882Z"
+      "msg": "QID=Q7128508, 1 execs, 0 board, 4 products",
+      "fetchedAt": "2026-12-06T15:19:04.367310Z"
     },
     "MOH": {
       "ok": true,
       "msg": "QID=Q6896175, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:45:54.164769Z"
+      "fetchedAt": "2026-12-06T15:19:27.518442Z"
     },
     "BABA": {
       "ok": true,
       "msg": "QID=Q1359568, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:46:15.018854Z"
+      "fetchedAt": "2026-12-06T15:19:43.144757Z"
     },
     "GME": {
       "ok": true,
       "msg": "QID=Q202210, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:47:18.827725Z"
+      "fetchedAt": "2026-12-06T15:20:04.260700Z"
     },
     "CRM": {
       "ok": true,
       "msg": "QID=Q941127, 1 execs, 0 board, 25 products",
-      "fetchedAt": "2026-10-04T17:47:28.733238Z"
+      "fetchedAt": "2026-12-06T15:20:12.913826Z"
     },
     "ADBE": {
       "ok": true,
       "msg": "QID=Q11463, 1 execs, 11 board, 24 products",
-      "fetchedAt": "2026-10-04T17:47:35.301134Z"
+      "fetchedAt": "2026-12-06T15:20:18.354834Z"
     },
     "ACN": {
       "ok": true,
       "msg": "QID=Q338825, 1 execs, 11 board, 0 products",
-      "fetchedAt": "2026-10-04T17:48:01.511639Z"
+      "fetchedAt": "2026-12-06T15:20:42.613110Z"
     },
     "IBM": {
       "ok": true,
       "msg": "QID=Q37156, 3 execs, 13 board, 0 products",
-      "fetchedAt": "2026-10-04T17:48:05.304220Z"
+      "fetchedAt": "2026-12-06T15:20:47.174565Z"
     },
     "INTU": {
       "ok": true,
       "msg": "QID=Q1318848, 0 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T17:48:14.969969Z"
+      "fetchedAt": "2026-12-06T15:20:53.779219Z"
     },
     "HD": {
       "ok": true,
       "msg": "QID=Q631047, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:48:27.689261Z"
+      "fetchedAt": "2026-12-06T15:21:02.536385Z"
     },
     "MCD": {
       "ok": true,
-      "msg": "QID=Q38076, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:50:32.352790Z"
+      "msg": "QID=Q38076, 1 execs, 0 board, 23 products",
+      "fetchedAt": "2026-12-06T15:21:06.894124Z"
     },
     "BKNG": {
       "ok": true,
       "msg": "QID=Q7242653, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:50:36.877673Z"
+      "fetchedAt": "2026-12-06T15:21:11.160777Z"
     },
     "LOW": {
       "ok": true,
       "msg": "QID=Q1373493, 1 execs, 12 board, 1 products",
-      "fetchedAt": "2026-10-04T17:50:56.123659Z"
+      "fetchedAt": "2026-12-06T15:21:30.068240Z"
     },
     "NKE": {
       "ok": true,
       "msg": "QID=Q483915, 1 execs, 12 board, 3 products",
-      "fetchedAt": "2026-10-04T17:51:00.449797Z"
+      "fetchedAt": "2026-12-06T15:21:34.773318Z"
     },
     "TJX": {
       "ok": true,
       "msg": "QID=Q1285819, 1 execs, 11 board, 0 products",
-      "fetchedAt": "2026-10-04T17:51:04.286962Z"
+      "fetchedAt": "2026-12-06T15:21:38.996290Z"
     },
     "SBUX": {
       "ok": true,
       "msg": "QID=Q37158, 1 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T17:51:08.899284Z"
+      "fetchedAt": "2026-12-06T15:21:43.033449Z"
     },
     "CMG": {
       "ok": true,
       "msg": "QID=Q136336746, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T17:51:16.159875Z"
+      "fetchedAt": "2026-12-06T15:21:50.681290Z"
     },
     "ABNB": {
       "ok": true,
       "msg": "QID=Q8247526, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:51:20.034821Z"
+      "fetchedAt": "2026-12-06T15:21:55.450796Z"
     },
     "F": {
       "ok": true,
       "msg": "QID=Q44294, 2 execs, 15 board, 2 products",
-      "fetchedAt": "2026-10-04T17:51:51.249624Z"
+      "fetchedAt": "2026-12-06T15:22:16.513528Z"
     },
     "GE": {
       "ok": true,
       "msg": "QID=Q54173, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:52:02.065366Z"
+      "fetchedAt": "2026-12-06T15:22:27.596171Z"
     },
     "CAT": {
       "ok": true,
       "msg": "QID=Q459965, 2 execs, 10 board, 0 products",
-      "fetchedAt": "2026-10-04T17:52:44.372516Z"
+      "fetchedAt": "2026-12-06T15:22:46.689328Z"
     },
     "RTX": {
       "ok": true,
       "msg": "QID=Q89368734, 1 execs, 13 board, 0 products",
-      "fetchedAt": "2026-10-04T17:52:50.748584Z"
+      "fetchedAt": "2026-12-06T15:22:52.057416Z"
     },
     "HON": {
       "ok": true,
       "msg": "QID=Q898208, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:55:24.415257Z"
+      "fetchedAt": "2026-12-06T15:23:03.200143Z"
     },
     "UNP": {
       "ok": true,
       "msg": "QID=Q20022058, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:55:30.881082Z"
+      "fetchedAt": "2026-12-06T15:23:09.658541Z"
     },
     "BA": {
       "ok": true,
       "msg": "QID=Q8766, 13 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:55:45.878702Z"
+      "fetchedAt": "2026-12-06T15:23:22.948133Z"
     },
     "LMT": {
       "ok": true,
       "msg": "QID=Q7240, 1 execs, 14 board, 1 products",
-      "fetchedAt": "2026-10-04T17:55:49.825748Z"
+      "fetchedAt": "2026-12-06T15:23:28.621157Z"
     },
     "DE": {
       "ok": true,
       "msg": "QID=Q312517, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:56:01.920751Z"
+      "fetchedAt": "2026-12-06T15:23:42.731858Z"
     },
     "UPS": {
       "ok": true,
       "msg": "QID=Q1318737, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:56:07.260907Z"
+      "fetchedAt": "2026-12-06T15:23:49.108947Z"
     },
     "ETN": {
       "ok": true,
       "msg": "QID=Q48872, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:56:31.758601Z"
+      "fetchedAt": "2026-12-06T15:24:09.100848Z"
     },
     "NOC": {
       "ok": true,
-      "msg": "QID=Q329953, 1 execs, 14 board, 0 products",
-      "fetchedAt": "2026-10-04T17:57:01.676672Z"
+      "msg": "QID=Q1967537, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:24:15.548883Z"
     },
     "WM": {
       "ok": true,
       "msg": "QID=Q21077, 2 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:57:10.606505Z"
+      "fetchedAt": "2026-12-06T15:24:21.455487Z"
     },
     "JPM": {
       "ok": true,
       "msg": "QID=Q192314, 1 execs, 13 board, 3 products",
-      "fetchedAt": "2026-10-04T17:57:14.845151Z"
+      "fetchedAt": "2026-12-06T15:24:26.504044Z"
     },
     "BAC": {
       "ok": true,
       "msg": "QID=Q487907, 1 execs, 17 board, 4 products",
-      "fetchedAt": "2026-10-04T17:57:31.931113Z"
+      "fetchedAt": "2026-12-06T15:24:46.225250Z"
     },
     "WFC": {
       "ok": true,
       "msg": "QID=Q744149, 1 execs, 14 board, 1 products",
-      "fetchedAt": "2026-10-04T17:57:57.591846Z"
+      "fetchedAt": "2026-12-06T15:25:00.895843Z"
     },
     "GS": {
       "ok": true,
       "msg": "QID=Q193326, 1 execs, 13 board, 2 products",
-      "fetchedAt": "2026-10-04T17:58:08.235874Z"
+      "fetchedAt": "2026-12-06T15:25:09.089864Z"
     },
     "MS": {
       "ok": true,
       "msg": "QID=Q374740, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:58:25.467458Z"
+      "fetchedAt": "2026-12-06T15:25:20.580103Z"
     },
     "BLK": {
       "ok": true,
       "msg": "QID=Q219635, 1 execs, 0 board, 5 products",
-      "fetchedAt": "2026-10-04T17:58:31.948477Z"
+      "fetchedAt": "2026-12-06T15:25:28.607629Z"
     },
     "C": {
       "ok": true,
-      "msg": "QID=Q565, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:58:40.530582Z"
+      "msg": "QID=Q219508, 2 execs, 14 board, 2 products",
+      "fetchedAt": "2026-12-06T15:25:49.490989Z"
     },
     "AXP": {
       "ok": true,
       "msg": "QID=Q194360, 1 execs, 15 board, 0 products",
-      "fetchedAt": "2026-10-04T17:58:46.556183Z"
+      "fetchedAt": "2026-12-06T15:25:55.043696Z"
     },
     "SCHW": {
       "ok": true,
       "msg": "QID=Q1066028, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:59:05.176770Z"
+      "fetchedAt": "2026-12-06T15:26:17.996213Z"
     },
     "BX": {
       "ok": true,
       "msg": "QID=Q880942, 1 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T17:59:26.101708Z"
+      "fetchedAt": "2026-12-06T15:26:37.039764Z"
     },
     "PGR": {
       "ok": true,
       "msg": "QID=Q7248721, 0 execs, 12 board, 0 products",
-      "fetchedAt": "2026-10-04T17:59:47.291112Z"
+      "fetchedAt": "2026-12-06T15:26:59.313700Z"
     },
     "SPGI": {
       "ok": true,
-      "msg": "QID=Q868587, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T17:59:51.555555Z"
+      "msg": "QID=Q868587, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:27:03.462921Z"
     },
     "XOM": {
       "ok": true,
       "msg": "QID=Q156238, 1 execs, 14 board, 1 products",
-      "fetchedAt": "2026-10-04T17:59:56.452191Z"
+      "fetchedAt": "2026-12-06T15:27:08.151048Z"
     },
     "CVX": {
       "ok": true,
       "msg": "QID=Q319642, 1 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T18:00:04.340214Z"
+      "fetchedAt": "2026-12-06T15:27:14.270810Z"
     },
     "EOG": {
       "ok": true,
       "msg": "QID=Q1275577, 0 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T18:02:34.517176Z"
+      "fetchedAt": "2026-12-06T15:27:35.272785Z"
     },
     "SLB": {
       "ok": true,
-      "msg": "QID=Q1425316, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:02:41.127487Z"
+      "msg": "QID=Q1425316, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:27:41.563478Z"
     },
     "PSX": {
       "ok": true,
       "msg": "QID=Q1656230, 0 execs, 12 board, 0 products",
-      "fetchedAt": "2026-10-04T18:03:07.962458Z"
+      "fetchedAt": "2026-12-06T15:28:01.825669Z"
     },
     "MPC": {
       "ok": true,
       "msg": "QID=Q3866664, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:03:46.199728Z"
+      "fetchedAt": "2026-12-06T15:28:17.592828Z"
     },
     "OXY": {
       "ok": true,
       "msg": "QID=Q1346110, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:04:09.379874Z"
+      "fetchedAt": "2026-12-06T15:28:37.567706Z"
     },
     "VLO": {
       "ok": true,
       "msg": "QID=Q2516284, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:04:21.613859Z"
+      "fetchedAt": "2026-12-06T15:28:53.388950Z"
     },
     "WMB": {
       "ok": true,
-      "msg": "QID=Q930639, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T18:04:47.919069Z"
+      "msg": "QID=Q142373904, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:29:17.602813Z"
     },
     "KMI": {
       "ok": true,
       "msg": "QID=Q6392302, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:04:53.336249Z"
+      "fetchedAt": "2026-12-06T15:29:23.714971Z"
     },
     "PG": {
       "ok": true,
       "msg": "QID=Q22673, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:05:07.952434Z"
+      "fetchedAt": "2026-12-06T15:29:39.038989Z"
     },
     "COST": {
       "ok": true,
       "msg": "QID=Q715583, 1 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T18:05:17.323012Z"
+      "fetchedAt": "2026-12-06T15:29:43.874502Z"
     },
     "WMT": {
       "ok": true,
       "msg": "QID=Q483551, 2 execs, 12 board, 1 products",
-      "fetchedAt": "2026-10-04T18:05:22.741390Z"
+      "fetchedAt": "2026-12-06T15:29:49.170897Z"
     },
     "KO": {
       "ok": true,
       "msg": "QID=Q186285, 0 execs, 3 board, 0 products",
-      "fetchedAt": "2026-10-04T18:05:45.626213Z"
+      "fetchedAt": "2026-12-06T15:30:06.855582Z"
     },
     "PEP": {
       "ok": true,
       "msg": "QID=Q117876, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:05:55.342464Z"
+      "fetchedAt": "2026-12-06T15:30:18.334267Z"
     },
     "PM": {
       "ok": true,
       "msg": "QID=Q36948990, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:06:04.309409Z"
+      "fetchedAt": "2026-12-06T15:30:27.668748Z"
     },
     "MO": {
       "ok": true,
-      "msg": "QID=Q445007, 1 execs, 10 board, 2 products",
-      "fetchedAt": "2026-10-04T18:06:47.400594Z"
+      "msg": "QID=Q188740, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:30:45.095645Z"
     },
     "MDLZ": {
       "ok": true,
       "msg": "QID=Q12857502, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T18:06:56.118082Z"
+      "fetchedAt": "2026-12-06T15:30:49.216266Z"
     },
     "CL": {
       "ok": true,
       "msg": "QID=Q657415, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:07:04.709898Z"
+      "fetchedAt": "2026-12-06T15:30:55.261986Z"
     },
     "TGT": {
       "ok": true,
       "msg": "QID=Q539352, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T18:08:04.135522Z"
+      "fetchedAt": "2026-12-06T15:31:14.216222Z"
     },
     "KMB": {
       "ok": true,
       "msg": "QID=Q312243, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:08:17.411713Z"
+      "fetchedAt": "2026-12-06T15:31:20.765720Z"
     },
     "GIS": {
       "ok": true,
       "msg": "QID=Q629998, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T18:08:45.846845Z"
+      "fetchedAt": "2026-12-06T15:31:42.318153Z"
     },
     "LLY": {
       "ok": true,
       "msg": "QID=Q632240, 1 execs, 11 board, 1 products",
-      "fetchedAt": "2026-10-04T18:08:59.727742Z"
+      "fetchedAt": "2026-12-06T15:31:48.996320Z"
     },
     "UNH": {
       "ok": true,
       "msg": "QID=Q49207, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:09:04.570158Z"
+      "fetchedAt": "2026-12-06T15:31:53.136561Z"
     },
     "JNJ": {
       "ok": true,
-      "msg": "QID=Q333718, 2 execs, 17 board, 2 products",
-      "fetchedAt": "2026-10-04T18:09:13.573772Z"
+      "msg": "QID=Q333718, 1 execs, 17 board, 2 products",
+      "fetchedAt": "2026-12-06T15:31:57.573769Z"
     },
     "MRK": {
       "ok": true,
       "msg": "QID=Q247489, 2 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T18:09:18.978935Z"
+      "fetchedAt": "2026-12-06T15:32:02.638413Z"
     },
     "ABBV": {
       "ok": true,
       "msg": "QID=Q14662364, 2 execs, 14 board, 2 products",
-      "fetchedAt": "2026-10-04T18:09:24.697746Z"
+      "fetchedAt": "2026-12-06T15:32:06.931332Z"
     },
     "TMO": {
       "ok": true,
       "msg": "QID=Q643674, 0 execs, 11 board, 0 products",
-      "fetchedAt": "2026-10-04T18:09:31.941927Z"
+      "fetchedAt": "2026-12-06T15:32:11.122579Z"
     },
     "ABT": {
       "ok": true,
       "msg": "QID=Q306764, 2 execs, 14 board, 0 products",
-      "fetchedAt": "2026-10-04T18:10:03.310409Z"
+      "fetchedAt": "2026-12-06T15:32:32.584392Z"
     },
     "PFE": {
       "ok": true,
       "msg": "QID=Q206921, 1 execs, 14 board, 5 products",
-      "fetchedAt": "2026-10-04T18:10:09.500245Z"
+      "fetchedAt": "2026-12-06T15:32:37.052633Z"
     },
     "DHR": {
       "ok": true,
       "msg": "QID=Q1159256, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:11:12.552558Z"
+      "fetchedAt": "2026-12-06T15:32:59.403727Z"
     },
     "BMY": {
       "ok": true,
       "msg": "QID=Q568642, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:11:36.108461Z"
+      "fetchedAt": "2026-12-06T15:33:17.540265Z"
     },
     "AMGN": {
       "ok": true,
-      "msg": "QID=Q470517, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T18:12:38.645444Z"
+      "msg": "QID=Q470517, 1 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-06T15:33:24.647851Z"
     },
     "CVS": {
       "ok": true,
       "msg": "QID=Q624375, 3 execs, 17 board, 1 products",
-      "fetchedAt": "2026-10-04T18:12:52.341815Z"
+      "fetchedAt": "2026-12-06T15:33:41.992674Z"
     },
     "NEE": {
       "ok": true,
       "msg": "QID=Q967868, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:13:41.901305Z"
+      "fetchedAt": "2026-12-06T15:33:59.048501Z"
     },
     "SO": {
       "ok": true,
       "msg": "QID=Q2304693, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T18:15:09.071252Z"
+      "fetchedAt": "2026-12-06T15:34:20.007957Z"
     },
     "DUK": {
       "ok": true,
       "msg": "QID=Q168751, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:15:14.597465Z"
+      "fetchedAt": "2026-12-06T15:34:25.405719Z"
     },
     "CEG": {
       "ok": true,
       "msg": "QID=Q61660469, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T18:15:54.683749Z"
+      "fetchedAt": "2026-12-06T15:34:29.378976Z"
     },
     "AEP": {
       "ok": true,
       "msg": "QID=Q464092, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:45:26.140760Z"
+      "fetchedAt": "2026-12-06T15:34:40.605091Z"
     },
     "D": {
       "ok": true,
       "msg": "QID=Q677464, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:46:44.581392Z"
+      "fetchedAt": "2026-12-06T15:35:01.649270Z"
     },
     "SRE": {
       "ok": true,
       "msg": "QID=Q7449804, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:47:16.317557Z"
+      "fetchedAt": "2026-12-06T15:35:21.665897Z"
     },
     "PCG": {
       "ok": true,
       "msg": "QID=Q4046285, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:47:29.617002Z"
+      "fetchedAt": "2026-12-06T15:35:35.096478Z"
     },
     "EXC": {
       "ok": true,
       "msg": "QID=Q1383669, 0 execs, 9 board, 1 products",
-      "fetchedAt": "2026-10-04T20:47:56.788548Z"
+      "fetchedAt": "2026-12-06T15:35:56.604691Z"
     },
     "XEL": {
       "ok": true,
       "msg": "QID=Q1486956, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:48:27.874478Z"
+      "fetchedAt": "2026-12-06T15:36:16.988600Z"
     },
     "ED": {
       "ok": true,
       "msg": "QID=Q1127536, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:49:42.473425Z"
+      "fetchedAt": "2026-12-06T15:36:35.901533Z"
     },
     "PEG": {
       "ok": true,
       "msg": "QID=Q930919, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:50:08.660550Z"
+      "fetchedAt": "2026-12-06T15:36:58.420561Z"
     },
     "PLD": {
       "ok": true,
       "msg": "QID=Q16983765, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:50:39.795866Z"
+      "fetchedAt": "2026-12-06T15:37:20.714233Z"
     },
     "AMT": {
       "ok": true,
       "msg": "QID=Q23239, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:50:48.111698Z"
+      "fetchedAt": "2026-12-06T15:37:29.757595Z"
     },
     "EQIX": {
       "ok": true,
       "msg": "QID=Q851641, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:50:52.221299Z"
+      "fetchedAt": "2026-12-06T15:37:33.960168Z"
     },
     "WELL": {
       "ok": true,
       "msg": "QID=Q7981191, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:51:12.328220Z"
+      "fetchedAt": "2026-12-06T15:37:49.255060Z"
     },
     "SPG": {
       "ok": true,
-      "msg": "QID=Q868587, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:51:23.925816Z"
+      "msg": "QID=Q868587, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:37:58.273831Z"
     },
     "O": {
       "ok": true,
-      "msg": "QID=Q34433, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:52:00.542500Z"
+      "msg": "QID=Q1201876, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:38:12.427849Z"
     },
     "PSA": {
       "ok": true,
       "msg": "QID=Q1485461, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:52:08.529403Z"
+      "fetchedAt": "2026-12-06T15:38:21.461828Z"
     },
     "CCI": {
       "ok": true,
       "msg": "QID=Q1000076, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:52:39.841500Z"
+      "fetchedAt": "2026-12-06T15:38:30.851318Z"
     },
     "DLR": {
       "ok": true,
       "msg": "QID=Q322583, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:53:05.905686Z"
+      "fetchedAt": "2026-12-06T15:38:46.184241Z"
     },
     "EXR": {
       "ok": true,
       "msg": "QID=Q5324709, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:53:23.884480Z"
+      "fetchedAt": "2026-12-06T15:38:58.519512Z"
     },
     "AVB": {
       "ok": true,
       "msg": "QID=Q135472613, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:53:36.534891Z"
+      "fetchedAt": "2026-12-06T15:39:06.898401Z"
     },
     "VICI": {
       "ok": true,
       "msg": "QID=Q114556874, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:54:04.911380Z"
+      "fetchedAt": "2026-12-06T15:39:24.679887Z"
     },
     "CSCO": {
       "ok": true,
       "msg": "QID=Q173395, 3 execs, 13 board, 9 products",
-      "fetchedAt": "2026-10-04T20:54:27.028531Z"
+      "fetchedAt": "2026-12-06T15:39:36.685986Z"
     },
     "COP": {
       "ok": true,
       "msg": "QID=Q214763, 1 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T20:54:52.132445Z"
+      "fetchedAt": "2026-12-06T15:39:53.981696Z"
     },
     "SNDK": {
       "ok": true,
       "msg": "QID=Q68935632, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:55:03.150567Z"
+      "fetchedAt": "2026-12-06T15:39:59.336469Z"
     },
     "FIG": {
       "ok": true,
       "msg": "QID=Q21189333, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:55:08.614306Z"
+      "fetchedAt": "2026-12-06T15:40:04.703051Z"
     },
     "AAOI": {
       "ok": true,
       "msg": "QID=Q30297735, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:55:15.131238Z"
+      "fetchedAt": "2026-12-06T15:40:10.575045Z"
     },
     "NFLX": {
       "ok": true,
-      "msg": "QID=Q907311, 1 execs, 0 board, 3 products",
-      "fetchedAt": "2026-10-04T20:55:17.679523Z"
+      "msg": "QID=Q116452644, 1 execs, 9 board, 6 products",
+      "fetchedAt": "2026-12-06T15:40:20.123648Z"
     },
     "MA": {
       "ok": true,
       "msg": "QID=Q489921, 2 execs, 12 board, 3 products",
-      "fetchedAt": "2026-10-04T20:55:56.287136Z"
+      "fetchedAt": "2026-12-06T15:40:38.473848Z"
     },
     "GD": {
       "ok": true,
       "msg": "QID=Q502940, 1 execs, 12 board, 0 products",
-      "fetchedAt": "2026-10-04T20:56:01.891313Z"
+      "fetchedAt": "2026-12-06T15:40:43.687551Z"
     },
     "EMR": {
       "ok": true,
       "msg": "QID=Q22001087, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:56:12.668473Z"
+      "fetchedAt": "2026-12-06T15:40:51.616596Z"
     },
     "ITW": {
       "ok": true,
       "msg": "QID=Q1510378, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:56:20.280301Z"
+      "fetchedAt": "2026-12-06T15:40:59.729130Z"
     },
     "PH": {
       "ok": true,
       "msg": "QID=Q1470619, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:56:51.701140Z"
+      "fetchedAt": "2026-12-06T15:41:20.938745Z"
     },
     "ROK": {
       "ok": true,
       "msg": "QID=Q1348664, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:57:19.481144Z"
+      "fetchedAt": "2026-12-06T15:41:42.782917Z"
     },
     "DASH": {
       "ok": true,
       "msg": "QID=Q20714323, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:57:25.340344Z"
+      "fetchedAt": "2026-12-06T15:41:50.195436Z"
     },
     "EA": {
       "ok": true,
       "msg": "QID=Q173941, 3 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T20:57:36.270278Z"
+      "fetchedAt": "2026-12-06T15:41:56.495534Z"
     },
     "TTWO": {
       "ok": true,
       "msg": "QID=Q94933, 1 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T20:57:47.098624Z"
+      "fetchedAt": "2026-12-06T15:42:00.022272Z"
     },
     "RBLX": {
       "ok": true,
       "msg": "QID=Q67186598, 1 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T20:57:54.234210Z"
+      "fetchedAt": "2026-12-06T15:42:08.960171Z"
     },
     "PINS": {
       "ok": true,
       "msg": "QID=Q96095585, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:58:14.836757Z"
+      "fetchedAt": "2026-12-06T15:42:27.109523Z"
     },
     "SNAP": {
       "ok": true,
-      "msg": "QID=Q27022329, 1 execs, 0 board, 4 products",
-      "fetchedAt": "2026-10-04T20:58:22.561309Z"
+      "msg": "QID=Q27022329, 1 execs, 0 board, 5 products",
+      "fetchedAt": "2026-12-06T15:42:33.592550Z"
     },
     "MTCH": {
       "ok": true,
       "msg": "QID=Q23133268, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:58:49.095937Z"
+      "fetchedAt": "2026-12-06T15:42:54.383031Z"
     },
     "DIS": {
       "ok": true,
-      "msg": "QID=Q7414, 10 execs, 12 board, 4 products",
-      "fetchedAt": "2026-10-04T20:59:03.020665Z"
+      "msg": "QID=Q7414, 2 execs, 12 board, 4 products",
+      "fetchedAt": "2026-12-06T15:43:02.494657Z"
     },
     "ROST": {
       "ok": true,
       "msg": "QID=Q159895, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:59:32.921806Z"
+      "fetchedAt": "2026-12-06T15:43:18.417726Z"
     },
     "YUM": {
       "ok": true,
       "msg": "QID=Q668737, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T20:59:48.851011Z"
+      "fetchedAt": "2026-12-06T15:43:31.382389Z"
     },
     "ASML": {
       "ok": true,
       "msg": "QID=Q297879, 2 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T20:59:53.735416Z"
+      "fetchedAt": "2026-12-06T15:43:35.843669Z"
     },
     "MU": {
       "ok": true,
       "msg": "QID=Q188740, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:00:08.069434Z"
+      "fetchedAt": "2026-12-06T15:43:49.210976Z"
     },
     "TXN": {
       "ok": true,
       "msg": "QID=Q193412, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:00:52.713151Z"
+      "fetchedAt": "2026-12-06T15:44:11.650860Z"
     },
     "ARM": {
       "ok": true,
       "msg": "QID=Q9219, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:01:07.573982Z"
+      "fetchedAt": "2026-12-06T15:44:19.051865Z"
     },
     "FTNT": {
       "ok": true,
-      "msg": "QID=Q2749364, 0 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T21:01:12.580301Z"
+      "msg": "QID=Q2749364, 1 execs, 0 board, 2 products",
+      "fetchedAt": "2026-12-06T15:44:23.484907Z"
     },
     "SNOW": {
       "ok": true,
       "msg": "QID=Q3153706, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:02:16.781348Z"
+      "fetchedAt": "2026-12-06T15:44:41.279108Z"
     },
     "DDOG": {
       "ok": true,
       "msg": "QID=Q16248637, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:02:20.686614Z"
+      "fetchedAt": "2026-12-06T15:44:44.881267Z"
     },
     "NET": {
       "ok": true,
-      "msg": "QID=Q907311, 1 execs, 0 board, 3 products",
-      "fetchedAt": "2026-10-04T21:02:36.834388Z"
+      "msg": "QID=Q3873154, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:44:51.076475Z"
     },
     "ZS": {
       "ok": true,
-      "msg": "QID=Q393524, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:02:52.282604Z"
+      "msg": "QID=Q393524, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:45:01.968897Z"
     },
     "MDB": {
       "ok": true,
       "msg": "QID=Q140997258, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:03:00.691597Z"
+      "fetchedAt": "2026-12-06T15:45:10.427916Z"
     },
     "WDAY": {
       "ok": true,
-      "msg": "QID=Q8034666, 2 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:03:14.649397Z"
+      "msg": "QID=Q8034666, 2 execs, 0 board, 2 products",
+      "fetchedAt": "2026-12-06T15:45:13.134837Z"
     },
     "TEAM": {
       "ok": true,
       "msg": "QID=Q1384984, 0 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T21:03:33.920455Z"
+      "fetchedAt": "2026-12-06T15:45:26.075377Z"
     },
     "LRCX": {
       "ok": true,
       "msg": "QID=Q1342041, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:03:38.277660Z"
+      "fetchedAt": "2026-12-06T15:45:30.232548Z"
     },
     "KLAC": {
       "ok": true,
       "msg": "QID=Q624649, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:04:21.668515Z"
+      "fetchedAt": "2026-12-06T15:45:46.857777Z"
     },
     "INTC": {
       "ok": true,
       "msg": "QID=Q248, 9 execs, 11 board, 0 products",
-      "fetchedAt": "2026-10-04T21:04:26.321642Z"
+      "fetchedAt": "2026-12-06T15:45:51.777281Z"
     },
     "QCOM": {
       "ok": true,
       "msg": "QID=Q544847, 2 execs, 0 board, 5 products",
-      "fetchedAt": "2026-10-04T21:04:32.745589Z"
+      "fetchedAt": "2026-12-06T15:45:56.187376Z"
     },
     "T": {
       "ok": true,
       "msg": "QID=Q35476, 1 execs, 13 board, 7 products",
-      "fetchedAt": "2026-10-04T21:05:01.334435Z"
+      "fetchedAt": "2026-12-06T15:46:15.392244Z"
     },
     "VZ": {
       "ok": true,
       "msg": "QID=Q467752, 1 execs, 11 board, 0 products",
-      "fetchedAt": "2026-10-04T21:05:06.570610Z"
+      "fetchedAt": "2026-12-06T15:46:20.661626Z"
     },
     "CMCSA": {
       "ok": true,
       "msg": "QID=Q1113804, 1 execs, 10 board, 1 products",
-      "fetchedAt": "2026-10-04T21:05:13.675215Z"
+      "fetchedAt": "2026-12-06T15:46:24.381782Z"
     },
     "WBD": {
       "ok": true,
       "msg": "QID=Q107074885, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:05:28.062067Z"
+      "fetchedAt": "2026-12-06T15:46:28.909688Z"
     },
     "SPOT": {
       "ok": true,
       "msg": "QID=Q60269744, 1 execs, 2 board, 0 products",
-      "fetchedAt": "2026-10-04T21:06:04.392298Z"
+      "fetchedAt": "2026-12-06T15:46:45.499951Z"
     },
     "COF": {
       "ok": true,
       "msg": "QID=Q1034654, 1 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:06:33.971432Z"
+      "fetchedAt": "2026-12-06T15:47:05.198819Z"
     },
     "TFC": {
       "ok": true,
       "msg": "QID=Q3992245, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:06:42.703429Z"
+      "fetchedAt": "2026-12-06T15:47:13.910395Z"
     },
     "MCO": {
       "ok": true,
       "msg": "QID=Q675585, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:06:49.090635Z"
+      "fetchedAt": "2026-12-06T15:47:21.508845Z"
     },
     "ICE": {
       "ok": true,
       "msg": "QID=Q841458, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:09.965877Z"
+      "fetchedAt": "2026-12-06T15:47:41.018756Z"
     },
     "CME": {
       "ok": true,
       "msg": "QID=Q1023876, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:14.280489Z"
+      "fetchedAt": "2026-12-06T15:47:45.255863Z"
     },
     "CB": {
       "ok": true,
       "msg": "QID=Q43380, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:19.863965Z"
+      "fetchedAt": "2026-12-06T15:47:50.786744Z"
     },
     "TRV": {
       "ok": true,
       "msg": "QID=Q942471, 1 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T21:07:27.386103Z"
+      "fetchedAt": "2026-12-06T15:48:01.126851Z"
     },
     "AIG": {
       "ok": true,
       "msg": "QID=Q212235, 1 execs, 10 board, 1 products",
-      "fetchedAt": "2026-10-04T21:07:33.990698Z"
+      "fetchedAt": "2026-12-06T15:48:05.729190Z"
     },
     "ALL": {
       "ok": true,
       "msg": "QID=Q2861391, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:37.482149Z"
+      "fetchedAt": "2026-12-06T15:48:08.434788Z"
     },
     "AFL": {
       "ok": true,
       "msg": "QID=Q26311, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:54.131195Z"
+      "fetchedAt": "2026-12-06T15:48:26.117653Z"
     },
     "MET": {
       "ok": true,
       "msg": "QID=Q160236, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:57.690396Z"
+      "fetchedAt": "2026-12-06T15:48:30.307947Z"
     },
     "PRU": {
       "ok": true,
       "msg": "QID=Q109625753, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:07:59.980865Z"
+      "fetchedAt": "2026-12-06T15:48:33.008436Z"
     },
     "HES": {
       "ok": true,
       "msg": "QID=Q23565, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:08:30.783951Z"
+      "fetchedAt": "2026-12-06T15:48:46.296519Z"
     },
     "DVN": {
       "ok": true,
       "msg": "QID=Q140503439, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:08:47.317837Z"
+      "fetchedAt": "2026-12-06T15:48:57.449163Z"
     },
     "FANG": {
       "ok": true,
       "msg": "QID=Q65091423, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:09:11.294810Z"
+      "fetchedAt": "2026-12-06T15:49:16.864292Z"
     },
     "HAL": {
       "ok": true,
       "msg": "QID=Q3144107, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:09:16.346493Z"
+      "fetchedAt": "2026-12-06T15:49:21.263541Z"
     },
     "BKR": {
       "ok": true,
       "msg": "QID=Q804353, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:09:39.654462Z"
+      "fetchedAt": "2026-12-06T15:49:37.754153Z"
     },
     "OKE": {
       "ok": true,
       "msg": "QID=Q11074156, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:10:10.741415Z"
+      "fetchedAt": "2026-12-06T15:49:54.893916Z"
     },
     "SYK": {
       "ok": true,
       "msg": "QID=Q5710436, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:10:22.915907Z"
+      "fetchedAt": "2026-12-06T15:50:01.260638Z"
     },
     "ZTS": {
       "ok": true,
       "msg": "QID=Q16618290, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:10:29.169396Z"
+      "fetchedAt": "2026-12-06T15:50:06.668908Z"
     },
     "HCA": {
       "ok": true,
       "msg": "QID=Q1630431, 0 execs, 11 board, 0 products",
-      "fetchedAt": "2026-10-04T21:10:40.773122Z"
+      "fetchedAt": "2026-12-06T15:50:12.961560Z"
     },
     "CI": {
       "ok": true,
       "msg": "QID=Q642271, 0 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T21:11:20.589559Z"
+      "fetchedAt": "2026-12-06T15:50:35.256238Z"
     },
     "HUM": {
       "ok": true,
       "msg": "QID=Q152087, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:11:35.817695Z"
+      "fetchedAt": "2026-12-06T15:50:42.062414Z"
     },
     "ELV": {
       "ok": true,
       "msg": "QID=Q677488, 1 execs, 10 board, 1 products",
-      "fetchedAt": "2026-10-04T21:12:23.309409Z"
+      "fetchedAt": "2026-12-06T15:50:59.414580Z"
     },
     "EW": {
       "ok": true,
       "msg": "QID=Q168836, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:12:30.294027Z"
+      "fetchedAt": "2026-12-06T15:51:03.415524Z"
     },
     "DXCM": {
       "ok": true,
       "msg": "QID=Q15109865, 0 execs, 0 board, 2 products",
-      "fetchedAt": "2026-10-04T21:12:50.365518Z"
+      "fetchedAt": "2026-12-06T15:51:12.270005Z"
     },
     "IDXX": {
       "ok": true,
       "msg": "QID=Q1758392, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:12:59.997692Z"
+      "fetchedAt": "2026-12-06T15:51:15.996642Z"
     },
     "A": {
       "ok": true,
       "msg": "QID=Q393762, 1 execs, 12 board, 4 products",
-      "fetchedAt": "2026-10-04T21:13:31.444018Z"
+      "fetchedAt": "2026-12-06T15:51:34.819759Z"
     },
     "IQV": {
       "ok": true,
       "msg": "QID=Q305473, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:14:31.563792Z"
+      "fetchedAt": "2026-12-06T15:51:38.958909Z"
     },
     "RMD": {
       "ok": true,
       "msg": "QID=Q7314903, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:14:34.575921Z"
+      "fetchedAt": "2026-12-06T15:51:41.618914Z"
     },
     "MCK": {
       "ok": true,
       "msg": "QID=Q570473, 2 execs, 13 board, 1 products",
-      "fetchedAt": "2026-10-04T21:14:44.800985Z"
+      "fetchedAt": "2026-12-06T15:51:50.985832Z"
     },
     "COR": {
       "ok": true,
       "msg": "QID=Q470156, 1 execs, 10 board, 1 products",
-      "fetchedAt": "2026-10-04T21:15:16.166633Z"
+      "fetchedAt": "2026-12-06T15:52:07.748499Z"
     },
     "HSY": {
       "ok": true,
-      "msg": "QID=Q1056637, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:15:57.207400Z"
+      "msg": "QID=Q1056637, 1 execs, 0 board, 1 products",
+      "fetchedAt": "2026-12-06T15:52:25.394280Z"
     },
     "KHC": {
       "ok": true,
       "msg": "QID=Q1742118, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:16:03.792924Z"
+      "fetchedAt": "2026-12-06T15:52:32.474235Z"
     },
     "STZ": {
       "ok": true,
       "msg": "QID=Q1128160, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:16:08.438973Z"
+      "fetchedAt": "2026-12-06T15:52:38.867341Z"
     },
     "SYY": {
       "ok": true,
       "msg": "QID=Q2376711, 0 execs, 12 board, 0 products",
-      "fetchedAt": "2026-10-04T21:16:30.473125Z"
+      "fetchedAt": "2026-12-06T15:52:55.779915Z"
     },
     "EL": {
       "ok": true,
       "msg": "QID=Q390287, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:16:48.061357Z"
+      "fetchedAt": "2026-12-06T15:53:11.335707Z"
     },
     "PPG": {
       "ok": true,
       "msg": "QID=Q48754, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:16:52.611389Z"
+      "fetchedAt": "2026-12-06T15:53:16.978603Z"
     },
     "ECL": {
       "ok": true,
       "msg": "QID=Q10177, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:17:01.030394Z"
+      "fetchedAt": "2026-12-06T15:53:24.024337Z"
     },
     "NEM": {
       "ok": true,
       "msg": "QID=Q1785405, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:17:27.168101Z"
+      "fetchedAt": "2026-12-06T15:53:44.664737Z"
     },
     "FCX": {
       "ok": true,
-      "msg": "QID=Q1453620, 1 execs, 6 board, 0 products",
-      "fetchedAt": "2026-10-04T21:17:37.047494Z"
+      "msg": "QID=Q141915778, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2026-12-06T15:53:49.177145Z"
     },
     "DD": {
       "ok": true,
       "msg": "QID=Q221062, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:18:50.737523Z"
+      "fetchedAt": "2026-12-06T15:54:09.865665Z"
     },
     "DOW": {
       "ok": true,
       "msg": "QID=Q5303114, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:18:53.388225Z"
+      "fetchedAt": "2026-12-06T15:54:12.488616Z"
     },
     "NUE": {
       "ok": true,
       "msg": "QID=Q1629024, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:18:57.676691Z"
+      "fetchedAt": "2026-12-06T15:54:16.943420Z"
     },
     "LIN": {
       "ok": true,
       "msg": "QID=Q682759, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:19:19.747443Z"
+      "fetchedAt": "2026-12-06T15:54:39.665283Z"
     },
     "APD": {
       "ok": true,
       "msg": "QID=Q407744, 1 execs, 9 board, 0 products",
-      "fetchedAt": "2026-10-04T21:19:39.585238Z"
+      "fetchedAt": "2026-12-06T15:55:06.205036Z"
     },
     "SHW": {
       "ok": true,
       "msg": "QID=Q48881, 1 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:19:46.369395Z"
+      "fetchedAt": "2026-12-06T15:55:21.371857Z"
     },
     "NSC": {
       "ok": true,
       "msg": "QID=Q843944, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:20:05.271713Z"
+      "fetchedAt": "2026-12-06T15:55:47.231925Z"
     },
     "CSX": {
       "ok": true,
       "msg": "QID=Q856783, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:08.664131Z"
+      "fetchedAt": "2026-12-06T15:55:51.074176Z"
     },
     "FDX": {
       "ok": true,
       "msg": "QID=Q782557, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:12.780769Z"
+      "fetchedAt": "2026-12-06T15:56:04.416478Z"
     },
     "ODFL": {
       "ok": true,
       "msg": "QID=Q7083862, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:16.510896Z"
+      "fetchedAt": "2026-12-06T15:56:09.113601Z"
     },
     "JBHT": {
       "ok": true,
       "msg": "QID=Q4041705, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:20.312441Z"
+      "fetchedAt": "2026-12-06T15:56:12.976469Z"
     },
     "CHRW": {
       "ok": true,
       "msg": "QID=Q931200, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:32.175655Z"
+      "fetchedAt": "2026-12-06T15:56:24.673257Z"
     },
     "EXPD": {
       "ok": true,
       "msg": "QID=Q1384324, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:36.206190Z"
+      "fetchedAt": "2026-12-06T15:56:28.972445Z"
     },
     "RIVN": {
       "ok": true,
       "msg": "QID=Q4395202, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:46.738865Z"
+      "fetchedAt": "2026-12-06T15:56:39.100390Z"
     },
     "LCID": {
       "ok": true,
       "msg": "QID=Q28027517, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:20:52.838295Z"
+      "fetchedAt": "2026-12-06T15:56:46.021381Z"
     },
     "GM": {
       "ok": true,
       "msg": "QID=Q81965, 1 execs, 17 board, 1 products",
-      "fetchedAt": "2026-10-04T21:20:57.786740Z"
+      "fetchedAt": "2026-12-06T15:56:51.420454Z"
     },
     "USB": {
       "ok": true,
       "msg": "QID=Q2093477, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:21:03.314105Z"
+      "fetchedAt": "2026-12-06T15:56:57.664158Z"
     },
     "PNC": {
       "ok": true,
       "msg": "QID=Q7185164, 0 execs, 0 board, 1 products",
-      "fetchedAt": "2026-10-04T21:21:10.151812Z"
+      "fetchedAt": "2026-12-06T15:57:04.485962Z"
     },
     "SHOP": {
       "ok": true,
       "msg": "QID=Q7501150, 0 execs, 0 board, 0 products",
-      "fetchedAt": "2026-10-04T21:21:31.653166Z"
+      "fetchedAt": "2026-12-06T15:57:20.877339Z"
     },
     "HOOD": {
       "ok": true,
@@ -1311,6 +1311,11 @@
       "ok": true,
       "msg": "QID=Q1044563, 1 execs, 0 board, 1 products",
       "fetchedAt": "2026-10-04T21:22:18.886982Z"
+    },
+    "ANT": {
+      "ok": true,
+      "msg": "QID=Q116758847, 2 execs, 5 board, 4 products",
+      "fetchedAt": "2026-12-06T15:11:45.295029Z"
     }
   }
 }

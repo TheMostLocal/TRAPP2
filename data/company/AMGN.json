@@ -1,7 +1,7 @@
 {
   "ticker": "AMGN",
   "qid": "Q470517",
-  "fetchedAt": "2026-10-04T18:12:38.645005Z",
+  "fetchedAt": "2026-12-06T15:33:24.647420Z",
   "source": "wikidata",
   "name": "Amgen",
   "description": "American multinational biopharmaceutical company",
@@ -11,7 +11,12 @@
   "employees": 17900,
   "industry": "pharmaceutical industry",
   "headquarters": "Thousand Oaks",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Robert A. Bradway",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [

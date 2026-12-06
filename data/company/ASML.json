@@ -1,14 +1,14 @@
 {
   "ticker": "ASML",
   "qid": "Q297879",
-  "fetchedAt": "2026-10-04T20:59:53.734750Z",
+  "fetchedAt": "2026-12-06T15:43:35.843214Z",
   "source": "wikidata",
   "name": "ASML Holding",
   "description": "Dutch company and supplier of photolithography systems",
   "website": "https://www.asml.com/",
   "isin": "NL0010273215",
   "inception": "1984-04-01",
-  "employees": 44027,
+  "employees": 43520,
   "industry": "semiconductor industry",
   "headquarters": "Veldhoven",
   "executives": [

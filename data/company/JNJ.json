@@ -1,27 +1,55 @@
 {
   "ticker": "JNJ",
   "qid": "Q333718",
-  "fetchedAt": "2026-10-04T18:09:13.573063Z",
+  "fetchedAt": "2026-12-06T15:31:57.573241Z",
   "source": "wikidata",
   "name": "Johnson & Johnson",
-  "description": "U.S multinational medical devices, pharmaceutical and consumer packaged goods manufacturer",
-  "website": "http://www.jnj.com.cn",
+  "description": "U.S. multinational manufacturer of pharmaceuticals and medical devices",
+  "website": "https://www.jnj.com",
   "isin": "US4781601046",
   "inception": "1886-01-01",
-  "employees": 136400,
-  "industry": "pharmaceutical industry",
+  "employees": 138200,
+  "industry": "medical technology industry",
   "headquarters": "New Brunswick",
   "executives": [
     {
       "name": "Joaquin Duato",
       "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Alex Gorsky",
-      "role": "Chief Executive Officer"
     }
   ],
   "board": [
+    {
+      "name": "Alex Gorsky",
+      "role": "Board Member"
+    },
+    {
+      "name": "Hubert Joly",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark Weinberger",
+      "role": "Board Member"
+    },
+    {
+      "name": "Scott Davis",
+      "role": "Board Member"
+    },
+    {
+      "name": "Ron Williams",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mark McClellan",
+      "role": "Board Member"
+    },
+    {
+      "name": "Charles Prince",
+      "role": "Board Member"
+    },
+    {
+      "name": "Marillyn Hewson",
+      "role": "Board Member"
+    },
     {
       "name": "Sir Ian Davis",
       "role": "Board Member"
@@ -57,38 +85,6 @@
     {
       "name": "Darius Adamczyk",
       "role": "Board Member"
-    },
-    {
-      "name": "Alex Gorsky",
-      "role": "Board Member"
-    },
-    {
-      "name": "Hubert Joly",
-      "role": "Board Member"
-    },
-    {
-      "name": "Mark Weinberger",
-      "role": "Board Member"
-    },
-    {
-      "name": "Scott Davis",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ron Williams",
-      "role": "Board Member"
-    },
-    {
-      "name": "Mark McClellan",
-      "role": "Board Member"
-    },
-    {
-      "name": "Charles Prince",
-      "role": "Board Member"
-    },
-    {
-      "name": "Marillyn Hewson",
-      "role": "Board Member"
     }
   ],
   "founders": [
@@ -104,10 +100,10 @@
   ],
   "products": [
     {
-      "name": "medication"
+      "name": "medical device"
     },
     {
-      "name": "medical device"
+      "name": "medication"
     }
   ],
   "countries": []

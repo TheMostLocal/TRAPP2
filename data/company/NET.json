@@ -1,38 +1,19 @@
 {
   "ticker": "NET",
-  "qid": "Q907311",
-  "fetchedAt": "2026-10-04T21:02:36.833639Z",
+  "qid": "Q3873154",
+  "fetchedAt": "2026-12-06T15:44:51.076037Z",
   "source": "wikidata",
-  "name": "Netflix",
-  "description": "American\u00a0subscription video on-demand\u00a0over-the-top\u00a0streaming service",
-  "website": "https://www.netflix.com/",
+  "name": "National Educational Television",
+  "description": "television network",
+  "website": null,
   "isin": null,
-  "inception": "1997-08-29",
+  "inception": "1952-11-21",
   "employees": null,
   "industry": null,
-  "headquarters": "Los Gatos",
-  "executives": [
-    {
-      "name": "Ted Sarandos",
-      "role": "Chairperson"
-    }
-  ],
+  "headquarters": "New York City",
+  "executives": [],
   "board": [],
-  "founders": [
-    {
-      "name": "Netflix, Inc."
-    }
-  ],
-  "products": [
-    {
-      "name": "over-the-top media service"
-    },
-    {
-      "name": "streaming media"
-    },
-    {
-      "name": "Netflix recommender system"
-    }
-  ],
+  "founders": [],
+  "products": [],
   "countries": []
 }

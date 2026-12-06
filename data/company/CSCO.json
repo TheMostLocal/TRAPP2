@@ -1,7 +1,7 @@
 {
   "ticker": "CSCO",
   "qid": "Q173395",
-  "fetchedAt": "2026-10-04T20:54:27.027818Z",
+  "fetchedAt": "2026-12-06T15:39:36.685501Z",
   "source": "wikidata",
   "name": "Cisco",
   "description": "American multinational technology company",
@@ -98,13 +98,13 @@
       "name": "set-top box"
     },
     {
+      "name": "software"
+    },
+    {
       "name": "cable modem"
     },
     {
       "name": "wireless access point"
-    },
-    {
-      "name": "software"
     },
     {
       "name": "gateway"

@@ -1,7 +1,7 @@
 {
   "ticker": "MSFT",
   "qid": "Q2283",
-  "fetchedAt": "2026-10-04T17:31:23.823182Z",
+  "fetchedAt": "2026-12-06T15:10:28.770812Z",
   "source": "wikidata",
   "name": "Microsoft",
   "description": "American multinational technology corporation",
@@ -65,15 +65,18 @@
   ],
   "founders": [
     {
-      "name": "Bill Gates"
+      "name": "Paul Allen"
     },
     {
-      "name": "Paul Allen"
+      "name": "Bill Gates"
     }
   ],
   "products": [
     {
-      "name": "Microsoft Mobile"
+      "name": "Azure"
+    },
+    {
+      "name": "Microsoft Surface"
     },
     {
       "name": "Microsoft Servers"
@@ -82,10 +85,10 @@
       "name": "Microsoft Dynamics"
     },
     {
-      "name": "Azure"
+      "name": "Microsoft Bing"
     },
     {
-      "name": "Microsoft Surface"
+      "name": "Microsoft Mobile"
     },
     {
       "name": "Visual Studio"
@@ -95,9 +98,6 @@
     },
     {
       "name": "software"
-    },
-    {
-      "name": "Microsoft Bing"
     },
     {
       "name": "computer hardware"

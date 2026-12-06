@@ -1,7 +1,7 @@
 {
   "ticker": "T",
   "qid": "Q35476",
-  "fetchedAt": "2026-10-04T21:05:01.333738Z",
+  "fetchedAt": "2026-12-06T15:46:15.391706Z",
   "source": "wikidata",
   "name": "AT&T",
   "description": "American multinational conglomerate",
@@ -18,18 +18,6 @@
     }
   ],
   "board": [
-    {
-      "name": "Geoff Yang",
-      "role": "Board Member"
-    },
-    {
-      "name": "Cynthia B. Taylor",
-      "role": "Board Member"
-    },
-    {
-      "name": "John Stankey",
-      "role": "Board Member"
-    },
     {
       "name": "Beth E. Mooney",
       "role": "Board Member"
@@ -69,6 +57,18 @@
     {
       "name": "William Kennard",
       "role": "Board Member"
+    },
+    {
+      "name": "Geoff Yang",
+      "role": "Board Member"
+    },
+    {
+      "name": "Cynthia B. Taylor",
+      "role": "Board Member"
+    },
+    {
+      "name": "John Stankey",
+      "role": "Board Member"
     }
   ],
   "founders": [
@@ -78,16 +78,10 @@
   ],
   "products": [
     {
-      "name": "broadband Internet access"
-    },
-    {
-      "name": "landline telephone"
-    },
-    {
-      "name": "satellite television"
-    },
-    {
       "name": "digital television"
+    },
+    {
+      "name": "software"
     },
     {
       "name": "broadband"
@@ -96,7 +90,13 @@
       "name": "mobile phone"
     },
     {
-      "name": "software"
+      "name": "broadband Internet access"
+    },
+    {
+      "name": "landline telephone"
+    },
+    {
+      "name": "satellite television"
     }
   ],
   "countries": []

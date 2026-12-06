@@ -1,7 +1,7 @@
 {
   "ticker": "SLB",
   "qid": "Q1425316",
-  "fetchedAt": "2026-10-04T18:02:41.127053Z",
+  "fetchedAt": "2026-12-06T15:27:41.562987Z",
   "source": "wikidata",
   "name": "SLB",
   "description": "oilfield services company",
@@ -11,7 +11,12 @@
   "employees": 100000,
   "industry": "petroleum industry",
   "headquarters": "Houston",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Olivier Le Peuch",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {

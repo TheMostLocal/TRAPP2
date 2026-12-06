@@ -1,7 +1,7 @@
 {
   "ticker": "NKE",
   "qid": "Q483915",
-  "fetchedAt": "2026-10-04T17:51:00.449112Z",
+  "fetchedAt": "2026-12-06T15:21:34.772838Z",
   "source": "wikidata",
   "name": "Nike",
   "description": "American athletic equipment company",
@@ -18,6 +18,14 @@
     }
   ],
   "board": [
+    {
+      "name": "Mark Parker",
+      "role": "Board Member"
+    },
+    {
+      "name": "Phil Knight",
+      "role": "Board Member"
+    },
     {
       "name": "Michelle Peluso",
       "role": "Board Member"
@@ -48,14 +56,6 @@
     },
     {
       "name": "John W. Rogers, Jr.",
-      "role": "Board Member"
-    },
-    {
-      "name": "Mark Parker",
-      "role": "Board Member"
-    },
-    {
-      "name": "Phil Knight",
       "role": "Board Member"
     },
     {

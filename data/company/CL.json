@@ -1,7 +1,7 @@
 {
   "ticker": "CL",
   "qid": "Q657415",
-  "fetchedAt": "2026-10-04T18:07:04.709353Z",
+  "fetchedAt": "2026-12-06T15:30:55.261494Z",
   "source": "wikidata",
   "name": "Cleveland Museum of Art",
   "description": "art museum in Cleveland, Ohio",
@@ -15,6 +15,12 @@
   "board": [],
   "founders": [
     {
+      "name": "Jeptha Homer Wade II"
+    },
+    {
+      "name": "Jeptha Wade"
+    },
+    {
       "name": "John Huntington"
     },
     {
@@ -22,12 +28,6 @@
     },
     {
       "name": "Horace Kelley"
-    },
-    {
-      "name": "Jeptha Homer Wade II"
-    },
-    {
-      "name": "Jeptha Wade"
     }
   ],
   "products": [],

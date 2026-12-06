@@ -1,10 +1,10 @@
 {
   "ticker": "PANW",
   "qid": "Q7128508",
-  "fetchedAt": "2026-10-04T17:45:25.380233Z",
+  "fetchedAt": "2026-12-06T15:19:04.366836Z",
   "source": "wikidata",
   "name": "Palo Alto Networks",
-  "description": "cyber-security company",
+  "description": "American multinational cybersecurity company",
   "website": "https://www.paloaltonetworks.com",
   "isin": "US6974351057",
   "inception": "2005-01-01",
@@ -25,7 +25,16 @@
   ],
   "products": [
     {
+      "name": "Secure Access Service Edge"
+    },
+    {
       "name": "PAN-OS"
+    },
+    {
+      "name": "firewall"
+    },
+    {
+      "name": "extended detection and response"
     }
   ],
   "countries": []

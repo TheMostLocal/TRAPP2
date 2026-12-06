@@ -1,7 +1,7 @@
 {
   "ticker": "HON",
   "qid": "Q898208",
-  "fetchedAt": "2026-10-04T17:55:24.414567Z",
+  "fetchedAt": "2026-12-06T15:23:03.199689Z",
   "source": "wikidata",
   "name": "Honeywell",
   "description": "American multinational conglomerate",
@@ -9,7 +9,7 @@
   "isin": "US4385161066",
   "inception": "1885-04-23",
   "employees": 99000,
-  "industry": "supply chain",
+  "industry": "manufacturing industry",
   "headquarters": "Charlotte",
   "executives": [
     {

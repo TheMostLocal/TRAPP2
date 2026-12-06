@@ -1,7 +1,7 @@
 {
   "ticker": "TTWO",
   "qid": "Q94933",
-  "fetchedAt": "2026-10-04T20:57:47.098193Z",
+  "fetchedAt": "2026-12-06T15:42:00.021826Z",
   "source": "wikidata",
   "name": "Take-Two Interactive",
   "description": "American publisher, developer and distributor of video games",
@@ -25,10 +25,10 @@
   ],
   "products": [
     {
-      "name": "video game"
+      "name": "software"
     },
     {
-      "name": "software"
+      "name": "video game"
     }
   ],
   "countries": []

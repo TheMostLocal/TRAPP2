@@ -1,19 +1,30 @@
 {
   "ticker": "DJT",
-  "qid": "Q127389553",
-  "fetchedAt": "2026-10-04T17:34:21.581335Z",
+  "qid": "Q109030760",
+  "fetchedAt": "2026-12-06T15:13:17.681330Z",
   "source": "wikidata",
-  "name": "DJT",
-  "description": "restaurant in the Trump International Hotel Las Vegas",
-  "website": "https://www.trumphotels.com/las-vegas/dining/fine-dining-las-vegas",
-  "isin": null,
-  "inception": null,
+  "name": "Trump Media & Technology Group",
+  "description": "American media and technology company",
+  "website": "https://www.tmtgcorp.com/",
+  "isin": "US25400Q1058",
+  "inception": "2021-02-01",
   "employees": null,
-  "industry": null,
-  "headquarters": null,
+  "industry": "media industry",
+  "headquarters": "Palm Beach",
   "executives": [],
   "board": [],
-  "founders": [],
-  "products": [],
+  "founders": [
+    {
+      "name": "Donald Trump"
+    },
+    {
+      "name": "Andy Dean"
+    }
+  ],
+  "products": [
+    {
+      "name": "Truth Social"
+    }
+  ],
   "countries": []
 }

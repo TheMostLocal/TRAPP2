@@ -1,7 +1,7 @@
 {
   "ticker": "JPM",
   "qid": "Q192314",
-  "fetchedAt": "2026-10-04T17:57:14.844217Z",
+  "fetchedAt": "2026-12-06T15:24:26.503574Z",
   "source": "wikidata",
   "name": "JPMorgan Chase",
   "description": "American multinational banking and financial services holding company",
@@ -9,7 +9,7 @@
   "isin": "US46625H1005",
   "inception": "1968-01-01",
   "employees": 271025,
-  "industry": "financial services",
+  "industry": "economics of banking",
   "headquarters": "New York City",
   "executives": [
     {
@@ -18,18 +18,6 @@
     }
   ],
   "board": [
-    {
-      "name": "Mike Neal",
-      "role": "Board Member"
-    },
-    {
-      "name": "Linda Bammann",
-      "role": "Board Member"
-    },
-    {
-      "name": "Timothy P. Flynn",
-      "role": "Board Member"
-    },
     {
       "name": "Alicia Boler Davis",
       "role": "Board Member"
@@ -69,18 +57,30 @@
     {
       "name": "Ginni Rometty",
       "role": "Board Member"
+    },
+    {
+      "name": "Mike Neal",
+      "role": "Board Member"
+    },
+    {
+      "name": "Linda Bammann",
+      "role": "Board Member"
+    },
+    {
+      "name": "Timothy P. Flynn",
+      "role": "Board Member"
     }
   ],
   "founders": [],
   "products": [
     {
-      "name": "bank credit"
-    },
-    {
       "name": "asset management"
     },
     {
       "name": "insurance"
+    },
+    {
+      "name": "bank credit"
     }
   ],
   "countries": []

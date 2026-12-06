@@ -1,7 +1,7 @@
 {
   "ticker": "ABBV",
   "qid": "Q14662364",
-  "fetchedAt": "2026-10-04T18:09:24.697071Z",
+  "fetchedAt": "2026-12-06T15:32:06.930825Z",
   "source": "wikidata",
   "name": "AbbVie",
   "description": "pharmaceutical company",
@@ -9,7 +9,7 @@
   "isin": "US00287Y1091",
   "inception": "2012-04-10",
   "employees": null,
-  "industry": "biotechnology",
+  "industry": "pharmaceutical industry",
   "headquarters": "North Chicago",
   "executives": [
     {
@@ -22,18 +22,6 @@
     }
   ],
   "board": [
-    {
-      "name": "Richard A. Gonzalez",
-      "role": "Board Member"
-    },
-    {
-      "name": "Rick Waddell",
-      "role": "Board Member"
-    },
-    {
-      "name": "Glenn Tilton",
-      "role": "Board Member"
-    },
     {
       "name": "Jennifer L. Davis",
       "role": "Board Member"
@@ -76,6 +64,18 @@
     },
     {
       "name": "Susan Quaggin",
+      "role": "Board Member"
+    },
+    {
+      "name": "Richard A. Gonzalez",
+      "role": "Board Member"
+    },
+    {
+      "name": "Rick Waddell",
+      "role": "Board Member"
+    },
+    {
+      "name": "Glenn Tilton",
       "role": "Board Member"
     }
   ],

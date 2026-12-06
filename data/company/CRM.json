@@ -1,7 +1,7 @@
 {
   "ticker": "CRM",
   "qid": "Q941127",
-  "fetchedAt": "2026-10-04T17:47:28.732769Z",
+  "fetchedAt": "2026-12-06T15:20:12.913304Z",
   "source": "wikidata",
   "name": "Salesforce",
   "description": "American cloud-based software company",
@@ -9,7 +9,7 @@
   "isin": "US79466L3024",
   "inception": "1999-02-03",
   "employees": 35000,
-  "industry": "software as a service",
+  "industry": "intelligent agent",
   "headquarters": "San Francisco",
   "executives": [
     {
@@ -24,9 +24,6 @@
     }
   ],
   "products": [
-    {
-      "name": "AI agent"
-    },
     {
       "name": "Salesforce"
     },
@@ -64,6 +61,27 @@
       "name": "agentic commerce"
     },
     {
+      "name": "AI agent"
+    },
+    {
+      "name": "analytics"
+    },
+    {
+      "name": "email marketing"
+    },
+    {
+      "name": "intelligent agent"
+    },
+    {
+      "name": "automation technology"
+    },
+    {
+      "name": "cloud computing"
+    },
+    {
+      "name": "data integration"
+    },
+    {
       "name": "integration platform"
     },
     {
@@ -76,25 +94,7 @@
       "name": "software as a service"
     },
     {
-      "name": "automation technology"
-    },
-    {
-      "name": "analytics"
-    },
-    {
       "name": "e-commerce"
-    },
-    {
-      "name": "email marketing"
-    },
-    {
-      "name": "intelligent agent"
-    },
-    {
-      "name": "cloud computing"
-    },
-    {
-      "name": "data integration"
     },
     {
       "name": "artificial intelligence"

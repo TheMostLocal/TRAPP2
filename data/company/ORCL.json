@@ -1,7 +1,7 @@
 {
   "ticker": "ORCL",
   "qid": "Q19900",
-  "fetchedAt": "2026-10-04T17:32:20.693719Z",
+  "fetchedAt": "2026-12-06T15:11:19.583996Z",
   "source": "wikidata",
   "name": "Oracle Corporation",
   "description": "American multinational computer corporation",
@@ -12,6 +12,10 @@
   "industry": "information technology consulting",
   "headquarters": "Austin",
   "executives": [
+    {
+      "name": "Clay Magouyrk",
+      "role": "Chief Executive Officer"
+    },
     {
       "name": "Larry Ellison",
       "role": "Chairperson"
@@ -95,10 +99,10 @@
       "name": "relational database management system"
     },
     {
-      "name": "software"
+      "name": "database management system"
     },
     {
-      "name": "database management system"
+      "name": "software"
     },
     {
       "name": "API management"

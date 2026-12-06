@@ -1,7 +1,7 @@
 {
   "ticker": "SPG",
   "qid": "Q868587",
-  "fetchedAt": "2026-10-04T20:51:23.925188Z",
+  "fetchedAt": "2026-12-06T15:37:58.273382Z",
   "source": "wikidata",
   "name": "S&P Global",
   "description": "American publicly traded corporation, formerly McGraw Hill Financial, Inc",
@@ -11,7 +11,12 @@
   "employees": 17000,
   "industry": "financial services",
   "headquarters": "New York City",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Martina Cheung",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [],

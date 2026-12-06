@@ -1,7 +1,7 @@
 {
   "ticker": "AAPL",
   "qid": "Q312",
-  "fetchedAt": "2026-10-04T17:31:17.409300Z",
+  "fetchedAt": "2026-12-06T15:10:22.028814Z",
   "source": "wikidata",
   "name": "Apple Inc.",
   "description": "American multinational technology company based in Cupertino, California",
@@ -9,7 +9,7 @@
   "isin": "US0378331005",
   "inception": "1976-04-01",
   "employees": 164000,
-  "industry": "mobile phone industry",
+  "industry": "consumer electronics industry",
   "headquarters": "Cupertino",
   "executives": [
     {
@@ -18,10 +18,6 @@
     }
   ],
   "board": [
-    {
-      "name": "Al Gore",
-      "role": "Board Member"
-    },
     {
       "name": "Susan Wagner",
       "role": "Board Member"
@@ -41,6 +37,10 @@
     {
       "name": "Andrea Jung",
       "role": "Board Member"
+    },
+    {
+      "name": "Al Gore",
+      "role": "Board Member"
     }
   ],
   "founders": [
@@ -53,19 +53,16 @@
   ],
   "products": [
     {
+      "name": "HomePod"
+    },
+    {
+      "name": "AirPods"
+    },
+    {
       "name": "Apple Pay"
     },
     {
-      "name": "Mac"
-    },
-    {
-      "name": "Apple Watch"
-    },
-    {
       "name": "networking hardware"
-    },
-    {
-      "name": "smartphone"
     },
     {
       "name": "wearable computer"
@@ -74,19 +71,10 @@
       "name": "consumer electronics"
     },
     {
-      "name": "HomePod"
-    },
-    {
-      "name": "AirPods"
-    },
-    {
-      "name": "personal computer"
+      "name": "Apple TV"
     },
     {
       "name": "peripheral"
-    },
-    {
-      "name": "Apple TV"
     },
     {
       "name": "personal digital assistant"
@@ -95,16 +83,28 @@
       "name": "tablet computer"
     },
     {
-      "name": "software"
+      "name": "Mac"
     },
     {
-      "name": "iMac"
+      "name": "smartphone"
+    },
+    {
+      "name": "IPod touch"
+    },
+    {
+      "name": "personal computer"
     },
     {
       "name": "computer hardware"
     },
     {
       "name": "iPhone"
+    },
+    {
+      "name": "iMac"
+    },
+    {
+      "name": "software"
     },
     {
       "name": "iPod"

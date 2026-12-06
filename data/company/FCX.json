@@ -1,49 +1,30 @@
 {
   "ticker": "FCX",
-  "qid": "Q1453620",
-  "fetchedAt": "2026-10-04T21:17:37.046849Z",
+  "qid": "Q141915778",
+  "fetchedAt": "2026-12-06T15:53:49.176702Z",
   "source": "wikidata",
-  "name": "Freeport-McMoRan",
-  "description": "producer of copper and gold",
-  "website": "http://www.fcx.com",
-  "isin": "US35671D8570",
-  "inception": "1912-01-01",
+  "name": "FoundationCX",
+  "description": "technology subcontractor for IT firms in Egypt and Saudi Arabia",
+  "website": "https://foundationcx.com/",
+  "isin": null,
+  "inception": "2026-08-29",
   "employees": null,
-  "industry": "mining",
-  "headquarters": "Phoenix",
-  "executives": [
+  "industry": "information technology",
+  "headquarters": "New Mexico",
+  "executives": [],
+  "board": [],
+  "founders": [
     {
-      "name": "Richard Adkerson",
-      "role": "Chief Executive Officer"
+      "name": "Abdallah Soudy"
     }
   ],
-  "board": [
-    {
-      "name": "Sara Grootwassink Lewis",
-      "role": "Board Member"
-    },
-    {
-      "name": "David Abney",
-      "role": "Board Member"
-    },
-    {
-      "name": "Richard Adkerson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ryan Lance",
-      "role": "Board Member"
-    },
-    {
-      "name": "Frances Townsend",
-      "role": "Board Member"
-    },
-    {
-      "name": "Bob Dudley",
-      "role": "Board Member"
-    }
-  ],
-  "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "Egypt"
+    },
+    {
+      "name": "Saudi Arabia"
+    }
+  ]
 }
