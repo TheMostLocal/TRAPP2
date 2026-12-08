@@ -27,7 +27,7 @@
     "risk_on_melt_up": 0.0006,
     "inflation_shock": 0.0806,
     "recession_fear": 0.0763,
-    "risk_off": 0.3834,
+    "risk_off": 0.3833,
     "neutral": 0.4313
   },
   "drivers": [
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-08T21:15:05+00:00",
+  "computed_at": "2026-12-08T21:30:06+00:00",
   "inputs_complete": true
 }
