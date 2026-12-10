@@ -4,7 +4,7 @@
   "confidence": 0.981,
   "scores": {
     "macro": -0.006,
-    "liquidity": -0.28,
+    "liquidity": -0.289,
     "volatility": -0.029,
     "valuation": -0.083,
     "trend": 0.147,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0528,
+    "expansion": 0.052,
     "risk_on_melt_up": 0.0019,
-    "inflation_shock": 0.0773,
-    "recession_fear": 0.0433,
-    "risk_off": 0.2361,
-    "neutral": 0.5887
+    "inflation_shock": 0.0778,
+    "recession_fear": 0.0438,
+    "risk_off": 0.2378,
+    "neutral": 0.5867
   },
   "drivers": [
     {
@@ -60,7 +60,7 @@
       "indpro_yoy": 0.0166
     },
     "liquidity": {
-      "t10y2y": 0.18,
+      "t10y2y": 0.14,
       "hy_spread": 3.6,
       "hy_spread_z": 1.69,
       "hyg_minus_lqd_1m": -0.0054
