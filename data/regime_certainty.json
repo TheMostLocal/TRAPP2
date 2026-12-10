@@ -1,17 +1,17 @@
 {
  "asOf": "2026-12-10",
- "generatedAt": "2026-12-10T13:08:18+00:00",
+ "generatedAt": "2026-12-10T16:33:14+00:00",
  "regime": "neutral",
  "quadNowcast": null,
  "quadOfficial": null,
- "certainty": 0.4,
+ "certainty": 0.322,
  "threshold": 0.65,
  "dialedIn": false,
  "mode": "regime-agnostic",
  "components": {
   "margin": {
-   "value": 0.349,
-   "score": 1.0,
+   "value": 0.222,
+   "score": 0.74,
    "weight": 0.3
   },
   "stability": {
@@ -41,7 +41,7 @@
   "capped": false
  },
  "why": [
-  "classifier picks neutral at 59% vs 24% runner-up",
+  "classifier picks neutral at 52% vs 29% runner-up",
   "4 regime flip(s) in the last 20 sessions",
   "quad nowcast or official quad missing",
   "market regime family 'flat' vs quad growth axis \u2192 0.5",
