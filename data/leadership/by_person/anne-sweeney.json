@@ -1,0 +1,32 @@
+{
+  "qid": "Q285157",
+  "name": "Anne Sweeney",
+  "dateOfBirth": "1957-11-04",
+  "birthPlace": "Kingston",
+  "image": null,
+  "occupations": [
+    "general director",
+    "businessperson"
+  ],
+  "education": [
+    "Harvard Graduate School of Education",
+    "College of New Rochelle",
+    "Harvard University"
+  ],
+  "employers": [
+    {
+      "company": "The Walt Disney Company",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "The Lego Group",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "NFLX"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "ticker": "TMO",
-  "fetchedAt": "2026-12-06T16:02:36.253961Z",
+  "fetchedAt": "2026-12-13T21:07:21.866394Z",
   "people": [
     {
       "qid": "Q114890303",
@@ -224,9 +224,9 @@
           "investment banker"
         ],
         "education": [
+          "Harvard Business School",
           "The Wharton School",
-          "Harvard University",
-          "Harvard Business School"
+          "Harvard University"
         ],
         "employers": [
           {

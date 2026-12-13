@@ -13,13 +13,7 @@
     "Miami Coral Park High School",
     "University of Virginia Darden School of Business"
   ],
-  "employers": [
-    {
-      "company": "Wake Forest University",
-      "start": null,
-      "end": null
-    }
-  ],
+  "employers": [],
   "positions": [],
   "currentTickers": [
     "WMT"

@@ -1,6 +1,6 @@
 {
   "ticker": "RTX",
-  "fetchedAt": "2026-12-06T16:02:36.247143Z",
+  "fetchedAt": "2026-12-13T21:07:21.859247Z",
   "people": [
     {
       "qid": "Q28922190",
@@ -21,6 +21,155 @@
           "Purdue University"
         ],
         "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q6809043",
+      "name": "Meghan O'Sullivan",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q6809043",
+        "name": "Meghan O'Sullivan",
+        "dateOfBirth": "1969-09-13",
+        "birthPlace": "Lexington",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mosullivan-100.jpg",
+        "occupations": [
+          "political scientist",
+          "civil servant"
+        ],
+        "education": [
+          "Saddleback High School",
+          "Lexington High School",
+          "Georgetown University",
+          "University of Oxford"
+        ],
+        "employers": [
+          {
+            "company": "Harvard University",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "Assistant to the President and Deputy National Security Advisor for Iraq and Afghanistan",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q6128328",
+      "name": "James A. Winnefeld, Jr.",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q6128328",
+        "name": "James A. Winnefeld, Jr.",
+        "dateOfBirth": "1956-04-24",
+        "birthPlace": "Coronado",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Admiral%20James%20A.%20Winnefeld%2C%20Jr.jpg",
+        "occupations": [
+          "admiral",
+          "military officer",
+          "naval air force"
+        ],
+        "education": [
+          "Fort Hunt High School",
+          "Georgia Tech"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "Vice Chairman of the Joint Chiefs of Staff",
+            "company": null,
+            "start": "2011-08-04",
+            "end": "2015-07-31"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q5364921",
+      "name": "Ellen M. Pawlikowski",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q5364921",
+        "name": "Ellen M. Pawlikowski",
+        "dateOfBirth": "1956-01-01",
+        "birthPlace": "East Orange",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gen%20Ellen%20Pawlikowski%202015.JPG",
+        "occupations": [
+          "military officer"
+        ],
+        "education": [
+          "New Jersey Institute of Technology"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q5278098",
+      "name": "Dinesh Paliwal",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q5278098",
+        "name": "Dinesh Paliwal",
+        "dateOfBirth": "1957-12-17",
+        "birthPlace": "Agra",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DPaliwal%20Sep009.JPG",
+        "occupations": [
+          "businessperson",
+          "manager"
+        ],
+        "education": [
+          "Dr. Hari Singh Gour University",
+          "Indian Institute of Technology Roorkee",
+          "Miami University"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q822249",
+      "name": "Bernard A. Harris, Jr.",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q822249",
+        "name": "Bernard A. Harris, Jr.",
+        "dateOfBirth": "1956-06-26",
+        "birthPlace": "Temple",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Anthony%20Harris%20Jr.jpg",
+        "occupations": [
+          "physician",
+          "astronaut"
+        ],
+        "education": [
+          "Texas Tech University Health Sciences Center",
+          "University of Houston",
+          "Texas Tech University"
+        ],
+        "employers": [
+          {
+            "company": "National Aeronautics and Space Administration",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "National Math and Science Initiative",
+            "start": null,
+            "end": null
+          }
+        ],
         "positions": []
       }
     },
@@ -80,8 +229,8 @@
         "birthPlace": "Dubuque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ortberg-Senate%20%28cropped%29.png",
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "University of Iowa"
@@ -271,155 +420,6 @@
             "end": null
           }
         ]
-      }
-    },
-    {
-      "qid": "Q6809043",
-      "name": "Meghan O'Sullivan",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q6809043",
-        "name": "Meghan O'Sullivan",
-        "dateOfBirth": "1969-09-13",
-        "birthPlace": "Lexington",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mosullivan-100.jpg",
-        "occupations": [
-          "civil servant",
-          "political scientist"
-        ],
-        "education": [
-          "Georgetown University",
-          "Saddleback High School",
-          "Lexington High School",
-          "University of Oxford"
-        ],
-        "employers": [
-          {
-            "company": "Harvard University",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "Assistant to the President and Deputy National Security Advisor for Iraq and Afghanistan",
-            "company": null,
-            "start": null,
-            "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q6128328",
-      "name": "James A. Winnefeld, Jr.",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q6128328",
-        "name": "James A. Winnefeld, Jr.",
-        "dateOfBirth": "1956-04-24",
-        "birthPlace": "Coronado",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Admiral%20James%20A.%20Winnefeld%2C%20Jr.jpg",
-        "occupations": [
-          "admiral",
-          "military officer",
-          "naval air force"
-        ],
-        "education": [
-          "Fort Hunt High School",
-          "Georgia Tech"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "Vice Chairman of the Joint Chiefs of Staff",
-            "company": null,
-            "start": "2011-08-04",
-            "end": "2015-07-31"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q5364921",
-      "name": "Ellen M. Pawlikowski",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q5364921",
-        "name": "Ellen M. Pawlikowski",
-        "dateOfBirth": "1956-01-01",
-        "birthPlace": "East Orange",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gen%20Ellen%20Pawlikowski%202015.JPG",
-        "occupations": [
-          "military officer"
-        ],
-        "education": [
-          "New Jersey Institute of Technology"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q5278098",
-      "name": "Dinesh Paliwal",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q5278098",
-        "name": "Dinesh Paliwal",
-        "dateOfBirth": "1957-12-17",
-        "birthPlace": "Agra",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DPaliwal%20Sep009.JPG",
-        "occupations": [
-          "businessperson",
-          "manager"
-        ],
-        "education": [
-          "Dr. Hari Singh Gour University",
-          "Indian Institute of Technology Roorkee",
-          "Miami University"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q822249",
-      "name": "Bernard A. Harris, Jr.",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q822249",
-        "name": "Bernard A. Harris, Jr.",
-        "dateOfBirth": "1956-06-26",
-        "birthPlace": "Temple",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bernard%20Anthony%20Harris%20Jr.jpg",
-        "occupations": [
-          "physician",
-          "astronaut"
-        ],
-        "education": [
-          "Texas Tech University Health Sciences Center",
-          "University of Houston",
-          "Texas Tech University"
-        ],
-        "employers": [
-          {
-            "company": "National Aeronautics and Space Administration",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "National Math and Science Initiative",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
       }
     }
   ]

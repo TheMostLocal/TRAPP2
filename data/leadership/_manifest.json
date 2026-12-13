@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-06T16:02:36.447472Z",
-  "totalPeople": 958,
-  "totalTickers": 139,
-  "lastRangeFilter": "ALL",
-  "thisRunPeople": 826,
-  "thisRunTickers": 262,
+  "generatedAt": "2026-12-13T21:07:21.939631Z",
+  "totalPeople": 971,
+  "totalTickers": 142,
+  "lastRangeFilter": "N-Z",
+  "thisRunPeople": 283,
+  "thisRunTickers": 105,
   "index": [
     {
       "qid": "Q125453309",
@@ -163,8 +163,6 @@
       "name": "Ronald Sugar",
       "slug": "ronald-sugar",
       "tickers": [
-        "AAPL",
-        "CVX",
         "UBER"
       ],
       "positionsCount": 0,
@@ -268,8 +266,6 @@
       "name": "Glenn Tilton",
       "slug": "glenn-tilton",
       "tickers": [
-        "ABBV",
-        "ABT",
         "PSX"
       ],
       "positionsCount": 2,
@@ -361,7 +357,6 @@
       "name": "Roxanne Austin",
       "slug": "roxanne-austin",
       "tickers": [
-        "ABBV",
         "VZ"
       ],
       "positionsCount": 1,
@@ -649,8 +644,6 @@
       "name": "Beth E. Mooney",
       "slug": "beth-e-mooney",
       "tickers": [
-        "ACN",
-        "F",
         "T"
       ],
       "positionsCount": 2,
@@ -701,8 +694,6 @@
       "name": "Shantanu Narayen",
       "slug": "shantanu-narayen",
       "tickers": [
-        "ADBE",
-        "ADBE",
         "PFE"
       ],
       "positionsCount": 2,
@@ -785,7 +776,6 @@
       "name": "Cristiano Amon",
       "slug": "cristiano-amon",
       "tickers": [
-        "ADBE",
         "QCOM"
       ],
       "positionsCount": 3,
@@ -917,7 +907,6 @@
       "name": "W. Don Cornwell",
       "slug": "w-don-cornwell",
       "tickers": [
-        "AIG",
         "PFE"
       ],
       "positionsCount": 0,
@@ -1396,7 +1385,6 @@
       "name": "Lisa Davis",
       "slug": "lisa-davis",
       "tickers": [
-        "APD",
         "PSX"
       ],
       "positionsCount": 1,
@@ -1933,7 +1921,6 @@
       "name": "Denise Ramos",
       "slug": "denise-ramos",
       "tickers": [
-        "BAC",
         "PSX",
         "RTX"
       ],
@@ -3016,7 +3003,6 @@
       "name": "Dan Schulman",
       "slug": "dan-schulman",
       "tickers": [
-        "CSCO",
         "PYPL",
         "VZ"
       ],
@@ -3068,7 +3054,6 @@
       "name": "John Harris",
       "slug": "john-harris",
       "tickers": [
-        "CSCO",
         "XOM"
       ],
       "positionsCount": 1,
@@ -3171,7 +3156,6 @@
       "name": "Roger N. Farah",
       "slug": "roger-n-farah",
       "tickers": [
-        "CVS",
         "PGR"
       ],
       "positionsCount": 0,
@@ -3252,7 +3236,6 @@
       "name": "Mark T. Bertolini",
       "slug": "mark-t-bertolini",
       "tickers": [
-        "CVS",
         "VZ"
       ],
       "positionsCount": 0,
@@ -3325,7 +3308,6 @@
       "name": "Charles Moorman",
       "slug": "charles-moorman",
       "tickers": [
-        "CVX",
         "ORCL"
       ],
       "positionsCount": 0,
@@ -3575,7 +3557,6 @@
       "name": "Mark Parker",
       "slug": "mark-parker",
       "tickers": [
-        "DIS",
         "NKE"
       ],
       "positionsCount": 0,
@@ -3586,7 +3567,6 @@
       "name": "Safra Catz",
       "slug": "safra-catz",
       "tickers": [
-        "DIS",
         "ORCL"
       ],
       "positionsCount": 6,
@@ -3971,7 +3951,6 @@
       "name": "William Kennard",
       "slug": "william-kennard",
       "tickers": [
-        "F",
         "T"
       ],
       "positionsCount": 2,
@@ -4461,7 +4440,6 @@
       "name": "Aneel Bhusri",
       "slug": "aneel-bhusri",
       "tickers": [
-        "GM",
         "WDAY",
         "WDAY"
       ],
@@ -4576,7 +4554,6 @@
       "name": "Jan E. Tighe",
       "slug": "jan-e-tighe",
       "tickers": [
-        "GS",
         "PGR"
       ],
       "positionsCount": 0,
@@ -4997,7 +4974,6 @@
       "name": "Dion Weisler",
       "slug": "dion-weisler",
       "tickers": [
-        "INTC",
         "TMO"
       ],
       "positionsCount": 0,
@@ -5261,7 +5237,6 @@
       "name": "Timothy P. Flynn",
       "slug": "timothy-p-flynn",
       "tickers": [
-        "JPM",
         "WMT"
       ],
       "positionsCount": 2,
@@ -5806,7 +5781,6 @@
       "name": "Brian Rogers",
       "slug": "brian-rogers",
       "tickers": [
-        "LOW",
         "RTX"
       ],
       "positionsCount": 0,
@@ -5920,7 +5894,6 @@
       "name": "Richard K. Davis",
       "slug": "richard-k-davis",
       "tickers": [
-        "MA",
         "WFC"
       ],
       "positionsCount": 1,
@@ -6062,7 +6035,6 @@
       "name": "Kathleen Wilson-Thompson",
       "slug": "kathleen-wilson-thompson",
       "tickers": [
-        "MCK",
         "TSLA"
       ],
       "positionsCount": 1,
@@ -6186,7 +6158,6 @@
       "name": "Peter Thiel",
       "slug": "peter-thiel",
       "tickers": [
-        "META",
         "PLTR",
         "PLTR"
       ],
@@ -6268,8 +6239,6 @@
       "name": "Kenneth Frazier",
       "slug": "kenneth-frazier",
       "tickers": [
-        "MRK",
-        "MRK",
         "XOM"
       ],
       "positionsCount": 2,
@@ -6311,7 +6280,6 @@
       "name": "Pamela Craig",
       "slug": "pamela-craig",
       "tickers": [
-        "MRK",
         "PGR"
       ],
       "positionsCount": 2,
@@ -6425,7 +6393,6 @@
       "name": "Teri List",
       "slug": "teri-list",
       "tickers": [
-        "MSFT",
         "V"
       ],
       "positionsCount": 1,
@@ -6476,7 +6443,6 @@
       "name": "Charlie Scharf",
       "slug": "charlie-scharf",
       "tickers": [
-        "MSFT",
         "WFC",
         "WFC"
       ],
@@ -6498,7 +6464,7 @@
       "name": "Ted Sarandos",
       "slug": "ted-sarandos",
       "tickers": [
-        "NET",
+        "NFLX",
         "NFLX"
       ],
       "positionsCount": 2,
@@ -6801,7 +6767,6 @@
       "name": "Jensen Huang",
       "slug": "jensen-huang",
       "tickers": [
-        "NVDA",
         "NVDA",
         "NVDA"
       ],
@@ -9142,7 +9107,6 @@
       "name": "Doug McMillon",
       "slug": "doug-mcmillon",
       "tickers": [
-        "WMT",
         "WMT"
       ],
       "positionsCount": 0,
@@ -9187,7 +9151,7 @@
         "WMT"
       ],
       "positionsCount": 0,
-      "employersCount": 1
+      "employersCount": 0
     },
     {
       "qid": "Q5065434",
@@ -9665,8 +9629,8 @@
     },
     {
       "qid": "Q19560940",
-      "name": "Alexander C. Karp",
-      "slug": "alexander-c-karp",
+      "name": "Alex Karp",
+      "slug": "alex-karp",
       "tickers": [
         "PLTR",
         "PLTR",
@@ -9775,6 +9739,138 @@
         "FTNT"
       ],
       "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q3617636",
+      "name": "Ann Mather",
+      "slug": "ann-mather",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 1,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q3438288",
+      "name": "Rodolphe Belmer",
+      "slug": "rodolphe-belmer",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 3,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q285157",
+      "name": "Anne Sweeney",
+      "slug": "anne-sweeney",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    },
+    {
+      "qid": "Q107797",
+      "name": "Mathias D\u00f6pfner",
+      "slug": "mathias-d-pfner",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q7624176",
+      "name": "Strive Masiyiwa",
+      "slug": "strive-masiyiwa",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q7323183",
+      "name": "Rich Barton",
+      "slug": "rich-barton",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q7306657",
+      "name": "Reed Hastings",
+      "slug": "reed-hastings",
+      "tickers": [
+        "NFLX",
+        "NFLX"
+      ],
+      "positionsCount": 1,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q50300377",
+      "name": "Brad Smith",
+      "slug": "brad-smith",
+      "tickers": [
+        "NFLX"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q138570027",
+      "name": "Clay Magouyrk",
+      "slug": "clay-magouyrk",
+      "tickers": [
+        "ORCL"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q65966830",
+      "name": "Olivier Le Peuch",
+      "slug": "olivier-le-peuch",
+      "tickers": [
+        "SLB"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q115671552",
+      "name": "Martina Cheung",
+      "slug": "martina-cheung",
+      "tickers": [
+        "SPG",
+        "SPGI"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q99670302",
+      "name": "John Furner",
+      "slug": "john-furner",
+      "tickers": [
+        "WMT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q103814978",
+      "name": "Ivan Bedn\u00e1rik",
+      "slug": "ivan-bedn-rik",
+      "tickers": [
+        "ZS"
+      ],
+      "positionsCount": 3,
       "employersCount": 0
     }
   ]

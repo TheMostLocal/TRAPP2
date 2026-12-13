@@ -1,0 +1,22 @@
+{
+  "qid": "Q138570027",
+  "name": "Clay Magouyrk",
+  "dateOfBirth": null,
+  "birthPlace": null,
+  "image": null,
+  "occupations": [
+    "executive"
+  ],
+  "education": [],
+  "employers": [
+    {
+      "company": "Oracle Corporation",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ORCL"
+  ]
+}

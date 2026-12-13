@@ -1,0 +1,56 @@
+{
+  "qid": "Q3438288",
+  "name": "Rodolphe Belmer",
+  "dateOfBirth": "1969-08-21",
+  "birthPlace": "Rennes",
+  "image": null,
+  "occupations": [
+    "chief executive officer",
+    "businessperson"
+  ],
+  "education": [
+    "HEC Paris",
+    "Prytan\u00e9e National Militaire",
+    "Lyc\u00e9e Kl\u00e9ber"
+  ],
+  "employers": [
+    {
+      "company": "McKinsey & Company",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Procter & Gamble",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Canal+ S.A.",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [
+    {
+      "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
+      "company": null,
+      "start": "2023-02-13",
+      "end": null
+    },
+    {
+      "title": "director general",
+      "company": null,
+      "start": "2022-01-01",
+      "end": "2022-07-13"
+    },
+    {
+      "title": "director general",
+      "company": null,
+      "start": "2016-03-01",
+      "end": "2021-12-31"
+    }
+  ],
+  "currentTickers": [
+    "NFLX"
+  ]
+}

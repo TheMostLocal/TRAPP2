@@ -1,6 +1,6 @@
 {
   "ticker": "TJX",
-  "fetchedAt": "2026-12-06T16:02:36.253584Z",
+  "fetchedAt": "2026-12-13T21:07:21.865983Z",
   "people": [
     {
       "qid": "Q5044471",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Rider University"
@@ -180,8 +180,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Princeton University",
-          "University of Chicago"
+          "University of Chicago",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -241,8 +241,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Rider University"

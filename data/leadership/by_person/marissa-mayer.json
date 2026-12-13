@@ -15,11 +15,6 @@
   ],
   "employers": [
     {
-      "company": "Google",
-      "start": "1999-01-01",
-      "end": "2012-07-01"
-    },
-    {
       "company": "Lumi Labs",
       "start": "2017-07-01",
       "end": null
@@ -28,6 +23,11 @@
       "company": "Yahoo",
       "start": "2012-07-16",
       "end": "2017-06-01"
+    },
+    {
+      "company": "Google",
+      "start": "1999-01-01",
+      "end": "2012-07-01"
     }
   ],
   "positions": [

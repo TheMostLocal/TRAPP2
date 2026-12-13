@@ -1,27 +1,23 @@
 {
   "ticker": "WMT",
-  "fetchedAt": "2026-12-06T16:02:36.261790Z",
+  "fetchedAt": "2026-12-13T21:07:21.874614Z",
   "people": [
     {
-      "qid": "Q16196595",
-      "name": "Doug McMillon",
+      "qid": "Q99670302",
+      "name": "John Furner",
       "role_at_company": "Chief Executive Officer",
       "source_field": "executives",
       "career": {
-        "qid": "Q16196595",
-        "name": "Doug McMillon",
-        "dateOfBirth": "1966-10-17",
-        "birthPlace": "Jonesboro",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Doug%20McMillon%20Profile%20Photo.png",
+        "qid": "Q99670302",
+        "name": "John Furner",
+        "dateOfBirth": "1974-01-01",
+        "birthPlace": "Jacksonville",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Furner%20headshot%202019.jpg",
         "occupations": [
-          "chief executive officer",
-          "entrepreneur"
+          "businessperson",
+          "business executive"
         ],
-        "education": [
-          "Sam M. Walton College of Business",
-          "Bentonville High School",
-          "University of Tulsa"
-        ],
+        "education": [],
         "employers": [],
         "positions": []
       }
@@ -41,9 +37,9 @@
           "chairperson"
         ],
         "education": [
+          "Stanford University",
           "Georgetown University",
-          "San Marino High School",
-          "Stanford University"
+          "San Marino High School"
         ],
         "employers": [],
         "positions": []
@@ -94,11 +90,6 @@
         ],
         "employers": [
           {
-            "company": "Google",
-            "start": "1999-01-01",
-            "end": "2012-07-01"
-          },
-          {
             "company": "Lumi Labs",
             "start": "2017-07-01",
             "end": null
@@ -107,6 +98,11 @@
             "company": "Yahoo",
             "start": "2012-07-16",
             "end": "2017-06-01"
+          },
+          {
+            "company": "Google",
+            "start": "1999-01-01",
+            "end": "2012-07-01"
           }
         ],
         "positions": [
@@ -193,13 +189,7 @@
           "Miami Coral Park High School",
           "University of Virginia Darden School of Business"
         ],
-        "employers": [
-          {
-            "company": "Wake Forest University",
-            "start": null,
-            "end": null
-          }
-        ],
+        "employers": [],
         "positions": []
       }
     },
@@ -216,8 +206,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Cesar%20Conde%2C%20Univision%20President%20%28cropped%29.jpg",
         "occupations": [],
         "education": [
-          "Harvard University",
-          "The Wharton School"
+          "The Wharton School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -293,7 +283,7 @@
         "qid": "Q107434318",
         "name": "Sarah Friar",
         "dateOfBirth": "1972-12-24",
-        "birthPlace": null,
+        "birthPlace": "Sion Mills",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarah%20Friar%20MoneyConf%202018.jpg",
         "occupations": [
           "business executive"
@@ -378,9 +368,9 @@
           "chairperson"
         ],
         "education": [
+          "Stanford University",
           "Georgetown University",
-          "San Marino High School",
-          "Stanford University"
+          "San Marino High School"
         ],
         "employers": [],
         "positions": []

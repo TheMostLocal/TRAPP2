@@ -1,7 +1,32 @@
 {
   "ticker": "ORCL",
-  "fetchedAt": "2026-12-06T16:02:36.239836Z",
+  "fetchedAt": "2026-12-13T21:07:21.851484Z",
   "people": [
+    {
+      "qid": "Q138570027",
+      "name": "Clay Magouyrk",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q138570027",
+        "name": "Clay Magouyrk",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "executive"
+        ],
+        "education": [],
+        "employers": [
+          {
+            "company": "Oracle Corporation",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
     {
       "qid": "Q92759",
       "name": "Larry Ellison",
@@ -15,8 +40,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "entrepreneur",
           "businessperson",
+          "entrepreneur",
           "computer scientist",
           "actor"
         ],
@@ -150,9 +175,9 @@
         ],
         "education": [
           "Syracuse University",
+          "Stanford University",
           "Rosary High School",
-          "Maharaja Sayajirao University of Baroda",
-          "Stanford University"
+          "Maharaja Sayajirao University of Baroda"
         ],
         "employers": [
           {
@@ -220,8 +245,8 @@
           "businessperson"
         ],
         "education": [
-          "Georgia Tech",
           "Harvard Business School",
+          "Georgia Tech",
           "Harvard University"
         ],
         "employers": [
@@ -258,16 +283,6 @@
         ],
         "employers": [
           {
-            "company": "Adobe",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Microsoft",
-            "start": "1983-01-01",
-            "end": "1987-01-01"
-          },
-          {
             "company": "Claris",
             "start": null,
             "end": null
@@ -276,6 +291,16 @@
             "company": "Mattel",
             "start": "1980-01-01",
             "end": "1983-01-01"
+          },
+          {
+            "company": "Adobe",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Microsoft",
+            "start": "1983-01-01",
+            "end": "1987-01-01"
           }
         ],
         "positions": [
@@ -300,8 +325,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Pompeo%20Participates%20in%20a%20Roundtable%20Discussion%20with%20Hoover%20Institute%20Fellows%20%2849380866856%29%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
           "academic",
+          "university teacher",
           "economist",
           "businessperson",
           "writer"
@@ -316,12 +341,12 @@
             "end": null
           },
           {
-            "company": "Stanford University",
+            "company": "University of California, Berkeley",
             "start": null,
             "end": null
           },
           {
-            "company": "University of California, Berkeley",
+            "company": "Stanford University",
             "start": null,
             "end": null
           },
@@ -346,15 +371,15 @@
         "birthPlace": "Holon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
         "occupations": [
-          "banker",
           "businessperson",
-          "chief financial officer"
+          "chief financial officer",
+          "banker"
         ],
         "education": [
-          "Brookline High School",
           "University of Pennsylvania Carey Law School",
           "The Wharton School",
-          "Harvard Law School"
+          "Harvard Law School",
+          "Brookline High School"
         ],
         "employers": [
           {
@@ -369,6 +394,18 @@
           }
         ],
         "positions": [
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "2005-11-01",
+            "end": "2008-09-01"
+          },
+          {
+            "title": "lecturer",
+            "company": null,
+            "start": null,
+            "end": null
+          },
           {
             "title": "Directrice",
             "company": null,
@@ -392,18 +429,6 @@
             "company": null,
             "start": "2011-04-01",
             "end": "2008-09-01"
-          },
-          {
-            "title": "chief financial officer",
-            "company": null,
-            "start": "2005-11-01",
-            "end": "2008-09-01"
-          },
-          {
-            "title": "lecturer",
-            "company": null,
-            "start": null,
-            "end": null
           }
         ]
       }
@@ -420,31 +445,43 @@
         "birthPlace": "Monterey",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leon%20Panetta%2C%20official%20DoD%20photo%20portrait%2C%202011.jpg",
         "occupations": [
-          "lawyer",
-          "politician",
-          "Oberleutnant",
           "university teacher",
+          "Oberleutnant",
           "political scientist",
-          "jurist"
+          "jurist",
+          "politician",
+          "lawyer"
         ],
         "education": [
+          "Santa Clara University School of Law",
           "Santa Clara University College of Arts & Sciences",
-          "Monterey High School",
-          "Santa Clara University School of Law"
+          "Monterey High School"
         ],
         "employers": [
           {
-            "company": "Santa Clara University",
+            "company": "Central Intelligence Agency",
             "start": null,
             "end": null
           },
           {
-            "company": "Central Intelligence Agency",
+            "company": "Santa Clara University",
             "start": null,
             "end": null
           }
         ],
         "positions": [
+          {
+            "title": "defence minister",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1979-01-03",
+            "end": "1981-01-03"
+          },
           {
             "title": "United States Secretary of Defense",
             "company": null,
@@ -470,18 +507,6 @@
             "end": "1987-01-03"
           },
           {
-            "title": "defence minister",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1979-01-03",
-            "end": "1981-01-03"
-          },
-          {
             "title": "United States representative",
             "company": null,
             "start": "1983-01-03",
@@ -498,6 +523,12 @@
             "company": null,
             "start": "1991-01-03",
             "end": "1993-01-03"
+          },
+          {
+            "title": "White House Chief of Staff",
+            "company": null,
+            "start": "1994-07-17",
+            "end": "1997-01-20"
           },
           {
             "title": "United States representative",
@@ -522,12 +553,6 @@
             "company": null,
             "start": "1981-01-03",
             "end": "1983-01-03"
-          },
-          {
-            "title": "White House Chief of Staff",
-            "company": null,
-            "start": "1994-07-17",
-            "end": "1997-01-20"
           }
         ]
       }
@@ -652,8 +677,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "entrepreneur",
           "businessperson",
+          "entrepreneur",
           "computer scientist",
           "actor"
         ],
@@ -715,8 +740,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "entrepreneur",
           "businessperson",
+          "entrepreneur",
           "computer scientist",
           "actor"
         ],

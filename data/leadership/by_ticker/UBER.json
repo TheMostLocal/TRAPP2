@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-12-06T16:02:36.256265Z",
+  "fetchedAt": "2026-12-13T21:07:21.868938Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -14,8 +14,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Brown University",
@@ -123,7 +123,7 @@
         "qid": "Q29646366",
         "name": "Robert A. Eckert",
         "dateOfBirth": "1954-01-01",
-        "birthPlace": null,
+        "birthPlace": "Elmhurst",
         "image": null,
         "occupations": [
           "businessperson"
@@ -193,9 +193,9 @@
           "lawyer"
         ],
         "education": [
-          "Harvard University",
           "Stanford Law School",
-          "Bellarmine College Preparatory"
+          "Bellarmine College Preparatory",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -244,9 +244,9 @@
           "investment banker"
         ],
         "education": [
+          "Harvard Business School",
           "The Wharton School",
-          "Harvard University",
-          "Harvard Business School"
+          "Harvard University"
         ],
         "employers": [
           {
@@ -302,8 +302,8 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Brown University",
@@ -352,8 +352,8 @@
         "education": [
           "Antioch Community High School",
           "Howard University",
-          "Yale University",
           "Harvard Business School",
+          "Yale University",
           "Massachusetts Institute of Technology",
           "Harvard University"
         ],
@@ -379,8 +379,8 @@
         "birthPlace": "Manhattan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ursula-Burns.jpg",
         "occupations": [
-          "engineer",
-          "business executive"
+          "business executive",
+          "engineer"
         ],
         "education": [
           "Fu Foundation School of Engineering and Applied Science",

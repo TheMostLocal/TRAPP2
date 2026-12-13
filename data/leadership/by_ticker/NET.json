@@ -1,49 +1,5 @@
 {
   "ticker": "NET",
-  "fetchedAt": "2026-12-06T16:02:36.236504Z",
-  "people": [
-    {
-      "qid": "Q19661212",
-      "name": "Ted Sarandos",
-      "role_at_company": "Chairperson",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q19661212",
-        "name": "Ted Sarandos",
-        "dateOfBirth": "1964-07-30",
-        "birthPlace": "Phoenix",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
-        "occupations": [
-          "film producer",
-          "chief content officer",
-          "businessperson"
-        ],
-        "education": [
-          "Glendale Community College",
-          "Alhambra High School"
-        ],
-        "employers": [
-          {
-            "company": "Netflix",
-            "start": "1999-01-01",
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2020-07-13",
-            "end": null
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2020-07-13",
-            "end": null
-          }
-        ]
-      }
-    }
-  ]
+  "fetchedAt": "2026-12-13T21:07:21.848106Z",
+  "people": []
 }

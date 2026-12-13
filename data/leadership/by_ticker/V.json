@@ -1,6 +1,6 @@
 {
   "ticker": "V",
-  "fetchedAt": "2026-12-06T16:02:36.257960Z",
+  "fetchedAt": "2026-12-13T21:07:21.870677Z",
   "people": [
     {
       "qid": "Q114837486",
@@ -11,7 +11,7 @@
         "qid": "Q114837486",
         "name": "Ryan McInerney",
         "dateOfBirth": "1975-01-01",
-        "birthPlace": null,
+        "birthPlace": "Michigan",
         "image": null,
         "occupations": [],
         "education": [],
@@ -90,7 +90,7 @@
         "qid": "Q19663069",
         "name": "John F. Lundgren",
         "dateOfBirth": "1951-09-01",
-        "birthPlace": null,
+        "birthPlace": "Braintree",
         "image": null,
         "occupations": [],
         "education": [],
@@ -244,14 +244,14 @@
             "end": "2015-05-01"
           },
           {
-            "company": "Procter & Gamble",
-            "start": "1994-01-01",
-            "end": "2013-01-01"
-          },
-          {
             "company": "Dick's Sporting Goods",
             "start": "2015-08-01",
             "end": "2016-08-01"
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": "1994-01-01",
+            "end": "2013-01-01"
           }
         ],
         "positions": [
@@ -276,8 +276,8 @@
         "birthPlace": "Barcelona",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramon%20Laguarta.jpg",
         "occupations": [
-          "businessperson",
           "chief executive officer",
+          "businessperson",
           "chairperson"
         ],
         "education": [
@@ -322,7 +322,7 @@
         "qid": "Q19663069",
         "name": "John F. Lundgren",
         "dateOfBirth": "1951-09-01",
-        "birthPlace": null,
+        "birthPlace": "Braintree",
         "image": null,
         "occupations": [],
         "education": [],
@@ -453,27 +453,17 @@
         "qid": "Q5257725",
         "name": "Denise Morrison",
         "dateOfBirth": "1954-01-13",
-        "birthPlace": "Long Branch",
+        "birthPlace": "Elberon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Denise%20morrison%20campbell%20soup%20company%20by%20bill%20cramer.jpg",
         "occupations": [
-          "businessperson",
           "merchant",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Boston College"
         ],
         "employers": [
-          {
-            "company": "PepsiCo",
-            "start": "1982-01-01",
-            "end": "1984-01-01"
-          },
-          {
-            "company": "Procter & Gamble",
-            "start": "1975-01-01",
-            "end": "1982-01-01"
-          },
           {
             "company": "Kraft Foods Inc.",
             "start": "1995-01-01",
@@ -488,6 +478,16 @@
             "company": "Nestl\u00e9",
             "start": "1984-01-01",
             "end": "1995-01-01"
+          },
+          {
+            "company": "PepsiCo",
+            "start": "1982-01-01",
+            "end": "1984-01-01"
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": "1975-01-01",
+            "end": "1982-01-01"
           }
         ],
         "positions": [
@@ -596,7 +596,7 @@
         "qid": "Q114837486",
         "name": "Ryan McInerney",
         "dateOfBirth": "1975-01-01",
-        "birthPlace": null,
+        "birthPlace": "Michigan",
         "image": null,
         "occupations": [],
         "education": [],

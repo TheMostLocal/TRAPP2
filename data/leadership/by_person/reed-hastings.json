@@ -1,0 +1,31 @@
+{
+  "qid": "Q7306657",
+  "name": "Reed Hastings",
+  "dateOfBirth": "1960-10-08",
+  "birthPlace": "Boston",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reed%20Hastings%2C%20Web%202.0%20Conference.jpg",
+  "occupations": [
+    "chief executive officer",
+    "philanthropist",
+    "entrepreneur"
+  ],
+  "education": [
+    "Stanford Graduate School of Education",
+    "Bowdoin College",
+    "Buckingham Browne & Nichols School",
+    "Stanford University"
+  ],
+  "employers": [],
+  "positions": [
+    {
+      "title": "chief executive officer",
+      "company": null,
+      "start": null,
+      "end": null
+    }
+  ],
+  "currentTickers": [
+    "NFLX",
+    "NFLX"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "qid": "Q7323183",
+  "name": "Rich Barton",
+  "dateOfBirth": "1967-06-02",
+  "birthPlace": null,
+  "image": null,
+  "occupations": [
+    "businessperson"
+  ],
+  "education": [
+    "Stanford University"
+  ],
+  "employers": [
+    {
+      "company": "Microsoft",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "NFLX"
+  ]
+}
