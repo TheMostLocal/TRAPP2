@@ -1,11 +1,11 @@
 {
   "ticker": "NFLX",
-  "fetchedAt": "2026-12-06T16:02:36.236944Z",
+  "fetchedAt": "2026-12-13T21:07:21.848537Z",
   "people": [
     {
       "qid": "Q19661212",
       "name": "Ted Sarandos",
-      "role_at_company": "Chairperson",
+      "role_at_company": "Chief Executive Officer",
       "source_field": "executives",
       "career": {
         "qid": "Q19661212",
@@ -40,6 +40,350 @@
             "title": "chief executive officer",
             "company": null,
             "start": "2020-07-13",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q3617636",
+      "name": "Ann Mather",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q3617636",
+        "name": "Ann Mather",
+        "dateOfBirth": "1960-04-10",
+        "birthPlace": "Paris",
+        "image": null,
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "University of Cambridge"
+        ],
+        "employers": [
+          {
+            "company": "Pixar",
+            "start": "1999-09-01",
+            "end": "2004-04-01"
+          }
+        ],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2005-01-01",
+            "end": "2023-10-31"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q3438288",
+      "name": "Rodolphe Belmer",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q3438288",
+        "name": "Rodolphe Belmer",
+        "dateOfBirth": "1969-08-21",
+        "birthPlace": "Rennes",
+        "image": null,
+        "occupations": [
+          "chief executive officer",
+          "businessperson"
+        ],
+        "education": [
+          "HEC Paris",
+          "Prytan\u00e9e National Militaire",
+          "Lyc\u00e9e Kl\u00e9ber"
+        ],
+        "employers": [
+          {
+            "company": "McKinsey & Company",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Procter & Gamble",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Canal+ S.A.",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
+            "company": null,
+            "start": "2023-02-13",
+            "end": null
+          },
+          {
+            "title": "director general",
+            "company": null,
+            "start": "2022-01-01",
+            "end": "2022-07-13"
+          },
+          {
+            "title": "director general",
+            "company": null,
+            "start": "2016-03-01",
+            "end": "2021-12-31"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q285157",
+      "name": "Anne Sweeney",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q285157",
+        "name": "Anne Sweeney",
+        "dateOfBirth": "1957-11-04",
+        "birthPlace": "Kingston",
+        "image": null,
+        "occupations": [
+          "general director",
+          "businessperson"
+        ],
+        "education": [
+          "Harvard Graduate School of Education",
+          "College of New Rochelle",
+          "Harvard University"
+        ],
+        "employers": [
+          {
+            "company": "The Walt Disney Company",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "The Lego Group",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q107797",
+      "name": "Mathias D\u00f6pfner",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q107797",
+        "name": "Mathias D\u00f6pfner",
+        "dateOfBirth": "1963-01-15",
+        "birthPlace": "Bonn",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%B6pfner-Mathias%20%28cropped%29.jpg",
+        "occupations": [
+          "musicologist",
+          "journalist",
+          "editor-in-chief",
+          "supervisory board member",
+          "lobbyist",
+          "chairperson of the executive board",
+          "businessperson"
+        ],
+        "education": [],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q19661212",
+      "name": "Ted Sarandos",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q19661212",
+        "name": "Ted Sarandos",
+        "dateOfBirth": "1964-07-30",
+        "birthPlace": "Phoenix",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
+        "occupations": [
+          "film producer",
+          "chief content officer",
+          "businessperson"
+        ],
+        "education": [
+          "Glendale Community College",
+          "Alhambra High School"
+        ],
+        "employers": [
+          {
+            "company": "Netflix",
+            "start": "1999-01-01",
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2020-07-13",
+            "end": null
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2020-07-13",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q7624176",
+      "name": "Strive Masiyiwa",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q7624176",
+        "name": "Strive Masiyiwa",
+        "dateOfBirth": "1961-01-29",
+        "birthPlace": "Zimbabwe",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Strive%20Masiwia%2C%20Chairman%2C%20Econet%20Wireless%20%2834345475883%29.jpg",
+        "occupations": [
+          "philanthropist",
+          "humanitarian",
+          "businessperson"
+        ],
+        "education": [
+          "University of Wales"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q7323183",
+      "name": "Rich Barton",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q7323183",
+        "name": "Rich Barton",
+        "dateOfBirth": "1967-06-02",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "Stanford University"
+        ],
+        "employers": [
+          {
+            "company": "Microsoft",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q7306657",
+      "name": "Reed Hastings",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q7306657",
+        "name": "Reed Hastings",
+        "dateOfBirth": "1960-10-08",
+        "birthPlace": "Boston",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reed%20Hastings%2C%20Web%202.0%20Conference.jpg",
+        "occupations": [
+          "chief executive officer",
+          "philanthropist",
+          "entrepreneur"
+        ],
+        "education": [
+          "Stanford Graduate School of Education",
+          "Bowdoin College",
+          "Buckingham Browne & Nichols School",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q50300377",
+      "name": "Brad Smith",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q50300377",
+        "name": "Brad Smith",
+        "dateOfBirth": "1959-01-17",
+        "birthPlace": "Milwaukee",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Smith%20-%20Microsoft%20-%2001.jpg",
+        "occupations": [
+          "jurist",
+          "businessperson",
+          "lawyer"
+        ],
+        "education": [
+          "Appleton West High School",
+          "Graduate Institute of International Studies",
+          "Columbia Law School",
+          "Princeton University"
+        ],
+        "employers": [
+          {
+            "company": "Microsoft",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q7306657",
+      "name": "Reed Hastings",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q7306657",
+        "name": "Reed Hastings",
+        "dateOfBirth": "1960-10-08",
+        "birthPlace": "Boston",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reed%20Hastings%2C%20Web%202.0%20Conference.jpg",
+        "occupations": [
+          "chief executive officer",
+          "philanthropist",
+          "entrepreneur"
+        ],
+        "education": [
+          "Stanford Graduate School of Education",
+          "Bowdoin College",
+          "Buckingham Browne & Nichols School",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": null,
             "end": null
           }
         ]

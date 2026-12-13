@@ -1,0 +1,31 @@
+{
+  "qid": "Q3617636",
+  "name": "Ann Mather",
+  "dateOfBirth": "1960-04-10",
+  "birthPlace": "Paris",
+  "image": null,
+  "occupations": [
+    "businessperson"
+  ],
+  "education": [
+    "University of Cambridge"
+  ],
+  "employers": [
+    {
+      "company": "Pixar",
+      "start": "1999-09-01",
+      "end": "2004-04-01"
+    }
+  ],
+  "positions": [
+    {
+      "title": "board of directors member",
+      "company": null,
+      "start": "2005-01-01",
+      "end": "2023-10-31"
+    }
+  ],
+  "currentTickers": [
+    "NFLX"
+  ]
+}

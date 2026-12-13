@@ -5,10 +5,10 @@
   "birthPlace": "London",
   "image": null,
   "occupations": [
-    "investment banker",
-    "chief executive officer",
     "entrepreneur",
-    "businessperson"
+    "businessperson",
+    "chief executive officer",
+    "investment banker"
   ],
   "education": [
     "Harvard Business School",
