@@ -1,6 +1,6 @@
 {
   "ticker": "INTU",
-  "fetchedAt": "2026-12-06T16:02:36.224183Z",
+  "fetchedAt": "2026-12-13T21:18:32.133351Z",
   "people": [
     {
       "qid": "Q7436159",
@@ -22,17 +22,17 @@
         ],
         "employers": [
           {
+            "company": "Intuit",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Procter & Gamble",
             "start": null,
             "end": null
           },
           {
             "company": "Bain & Company",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Intuit",
             "start": null,
             "end": null
           }

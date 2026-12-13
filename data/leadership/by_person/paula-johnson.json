@@ -2,16 +2,16 @@
   "qid": "Q23498304",
   "name": "Paula Johnson",
   "dateOfBirth": "1959-01-01",
-  "birthPlace": null,
+  "birthPlace": "New York",
   "image": null,
   "occupations": [
     "university teacher",
     "cardiologist"
   ],
   "education": [
-    "Harvard T.H. Chan School of Public Health",
     "Radcliffe College",
-    "Harvard Medical School"
+    "Harvard Medical School",
+    "Harvard T.H. Chan School of Public Health"
   ],
   "employers": [
     {

@@ -17,13 +17,13 @@
   ],
   "employers": [
     {
-      "company": "California Institute of Technology",
-      "start": null,
+      "company": "Princeton University",
+      "start": "2020-01-01",
       "end": null
     },
     {
-      "company": "Princeton University",
-      "start": "2020-01-01",
+      "company": "California Institute of Technology",
+      "start": null,
       "end": null
     },
     {

@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-12-06T16:02:36.232525Z",
+  "fetchedAt": "2026-12-13T21:18:32.139776Z",
   "people": [
     {
       "qid": "Q36215",
@@ -14,20 +14,20 @@
         "birthPlace": "White Plains",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "patron of the arts",
-          "programmer",
           "philanthropist",
-          "chief executive officer",
+          "programmer",
           "entrepreneur",
-          "computer scientist"
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
           "Johns Hopkins Center for Talented Youth",
           "Ardsley High School",
           "New York Medical College",
-          "Harvard University",
-          "Phillips Exeter Academy"
+          "Phillips Exeter Academy",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -42,89 +42,6 @@
             "company": null,
             "start": "2004-02-04",
             "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q234653",
-      "name": "Sheryl Sandberg",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q234653",
-        "name": "Sheryl Sandberg",
-        "dateOfBirth": "1969-08-28",
-        "birthPlace": "Washington, D.C.",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
-        "occupations": [
-          "executive",
-          "entrepreneur",
-          "economist",
-          "computer scientist",
-          "entrepreneur",
-          "businessperson"
-        ],
-        "education": [
-          "North Miami Beach High School",
-          "Harvard Business School",
-          "Harvard College"
-        ],
-        "employers": [
-          {
-            "company": "Facebook",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "board member",
-            "company": null,
-            "start": "2012-01-01",
-            "end": null
-          },
-          {
-            "title": "research assistant",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "board member",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "vice president",
-            "company": null,
-            "start": "2001-01-01",
-            "end": "2008-01-01"
-          },
-          {
-            "title": "business consultant",
-            "company": null,
-            "start": "1995-01-01",
-            "end": "1996-01-01"
-          },
-          {
-            "title": "board member",
-            "company": null,
-            "start": "2009-01-01",
-            "end": null
-          },
-          {
-            "title": "Chief of Staff",
-            "company": null,
-            "start": "1996-01-01",
-            "end": "2001-01-01"
-          },
-          {
-            "title": "chief operating officer",
-            "company": null,
-            "start": "2008-03-01",
-            "end": "2022-09-01"
           }
         ]
       }
@@ -211,8 +128,8 @@
         "birthPlace": "Nanjing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20Disrupt%20NY%202016%20-%20Day%203%20%2826348657713%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Harvard University",
@@ -243,8 +160,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard Business School",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -365,12 +282,12 @@
         "birthPlace": "Acton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Drew%20Houston.jpg",
         "occupations": [
-          "computer scientist",
-          "entrepreneur"
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Acton-Boxborough Regional High School"
+          "Acton-Boxborough Regional High School",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": [
@@ -443,17 +360,17 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "investor",
-          "entrepreneur",
-          "banker",
           "manager",
+          "banker",
+          "investor",
           "computer scientist",
-          "writer"
+          "writer",
+          "entrepreneur"
         ],
         "education": [
-          "Stanford University",
           "Stanford Law School",
-          "San Mateo High School"
+          "San Mateo High School",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -479,6 +396,88 @@
       }
     },
     {
+      "qid": "Q234653",
+      "name": "Sheryl Sandberg",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q234653",
+        "name": "Sheryl Sandberg",
+        "dateOfBirth": "1969-08-28",
+        "birthPlace": "Washington, D.C.",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
+        "occupations": [
+          "executive",
+          "economist",
+          "businessperson",
+          "computer scientist",
+          "entrepreneur"
+        ],
+        "education": [
+          "North Miami Beach High School",
+          "Harvard Business School",
+          "Harvard College"
+        ],
+        "employers": [
+          {
+            "company": "Facebook",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "board member",
+            "company": null,
+            "start": "2012-01-01",
+            "end": null
+          },
+          {
+            "title": "research assistant",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "vice president",
+            "company": null,
+            "start": "2001-01-01",
+            "end": "2008-01-01"
+          },
+          {
+            "title": "business consultant",
+            "company": null,
+            "start": "1995-01-01",
+            "end": "1996-01-01"
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": "2009-01-01",
+            "end": null
+          },
+          {
+            "title": "Chief of Staff",
+            "company": null,
+            "start": "1996-01-01",
+            "end": "2001-01-01"
+          },
+          {
+            "title": "chief operating officer",
+            "company": null,
+            "start": "2008-03-01",
+            "end": "2022-09-01"
+          }
+        ]
+      }
+    },
+    {
       "qid": "Q62882",
       "name": "Marc Andreessen",
       "role_at_company": "Board Member",
@@ -490,15 +489,15 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
+          "blogger",
           "programmer",
+          "investor",
           "software engineer",
           "inventor",
           "venture capitalist",
-          "blogger",
-          "investor",
+          "entrepreneur",
           "computer scientist",
-          "engineer",
-          "entrepreneur"
+          "engineer"
         ],
         "education": [
           "New Lisbon High School",
@@ -538,20 +537,20 @@
         "birthPlace": "White Plains",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "patron of the arts",
-          "programmer",
           "philanthropist",
-          "chief executive officer",
+          "programmer",
           "entrepreneur",
-          "computer scientist"
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
           "Johns Hopkins Center for Talented Youth",
           "Ardsley High School",
           "New York Medical College",
-          "Harvard University",
-          "Phillips Exeter Academy"
+          "Phillips Exeter Academy",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -610,20 +609,20 @@
         "birthPlace": "White Plains",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "patron of the arts",
-          "programmer",
           "philanthropist",
-          "chief executive officer",
+          "programmer",
           "entrepreneur",
-          "computer scientist"
+          "chief executive officer"
         ],
         "education": [
           "Mercy University",
           "Johns Hopkins Center for Talented Youth",
           "Ardsley High School",
           "New York Medical College",
-          "Harvard University",
-          "Phillips Exeter Academy"
+          "Phillips Exeter Academy",
+          "Harvard University"
         ],
         "employers": [
           {

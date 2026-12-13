@@ -2,17 +2,17 @@
   "qid": "Q7791054",
   "name": "Thomas J. Falk",
   "dateOfBirth": "1959-01-01",
-  "birthPlace": null,
+  "birthPlace": "Waterloo",
   "image": null,
   "occupations": [
     "merchant",
     "entrepreneur"
   ],
   "education": [
-    "Stanford University",
     "Wisconsin School of Business",
     "Sloan Fellows Program",
-    "Stanford Graduate School of Business"
+    "Stanford Graduate School of Business",
+    "Stanford University"
   ],
   "employers": [],
   "positions": [],

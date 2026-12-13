@@ -5,10 +5,10 @@
   "birthPlace": "New York City",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20carmona.jpg",
   "occupations": [
-    "surgeon",
-    "paramedic",
     "nurse",
-    "politician"
+    "surgeon",
+    "politician",
+    "paramedic"
   ],
   "education": [
     "City University of New York",

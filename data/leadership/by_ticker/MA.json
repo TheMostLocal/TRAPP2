@@ -1,6 +1,6 @@
 {
   "ticker": "MA",
-  "fetchedAt": "2026-12-06T16:02:36.230189Z",
+  "fetchedAt": "2026-12-13T21:18:32.138047Z",
   "people": [
     {
       "qid": "Q115735747",
@@ -23,11 +23,6 @@
         ],
         "employers": [
           {
-            "company": "Mastercard",
-            "start": "2010-01-01",
-            "end": null
-          },
-          {
             "company": "Citigroup",
             "start": "1994-01-01",
             "end": "2007-01-01"
@@ -36,6 +31,11 @@
             "company": "Barclays",
             "start": "2007-01-01",
             "end": "2010-01-01"
+          },
+          {
+            "company": "Mastercard",
+            "start": "2010-01-01",
+            "end": null
           }
         ],
         "positions": [
@@ -69,8 +69,8 @@
           "university teacher"
         ],
         "education": [
-          "University of Michigan",
-          "Columbia Law School"
+          "Columbia Law School",
+          "University of Michigan"
         ],
         "employers": [
           {
@@ -164,11 +164,6 @@
         ],
         "employers": [
           {
-            "company": "Mastercard",
-            "start": "2010-01-01",
-            "end": null
-          },
-          {
             "company": "Citigroup",
             "start": "1994-01-01",
             "end": "2007-01-01"
@@ -177,6 +172,11 @@
             "company": "Barclays",
             "start": "2007-01-01",
             "end": "2010-01-01"
+          },
+          {
+            "company": "Mastercard",
+            "start": "2010-01-01",
+            "end": null
           }
         ],
         "positions": [
@@ -286,8 +286,8 @@
           "teacher"
         ],
         "education": [
-          "Stanford University",
-          "Yale University"
+          "Yale University",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -357,8 +357,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "banker",
-          "entrepreneur"
+          "entrepreneur",
+          "banker"
         ],
         "education": [
           "California State University, Fullerton"
@@ -389,8 +389,8 @@
           "university teacher"
         ],
         "education": [
-          "University of Michigan",
-          "Columbia Law School"
+          "Columbia Law School",
+          "University of Michigan"
         ],
         "employers": [
           {
@@ -438,8 +438,8 @@
         "education": [
           "Marsha Stern Talmudical Academy",
           "Columbia College",
-          "Harvard Law School",
-          "Columbia University"
+          "Columbia University",
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": [

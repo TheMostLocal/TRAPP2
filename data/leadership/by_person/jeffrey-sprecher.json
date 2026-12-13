@@ -8,18 +8,18 @@
     "businessperson"
   ],
   "education": [
-    "James Madison Memorial High School",
     "University of Wisconsin\u2013Madison",
-    "Pepperdine University"
+    "Pepperdine University",
+    "James Madison Memorial High School"
   ],
   "employers": [
     {
-      "company": "Intercontinental Exchange",
+      "company": "New York Stock Exchange",
       "start": null,
       "end": null
     },
     {
-      "company": "New York Stock Exchange",
+      "company": "Intercontinental Exchange",
       "start": null,
       "end": null
     }

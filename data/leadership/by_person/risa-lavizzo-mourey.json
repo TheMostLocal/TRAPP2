@@ -2,23 +2,23 @@
   "qid": "Q7335804",
   "name": "Risa Lavizzo-Mourey",
   "dateOfBirth": "1934-09-25",
-  "birthPlace": "Seattle",
+  "birthPlace": "Philadelphia",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Risa%20Lavizzo-Mourey%20at%20the%20World%20Economic%20Forum.jpg",
   "occupations": [
-    "administrator",
-    "physician"
+    "physician",
+    "administrator"
   ],
   "education": [
+    "University of Pennsylvania",
+    "The Bush School",
     "The Wharton School",
     "Harvard Medical School",
-    "University of Pennsylvania",
     "Harvard University",
-    "Stony Brook University",
-    "The Bush School"
+    "Stony Brook University"
   ],
   "employers": [
     {
-      "company": "Perelman School of Medicine at the University of Pennsylvania",
+      "company": "United States Department of Health and Human Services",
       "start": null,
       "end": null
     },
@@ -35,10 +35,10 @@
   ],
   "positions": [
     {
-      "title": "board member",
+      "title": "board of directors member",
       "company": null,
-      "start": "2014-02-21",
-      "end": "2026-03-02"
+      "start": "2020-05-26",
+      "end": null
     },
     {
       "title": "board member",

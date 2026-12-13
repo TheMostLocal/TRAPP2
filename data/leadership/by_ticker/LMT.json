@@ -1,6 +1,6 @@
 {
   "ticker": "LMT",
-  "fetchedAt": "2026-12-06T16:02:36.228634Z",
+  "fetchedAt": "2026-12-13T21:18:32.136795Z",
   "people": [
     {
       "qid": "Q110610881",
@@ -19,6 +19,211 @@
         "education": [],
         "employers": [],
         "positions": []
+      }
+    },
+    {
+      "qid": "Q6282969",
+      "name": "Joseph F. Dunford, Jr.",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q6282969",
+        "name": "Joseph F. Dunford, Jr.",
+        "dateOfBirth": "1955-12-23",
+        "birthPlace": "Boston",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/General%20Joseph%20F.%20Dunford.jpg",
+        "occupations": [
+          "military officer"
+        ],
+        "education": [
+          "Boston College High School",
+          "Saint Michael's College",
+          "The Fletcher School of Law and Diplomacy",
+          "Georgetown University",
+          "Tufts University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "Commandant of the Marine Corps",
+            "company": null,
+            "start": "2014-10-17",
+            "end": "2015-09-24"
+          },
+          {
+            "title": "Assistant Commandant of the Marine Corps",
+            "company": null,
+            "start": "2010-10-23",
+            "end": "2012-12-15"
+          },
+          {
+            "title": "Chairman of the Joint Chiefs of Staff",
+            "company": null,
+            "start": "2015-10-01",
+            "end": "2019-09-30"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q6176439",
+      "name": "Jeh C. Johnson",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q6176439",
+        "name": "Jeh C. Johnson",
+        "dateOfBirth": "1957-09-11",
+        "birthPlace": "New York City",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeh%20Johnson%20official%20DHS%20portrait.jpg",
+        "occupations": [
+          "politician",
+          "lawyer"
+        ],
+        "education": [
+          "Columbia Law School",
+          "Roy C. Ketcham High School",
+          "Morehouse College"
+        ],
+        "employers": [
+          {
+            "company": "U.S. Steel",
+            "start": "2020-04-01",
+            "end": null
+          },
+          {
+            "company": "WBGO",
+            "start": "2020-01-01",
+            "end": null
+          },
+          {
+            "company": "New York City Bar Association",
+            "start": "2001-01-01",
+            "end": "2004-01-01"
+          },
+          {
+            "company": "National September 11 Memorial & Museum",
+            "start": "2020-01-01",
+            "end": null
+          },
+          {
+            "company": "Paul, Weiss, Rifkind, Wharton & Garrison",
+            "start": "2017-01-01",
+            "end": null
+          },
+          {
+            "company": "Paul, Weiss, Rifkind, Wharton & Garrison",
+            "start": "1984-11-01",
+            "end": "1989-01-01"
+          },
+          {
+            "company": "United States District Court for the Southern District of New York",
+            "start": "1989-01-01",
+            "end": "1992-01-01"
+          },
+          {
+            "company": "Lockheed Martin",
+            "start": "2017-12-01",
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "General Counsel of the Department of Defense",
+            "company": null,
+            "start": "2009-02-10",
+            "end": "2012-12-31"
+          },
+          {
+            "title": "General Counsel of the Air Force",
+            "company": null,
+            "start": "1998-10-15",
+            "end": "2001-01-20"
+          },
+          {
+            "title": "United States Secretary of Homeland Security",
+            "company": null,
+            "start": "2013-12-23",
+            "end": "2017-01-20"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q4977024",
+      "name": "Bruce A. Carlson",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q4977024",
+        "name": "Bruce A. Carlson",
+        "dateOfBirth": "1949-03-05",
+        "birthPlace": "Hibbing",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Carlson%20NRO.jpg",
+        "occupations": [
+          "military officer",
+          "priest"
+        ],
+        "education": [
+          "University of Minnesota Duluth",
+          "Webster University"
+        ],
+        "employers": [],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q1159888",
+      "name": "Daniel Akerson",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q1159888",
+        "name": "Daniel Akerson",
+        "dateOfBirth": "1948-10-21",
+        "birthPlace": "Oakland",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Akerson%20%286720557213%29.jpg",
+        "occupations": [
+          "military officer",
+          "businessperson",
+          "manager"
+        ],
+        "education": [
+          "London School of Economics and Political Science",
+          "Mankato West High School",
+          "United States Naval Academy"
+        ],
+        "employers": [
+          {
+            "company": "American Express",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "The Carlyle Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "General Motors",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
       }
     },
     {
@@ -214,225 +419,20 @@
         "qid": "Q7791054",
         "name": "Thomas J. Falk",
         "dateOfBirth": "1959-01-01",
-        "birthPlace": null,
+        "birthPlace": "Waterloo",
         "image": null,
         "occupations": [
           "merchant",
           "entrepreneur"
         ],
         "education": [
-          "Stanford University",
           "Wisconsin School of Business",
           "Sloan Fellows Program",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
-      }
-    },
-    {
-      "qid": "Q6282969",
-      "name": "Joseph F. Dunford, Jr.",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q6282969",
-        "name": "Joseph F. Dunford, Jr.",
-        "dateOfBirth": "1955-05-14",
-        "birthPlace": "Boston",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/General%20Joseph%20F.%20Dunford.jpg",
-        "occupations": [
-          "military officer"
-        ],
-        "education": [
-          "Boston College High School",
-          "Saint Michael's College",
-          "The Fletcher School of Law and Diplomacy",
-          "Georgetown University",
-          "Tufts University"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "Commandant of the Marine Corps",
-            "company": null,
-            "start": "2014-10-17",
-            "end": "2015-09-24"
-          },
-          {
-            "title": "Assistant Commandant of the Marine Corps",
-            "company": null,
-            "start": "2010-10-23",
-            "end": "2012-12-15"
-          },
-          {
-            "title": "Chairman of the Joint Chiefs of Staff",
-            "company": null,
-            "start": "2015-10-01",
-            "end": "2019-09-30"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q6176439",
-      "name": "Jeh C. Johnson",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q6176439",
-        "name": "Jeh C. Johnson",
-        "dateOfBirth": "1957-09-11",
-        "birthPlace": "New York City",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeh%20Johnson%20official%20DHS%20portrait.jpg",
-        "occupations": [
-          "politician",
-          "lawyer"
-        ],
-        "education": [
-          "Columbia Law School",
-          "Roy C. Ketcham High School",
-          "Morehouse College"
-        ],
-        "employers": [
-          {
-            "company": "United States District Court for the Southern District of New York",
-            "start": "1989-01-01",
-            "end": "1992-01-01"
-          },
-          {
-            "company": "Lockheed Martin",
-            "start": "2017-12-01",
-            "end": null
-          },
-          {
-            "company": "U.S. Steel",
-            "start": "2020-04-01",
-            "end": null
-          },
-          {
-            "company": "WBGO",
-            "start": "2020-01-01",
-            "end": null
-          },
-          {
-            "company": "New York City Bar Association",
-            "start": "2001-01-01",
-            "end": "2004-01-01"
-          },
-          {
-            "company": "National September 11 Memorial & Museum",
-            "start": "2020-01-01",
-            "end": null
-          },
-          {
-            "company": "Paul, Weiss, Rifkind, Wharton & Garrison",
-            "start": "2017-01-01",
-            "end": null
-          },
-          {
-            "company": "Paul, Weiss, Rifkind, Wharton & Garrison",
-            "start": "1984-11-01",
-            "end": "1989-01-01"
-          }
-        ],
-        "positions": [
-          {
-            "title": "General Counsel of the Department of Defense",
-            "company": null,
-            "start": "2009-02-10",
-            "end": "2012-12-31"
-          },
-          {
-            "title": "General Counsel of the Air Force",
-            "company": null,
-            "start": "1998-10-15",
-            "end": "2001-01-20"
-          },
-          {
-            "title": "United States Secretary of Homeland Security",
-            "company": null,
-            "start": "2013-12-23",
-            "end": "2017-01-20"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q4977024",
-      "name": "Bruce A. Carlson",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q4977024",
-        "name": "Bruce A. Carlson",
-        "dateOfBirth": "1949-03-05",
-        "birthPlace": "Hibbing",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bruce%20Carlson%20NRO.jpg",
-        "occupations": [
-          "priest",
-          "military officer"
-        ],
-        "education": [
-          "University of Minnesota Duluth",
-          "Webster University"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q1159888",
-      "name": "Daniel Akerson",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q1159888",
-        "name": "Daniel Akerson",
-        "dateOfBirth": "1948-10-21",
-        "birthPlace": "Oakland",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dan%20Akerson%20%286720557213%29.jpg",
-        "occupations": [
-          "military officer",
-          "manager",
-          "businessperson"
-        ],
-        "education": [
-          "London School of Economics and Political Science",
-          "Mankato West High School",
-          "United States Naval Academy"
-        ],
-        "employers": [
-          {
-            "company": "American Express",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "The Carlyle Group",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "General Motors",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "chairperson",
-            "company": null,
-            "start": null,
-            "end": null
-          }
-        ]
       }
     },
     {
