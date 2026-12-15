@@ -5,7 +5,7 @@
   "scores": {
     "macro": -0.467,
     "liquidity": -0.575,
-    "volatility": -0.543,
+    "volatility": -0.288,
     "valuation": -0.06,
     "trend": -0.094,
     "breadth": -0.636,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0002,
+    "expansion": 0.0003,
     "risk_on_melt_up": 0.0,
-    "inflation_shock": 0.0521,
-    "recession_fear": 0.4227,
-    "risk_off": 0.475,
-    "neutral": 0.05
+    "inflation_shock": 0.0581,
+    "recession_fear": 0.3749,
+    "risk_off": 0.4909,
+    "neutral": 0.0758
   },
   "drivers": [
     {
@@ -66,8 +66,8 @@
       "hyg_minus_lqd_1m": -0.0225
     },
     "volatility": {
-      "vix_level": 23.25,
-      "vix9d_over_vix": 1.0869
+      "vix_level": 24.61,
+      "vix9d_over_vix": 1.0268
     },
     "valuation": {
       "spy_pe": 21.53,
@@ -100,6 +100,94 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-15T16:30:07+00:00",
-  "inputs_complete": true
+  "computed_at": "2026-12-15T16:33:10+00:00",
+  "inputs_complete": true,
+  "transitions": {
+    "1_step": {
+      "expansion": 0.0667,
+      "risk_on_melt_up": 0.0667,
+      "inflation_shock": 0.0667,
+      "recession_fear": 0.0667,
+      "risk_off": 0.5333,
+      "neutral": 0.2
+    },
+    "5_step": {
+      "expansion": 0.287,
+      "risk_on_melt_up": 0.1672,
+      "inflation_shock": 0.0396,
+      "recession_fear": 0.0396,
+      "risk_off": 0.1311,
+      "neutral": 0.3354
+    },
+    "20_step": {
+      "expansion": 0.3417,
+      "risk_on_melt_up": 0.1654,
+      "inflation_shock": 0.0324,
+      "recession_fear": 0.0324,
+      "risk_off": 0.0913,
+      "neutral": 0.3368
+    }
+  },
+  "stationary": {
+    "expansion": 0.3419,
+    "risk_on_melt_up": 0.165,
+    "inflation_shock": 0.0324,
+    "recession_fear": 0.0324,
+    "risk_off": 0.0913,
+    "neutral": 0.3371
+  },
+  "expected_persistence_days": 2.1,
+  "transition_matrix": [
+    [
+      0.7344,
+      0.0312,
+      0.0156,
+      0.0156,
+      0.0156,
+      0.1875
+    ],
+    [
+      0.0857,
+      0.8,
+      0.0286,
+      0.0286,
+      0.0286,
+      0.0286
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.0667,
+      0.0667,
+      0.0667,
+      0.0667,
+      0.5333,
+      0.2
+    ],
+    [
+      0.1774,
+      0.0161,
+      0.0161,
+      0.0161,
+      0.0645,
+      0.7097
+    ]
+  ],
+  "transition_observation_count": 152,
+  "transition_warning": null,
+  "transitions_computed_at": "2026-12-15T16:33:10+00:00"
 }
