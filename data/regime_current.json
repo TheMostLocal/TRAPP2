@@ -71,7 +71,7 @@
     },
     "valuation": {
       "spy_pe": 21.39,
-      "earnings_yield": 0.0468,
+      "earnings_yield": 0.0467,
       "real_10y": 0.0115,
       "fed_model_spread": 0.0353
     },
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-15T18:45:03+00:00",
+  "computed_at": "2026-12-15T19:00:06+00:00",
   "inputs_complete": true
 }
