@@ -1,17 +1,17 @@
 {
  "asOf": "2026-12-16",
- "generatedAt": "2026-12-16T21:39:45+00:00",
+ "generatedAt": "2026-12-16T23:11:47+00:00",
  "regime": "risk_off",
  "quadNowcast": null,
  "quadOfficial": null,
- "certainty": 0.196,
+ "certainty": 0.197,
  "threshold": 0.65,
  "dialedIn": false,
  "mode": "regime-agnostic",
  "components": {
   "margin": {
-   "value": 0.096,
-   "score": 0.321,
+   "value": 0.097,
+   "score": 0.322,
    "weight": 0.3
   },
   "stability": {
@@ -41,7 +41,7 @@
   "capped": false
  },
  "why": [
-  "classifier picks risk_off at 49% vs 40% runner-up",
+  "classifier picks risk_off at 49% vs 39% runner-up",
   "4 regime flip(s) in the last 20 sessions",
   "quad nowcast or official quad missing",
   "market regime family 'down' vs quad growth axis \u2192 0.5",
