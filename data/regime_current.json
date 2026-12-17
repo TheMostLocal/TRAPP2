@@ -100,6 +100,94 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-17T13:00:06+00:00",
-  "inputs_complete": true
+  "computed_at": "2026-12-17T13:08:12+00:00",
+  "inputs_complete": true,
+  "transitions": {
+    "1_step": {
+      "expansion": 0.0588,
+      "risk_on_melt_up": 0.0588,
+      "inflation_shock": 0.0588,
+      "recession_fear": 0.0588,
+      "risk_off": 0.5882,
+      "neutral": 0.1765
+    },
+    "5_step": {
+      "expansion": 0.2734,
+      "risk_on_melt_up": 0.1609,
+      "inflation_shock": 0.0398,
+      "recession_fear": 0.0398,
+      "risk_off": 0.1608,
+      "neutral": 0.3252
+    },
+    "20_step": {
+      "expansion": 0.3376,
+      "risk_on_melt_up": 0.1635,
+      "inflation_shock": 0.032,
+      "recession_fear": 0.032,
+      "risk_off": 0.1022,
+      "neutral": 0.3327
+    }
+  },
+  "stationary": {
+    "expansion": 0.3378,
+    "risk_on_melt_up": 0.163,
+    "inflation_shock": 0.032,
+    "recession_fear": 0.032,
+    "risk_off": 0.1022,
+    "neutral": 0.333
+  },
+  "expected_persistence_days": 2.4,
+  "transition_matrix": [
+    [
+      0.7344,
+      0.0312,
+      0.0156,
+      0.0156,
+      0.0156,
+      0.1875
+    ],
+    [
+      0.0857,
+      0.8,
+      0.0286,
+      0.0286,
+      0.0286,
+      0.0286
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.0588,
+      0.0588,
+      0.0588,
+      0.0588,
+      0.5882,
+      0.1765
+    ],
+    [
+      0.1774,
+      0.0161,
+      0.0161,
+      0.0161,
+      0.0645,
+      0.7097
+    ]
+  ],
+  "transition_observation_count": 154,
+  "transition_warning": null,
+  "transitions_computed_at": "2026-12-17T13:08:12+00:00"
 }
