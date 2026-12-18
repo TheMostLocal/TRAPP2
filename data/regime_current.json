@@ -6,7 +6,7 @@
     "macro": -0.073,
     "liquidity": -0.41,
     "volatility": 0.208,
-    "valuation": -0.109,
+    "valuation": -0.108,
     "trend": -0.013,
     "breadth": -0.636,
     "commodity": -0.417,
@@ -25,7 +25,7 @@
   "current_probabilities": {
     "expansion": 0.0041,
     "risk_on_melt_up": 0.0001,
-    "inflation_shock": 0.0612,
+    "inflation_shock": 0.0613,
     "recession_fear": 0.1579,
     "risk_off": 0.4953,
     "neutral": 0.2814
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-18T17:45:08+00:00",
+  "computed_at": "2026-12-18T17:46:09+00:00",
   "inputs_complete": true
 }
