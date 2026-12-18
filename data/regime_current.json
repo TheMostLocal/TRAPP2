@@ -10,7 +10,7 @@
     "trend": -0.013,
     "breadth": -0.636,
     "commodity": -0.417,
-    "crypto": -0.835
+    "crypto": -0.801
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0051,
+    "expansion": 0.0054,
     "risk_on_melt_up": 0.0001,
-    "inflation_shock": 0.061,
-    "recession_fear": 0.137,
-    "risk_off": 0.4781,
-    "neutral": 0.3188
+    "inflation_shock": 0.0617,
+    "recession_fear": 0.1356,
+    "risk_off": 0.4685,
+    "neutral": 0.3288
   },
   "drivers": [
     {
       "signal": "crypto",
-      "score": -0.835,
+      "score": -0.801,
       "confidence": 1.0,
-      "weight": 0.835,
+      "weight": 0.801,
       "direction": "bearish"
     },
     {
@@ -94,12 +94,12 @@
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.3217,
-      "btc_pct_from_50dma": -0.2927,
-      "eth_30d_return": -0.2531,
+      "btc_30d_return": -0.3101,
+      "btc_pct_from_50dma": -0.2715,
+      "eth_30d_return": -0.2127,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-18T13:45:06+00:00",
+  "computed_at": "2026-12-18T14:00:08+00:00",
   "inputs_complete": true
 }
