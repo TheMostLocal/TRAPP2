@@ -30,6 +30,11 @@
       "company": "Rockwell International",
       "start": "1977-01-01",
       "end": "1979-01-01"
+    },
+    {
+      "company": "Apple Inc.",
+      "start": null,
+      "end": null
     }
   ],
   "positions": [],

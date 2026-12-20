@@ -74,9 +74,9 @@
           "engineer"
         ],
         "education": [
-          "Indiana University",
           "Northwestern University",
-          "Rensselaer Polytechnic Institute"
+          "Rensselaer Polytechnic Institute",
+          "Indiana University"
         ],
         "employers": [
           {
@@ -85,14 +85,14 @@
             "end": "2019-01-01"
           },
           {
-            "company": "Amazon",
-            "start": "2019-01-01",
-            "end": "2022-01-01"
-          },
-          {
             "company": "Alto Pharmacy",
             "start": "2022-09-01",
             "end": null
+          },
+          {
+            "company": "Amazon",
+            "start": "2019-01-01",
+            "end": "2022-01-01"
           }
         ],
         "positions": [
@@ -200,9 +200,9 @@
         "education": [
           "Case Western Reserve University",
           "Georgetown University Law Center",
+          "Weatherhead School of Management",
           "Emory University",
-          "Georgetown University",
-          "Weatherhead School of Management"
+          "Georgetown University"
         ],
         "employers": [],
         "positions": [
@@ -370,9 +370,9 @@
           "chief executive officer"
         ],
         "education": [
-          "Colgate University",
+          "Harvard University",
           "Harvard Business School",
-          "Harvard University"
+          "Colgate University"
         ],
         "employers": [
           {
@@ -467,8 +467,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ginni%20Rometty%20at%20the%20Fortune%20MPW%20Summit%20in%202011.jpg",
         "occupations": [
           "computer scientist",
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Robert R. McCormick School of Engineering and Applied Science",

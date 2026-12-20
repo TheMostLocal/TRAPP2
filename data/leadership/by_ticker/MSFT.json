@@ -103,9 +103,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "accountant",
+          "business executive",
           "manager",
-          "business executive"
+          "accountant"
         ],
         "education": [],
         "employers": [
@@ -157,8 +157,8 @@
         "birthPlace": "Jersey City",
         "image": null,
         "occupations": [
-          "manager",
-          "entrepreneur"
+          "entrepreneur",
+          "manager"
         ],
         "education": [
           "University of Chicago",
@@ -200,8 +200,8 @@
           "executive"
         ],
         "education": [
-          "University of Oxford",
-          "St Swithun's School"
+          "St Swithun's School",
+          "University of Oxford"
         ],
         "employers": [
           {
@@ -307,10 +307,10 @@
         "occupations": [
           "consultant",
           "podcaster",
-          "financier",
           "investor",
-          "businessperson",
+          "financier",
           "entrepreneur",
+          "businessperson",
           "writer"
         ],
         "education": [
@@ -372,8 +372,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Scharf%20in%202020.png",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Johns Hopkins University",

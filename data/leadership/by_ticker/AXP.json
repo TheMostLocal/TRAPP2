@@ -14,8 +14,8 @@
         "birthPlace": "Astoria",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Yale University"
@@ -59,8 +59,8 @@
         "birthPlace": "Little Rock",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Phillips%20makes%20the%20introductions.jpg",
         "occupations": [
-          "military officer",
-          "businessperson"
+          "businessperson",
+          "military officer"
         ],
         "education": [
           "New York Law School",
@@ -191,8 +191,8 @@
         "birthPlace": "Astoria",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Yale University"
@@ -380,6 +380,7 @@
         "birthPlace": "Harrison",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Chernin%20-%20World%20Economic%20Forum%20Annual%20Meeting%20Davos%202009.jpg",
         "occupations": [
+          "television producer",
           "film producer",
           "financier",
           "television producer",

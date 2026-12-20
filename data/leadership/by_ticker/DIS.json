@@ -260,24 +260,99 @@
       "role_at_company": "Board Member",
       "source_field": "board",
       "career": {
-        "qid": "Q109773654",
-        "name": "Amy Chang",
-        "dateOfBirth": null,
-        "birthPlace": null,
-        "image": null,
+        "qid": "Q86408516",
+        "name": "Bob Chapek",
+        "dateOfBirth": "1960-01-01",
+        "birthPlace": "Hammond",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Chapek%20%2849607223226%29%20%28cropped%29.jpg",
         "occupations": [
           "businessperson",
           "board member"
         ],
         "education": [
-          "Stanford University"
+          "Indiana University Bloomington",
+          "Michigan State University",
+          "Eli Broad College of Business",
+          "Clark High School"
+        ],
+        "employers": [
+          {
+            "company": "The Walt Disney Company",
+            "start": "1993-01-01",
+            "end": "2022-11-20"
+          }
+        ],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2020-02-25",
+            "end": "2022-11-20"
+          },
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": "2015-02-23",
+            "end": "2020-02-25"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q1900344",
+      "name": "Mark Parker",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q1900344",
+        "name": "Mark Parker",
+        "dateOfBirth": "1955-10-21",
+        "birthPlace": "Poughkeepsie",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Parker%20-%20World%20Economic%20Forum%202008.jpg",
+        "occupations": [
+          "director",
+          "entrepreneur"
+        ],
+        "education": [
+          "Westhill High School",
+          "Pennsylvania State University"
+        ],
+        "employers": [
+          {
+            "company": "Nike",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q535362",
+      "name": "Susan Arnold",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q535362",
+        "name": "Susan Arnold",
+        "dateOfBirth": "1954-03-08",
+        "birthPlace": "Pittsburgh",
+        "image": null,
+        "occupations": [
+          "businessperson",
+          "manager"
+        ],
+        "education": [
+          "University of Pennsylvania",
+          "Joseph M. Katz Graduate School of Business",
+          "University of Pittsburgh"
         ],
         "employers": [],
         "positions": [
           {
-            "title": "board of directors member",
+            "title": "chairperson of the executive board",
             "company": null,
-            "start": "2017-01-01",
+            "start": "2021-01-01",
             "end": null
           }
         ]

@@ -169,9 +169,9 @@
         "education": [
           "Case Western Reserve University",
           "Georgetown University Law Center",
+          "Weatherhead School of Management",
           "Emory University",
-          "Georgetown University",
-          "Weatherhead School of Management"
+          "Georgetown University"
         ],
         "employers": [],
         "positions": [
@@ -208,8 +208,8 @@
         "birthPlace": "Medford",
         "image": null,
         "occupations": [
-          "manager",
-          "chief executive officer"
+          "chief executive officer",
+          "manager"
         ],
         "education": [
           "Portland State University"
@@ -340,10 +340,10 @@
           "businessperson"
         ],
         "education": [
-          "USC Gould School of Law",
-          "Georgetown University Law Center",
           "Columbia University",
-          "University of Southern California"
+          "University of Southern California",
+          "USC Gould School of Law",
+          "Georgetown University Law Center"
         ],
         "employers": [],
         "positions": [
@@ -507,13 +507,13 @@
         ],
         "employers": [
           {
-            "company": "University of California, San Francisco",
-            "start": null,
+            "company": "University of California, Berkeley",
+            "start": "2002-01-01",
             "end": null
           },
           {
-            "company": "University of California, Berkeley",
-            "start": "2002-01-01",
+            "company": "University of California, San Francisco",
+            "start": null,
             "end": null
           },
           {
@@ -748,9 +748,9 @@
           "businessperson"
         ],
         "education": [
-          "Syracuse University",
           "Michigan State University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Syracuse University"
         ],
         "employers": [
           {

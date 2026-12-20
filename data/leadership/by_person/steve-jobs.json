@@ -23,17 +23,17 @@
   ],
   "employers": [
     {
+      "company": "NeXT",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Atari, Inc.",
       "start": null,
       "end": null
     },
     {
       "company": "Apple Inc.",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "NeXT",
       "start": null,
       "end": null
     },

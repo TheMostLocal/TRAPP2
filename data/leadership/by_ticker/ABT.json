@@ -63,8 +63,8 @@
           "business executive"
         ],
         "education": [
-          "Culver Academies",
-          "Stanford University"
+          "Stanford University",
+          "Culver Academies"
         ],
         "employers": [
           {
@@ -332,9 +332,9 @@
           "engineer"
         ],
         "education": [
-          "University of Southern California",
           "University of Wisconsin\u2013Stevens Point",
-          "University of Minnesota"
+          "University of Minnesota",
+          "University of Southern California"
         ],
         "employers": [
           {
@@ -385,13 +385,13 @@
           "military officer"
         ],
         "education": [
-          "Hampton High School",
-          "Embry\u2013Riddle Aeronautical University",
-          "National Defense University",
-          "Virginia Military Institute",
           "Syracuse University",
           "George Washington University",
-          "Air University"
+          "Air University",
+          "National Defense University",
+          "Virginia Military Institute",
+          "Hampton High School",
+          "Embry\u2013Riddle Aeronautical University"
         ],
         "employers": [],
         "positions": [

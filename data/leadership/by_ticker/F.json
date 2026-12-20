@@ -14,12 +14,12 @@
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Georgetown University",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Georgetown University"
         ],
         "employers": [
           {
@@ -243,12 +243,12 @@
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Georgetown University",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Georgetown University"
         ],
         "employers": [
           {
@@ -367,6 +367,7 @@
           "business executive"
         ],
         "education": [
+          "Harvard College",
           "Yale School of Management",
           "Hotchkiss School",
           "Yale Law School",
@@ -491,10 +492,10 @@
           "ambassador"
         ],
         "education": [
-          "National Taiwan Normal University",
-          "University of Utah",
           "Highland High School",
-          "The Wharton School"
+          "The Wharton School",
+          "National Taiwan Normal University",
+          "University of Utah"
         ],
         "employers": [],
         "positions": [

@@ -112,8 +112,8 @@
           "businessperson"
         ],
         "education": [
-          "Georgia Tech",
           "Harvard Business School",
+          "Georgia Tech",
           "Harvard University"
         ],
         "employers": [
@@ -146,10 +146,10 @@
           "businessperson"
         ],
         "education": [
-          "Columbia Business School",
-          "University of Alabama",
           "Harvard Business School",
-          "Columbia University"
+          "Columbia University",
+          "Columbia Business School",
+          "University of Alabama"
         ],
         "employers": [
           {
@@ -201,6 +201,11 @@
           "University of Southern California"
         ],
         "employers": [
+          {
+            "company": "Massachusetts Institute of Technology",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Imperial College London",
             "start": null,
@@ -375,6 +380,11 @@
             "company": "Rockwell International",
             "start": "1977-01-01",
             "end": "1979-01-01"
+          },
+          {
+            "company": "Apple Inc.",
+            "start": null,
+            "end": null
           }
         ],
         "positions": []

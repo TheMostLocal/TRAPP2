@@ -304,16 +304,17 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak.jpg",
         "occupations": [
           "programmer",
+          "engineer",
           "electronics technician",
           "inventor",
           "entrepreneur",
-          "engineer",
           "computer scientist",
           "businessperson",
           "teacher",
           "actor"
         ],
         "education": [
+          "Homestead High School",
           "University of Colorado",
           "De Anza College",
           "University of Colorado Boulder",
@@ -375,17 +376,17 @@
         ],
         "employers": [
           {
+            "company": "NeXT",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Atari, Inc.",
             "start": null,
             "end": null
           },
           {
             "company": "Apple Inc.",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "NeXT",
             "start": null,
             "end": null
           },

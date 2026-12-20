@@ -155,6 +155,9 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
+          "professor",
+          "computer scientist",
+          "scientist",
           "entrepreneur",
           "professor",
           "computer scientist",
@@ -163,8 +166,8 @@
           "writer"
         ],
         "education": [
-          "University of California, Berkeley",
-          "City University of New York"
+          "City University of New York",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -240,10 +243,10 @@
           "chief executive officer"
         ],
         "education": [
-          "Binghamton University",
-          "University at Buffalo",
           "State University of New York at Buffalo School of Management",
-          "Corcoran High School"
+          "Corcoran High School",
+          "Binghamton University",
+          "University at Buffalo"
         ],
         "employers": [],
         "positions": []
@@ -301,8 +304,8 @@
           "businessperson"
         ],
         "education": [
-          "Grinnell College",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Grinnell College"
         ],
         "employers": [
           {
@@ -326,8 +329,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of California, Berkeley"
@@ -476,8 +479,8 @@
             "end": null
           },
           {
-            "company": "Stanford University",
-            "start": null,
+            "company": "Princeton University",
+            "start": "2020-01-01",
             "end": null
           },
           {
@@ -648,6 +651,9 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
+          "professor",
+          "computer scientist",
+          "scientist",
           "entrepreneur",
           "professor",
           "computer scientist",
@@ -656,8 +662,8 @@
           "writer"
         ],
         "education": [
-          "University of California, Berkeley",
-          "City University of New York"
+          "City University of New York",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -750,8 +756,8 @@
           "businessperson"
         ],
         "education": [
-          "Grinnell College",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Grinnell College"
         ],
         "employers": [
           {

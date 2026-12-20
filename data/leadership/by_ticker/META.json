@@ -15,10 +15,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
+          "computer scientist",
+          "entrepreneur",
           "philanthropist",
           "computer scientist",
           "programmer",
-          "entrepreneur",
           "chief executive officer"
         ],
         "education": [
@@ -132,8 +133,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard University",
-          "Lynbrook High School"
+          "Lynbrook High School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -175,17 +176,17 @@
             "end": null
           },
           {
+            "company": "General Motors",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Commodore International",
             "start": "1992-01-01",
             "end": "1994-01-01"
           },
           {
             "company": "PepsiCo",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "General Motors",
             "start": null,
             "end": null
           },
@@ -282,8 +283,8 @@
         "birthPlace": "Acton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Drew%20Houston.jpg",
         "occupations": [
-          "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Massachusetts Institute of Technology",
@@ -312,8 +313,8 @@
         "birthPlace": "Logan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Kimmitt%2C%20official%20Treasury%20photo.jpg",
         "occupations": [
-          "diplomat",
-          "politician"
+          "politician",
+          "diplomat"
         ],
         "education": [
           "Georgetown University Law Center",
@@ -491,13 +492,14 @@
         "occupations": [
           "venture capitalist",
           "blogger",
+          "venture capitalist",
           "programmer",
           "software engineer",
           "investor",
           "inventor",
           "entrepreneur",
           "computer scientist",
-          "engineer"
+          "entrepreneur"
         ],
         "education": [
           "New Lisbon High School",
@@ -538,10 +540,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
+          "computer scientist",
+          "entrepreneur",
           "philanthropist",
           "computer scientist",
           "programmer",
-          "entrepreneur",
           "chief executive officer"
         ],
         "education": [
@@ -610,10 +613,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
+          "computer scientist",
+          "entrepreneur",
           "philanthropist",
           "computer scientist",
           "programmer",
-          "entrepreneur",
           "chief executive officer"
         ],
         "education": [

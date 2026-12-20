@@ -8,12 +8,12 @@
     "businessperson"
   ],
   "education": [
-    "Indian Institute of Management Calcutta",
-    "University of Madras",
+    "Yale University",
     "Yale School of Management",
     "Holy Angels Anglo Indian Higher Secondary School",
     "Madras Christian College",
-    "Yale University"
+    "Indian Institute of Management Calcutta",
+    "University of Madras"
   ],
   "employers": [
     {
@@ -37,8 +37,8 @@
       "end": null
     },
     {
-      "company": "Boston Consulting Group",
-      "start": null,
+      "company": "Amazon",
+      "start": "2019-01-01",
       "end": null
     },
     {

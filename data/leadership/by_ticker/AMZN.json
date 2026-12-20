@@ -68,6 +68,11 @@
         ],
         "employers": [
           {
+            "company": "First International Telecom",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "D.E. Shaw",
             "start": "1990-01-01",
             "end": "1994-01-01"
@@ -81,11 +86,6 @@
             "company": "Bankers Trust",
             "start": "1988-01-01",
             "end": "1990-01-01"
-          },
-          {
-            "company": "First International Telecom",
-            "start": null,
-            "end": null
           }
         ],
         "positions": [
@@ -334,8 +334,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "university teacher",
           "academic",
+          "university teacher",
           "executive",
           "dean",
           "computer scientist"
@@ -370,10 +370,10 @@
           "computer scientist"
         ],
         "education": [
-          "Cornell University",
           "Horace Mann School",
           "Cornell University College of Engineering",
-          "Colorado State University"
+          "Colorado State University",
+          "Cornell University"
         ],
         "employers": [
           {
@@ -580,8 +580,8 @@
     {
       "qid": "Q312556",
       "name": "Jeff Bezos",
-      "role_at_company": "Founder",
-      "source_field": "founders",
+      "role_at_company": "Board Member",
+      "source_field": "board",
       "career": {
         "qid": "Q312556",
         "name": "Jeff Bezos",
@@ -602,6 +602,11 @@
         ],
         "employers": [
           {
+            "company": "First International Telecom",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "D.E. Shaw",
             "start": "1990-01-01",
             "end": "1994-01-01"
@@ -615,11 +620,142 @@
             "company": "Bankers Trust",
             "start": "1988-01-01",
             "end": "1990-01-01"
+          }
+        ],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1996-05-01",
+            "end": "2021-07-05"
           },
+          {
+            "title": "chairperson of the executive board",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q264913",
+      "name": "Indra Nooyi",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q264913",
+        "name": "Indra Nooyi",
+        "dateOfBirth": "1955-09-28",
+        "birthPlace": "Chennai",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/IndraNooyiDavos2010ver2.jpg",
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "Yale University",
+          "Yale School of Management",
+          "Holy Angels Anglo Indian Higher Secondary School",
+          "Madras Christian College",
+          "Indian Institute of Management Calcutta",
+          "University of Madras"
+        ],
+        "employers": [
+          {
+            "company": "PepsiCo",
+            "start": "1994-01-01",
+            "end": "2018-01-01"
+          },
+          {
+            "company": "Motorola",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Johnson & Johnson",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Amazon",
+            "start": "2019-01-01",
+            "end": null
+          },
+          {
+            "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "ABB Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Booz Allen Hamilton",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2006-01-01",
+            "end": "2018-01-01"
+          },
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "2001-01-01",
+            "end": "2006-01-01"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q312556",
+      "name": "Jeff Bezos",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q312556",
+        "name": "Jeff Bezos",
+        "dateOfBirth": "1964-01-12",
+        "birthPlace": "Albuquerque",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jeff%20Bezos%20at%20Amazon%20Spheres%20Grand%20Opening%20in%20Seattle%20-%202018%20%2839074799225%29%20%28cropped%29.jpg",
+        "occupations": [
+          "programmer",
+          "commercial astronaut",
+          "computer scientist",
+          "entrepreneur",
+          "business oligarch"
+        ],
+        "education": [
+          "Miami Palmetto High School",
+          "Princeton University",
+          "River Oaks Elementary School"
+        ],
+        "employers": [
           {
             "company": "First International Telecom",
             "start": null,
             "end": null
+          },
+          {
+            "company": "D.E. Shaw",
+            "start": "1990-01-01",
+            "end": "1994-01-01"
+          },
+          {
+            "company": "Amazon",
+            "start": "1994-07-05",
+            "end": null
+          },
+          {
+            "company": "Bankers Trust",
+            "start": "1988-01-01",
+            "end": "1990-01-01"
           }
         ],
         "positions": [
