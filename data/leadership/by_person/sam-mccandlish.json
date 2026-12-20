@@ -1,0 +1,25 @@
+{
+  "qid": "Q105285886",
+  "name": "Sam McCandlish",
+  "dateOfBirth": "1990-01-07",
+  "birthPlace": null,
+  "image": null,
+  "occupations": [
+    "theoretical physicist",
+    "artificial intelligence researcher"
+  ],
+  "education": [
+    "Stanford University"
+  ],
+  "employers": [
+    {
+      "company": "Anthropic",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ANT"
+  ]
+}

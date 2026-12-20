@@ -1,29 +1,19 @@
 {
-  "qid": "Q50300377",
+  "qid": "Q4953873",
   "name": "Brad Smith",
-  "dateOfBirth": "1959-01-17",
-  "birthPlace": "Milwaukee",
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Smith%20-%20Microsoft%20-%2001.jpg",
+  "dateOfBirth": "1964-04-06",
+  "birthPlace": "Kenova",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20D.%20Smith%20at%20Web%20Summit%202014.jpg",
   "occupations": [
-    "jurist",
-    "businessperson",
-    "lawyer"
+    "business executive"
   ],
   "education": [
-    "Appleton West High School",
-    "Graduate Institute of International Studies",
-    "Columbia Law School",
-    "Princeton University"
+    "Aquinas College",
+    "Marshall University"
   ],
-  "employers": [
-    {
-      "company": "Microsoft",
-      "start": null,
-      "end": null
-    }
-  ],
+  "employers": [],
   "positions": [],
   "currentTickers": [
-    "NFLX"
+    "AMZN"
   ]
 }

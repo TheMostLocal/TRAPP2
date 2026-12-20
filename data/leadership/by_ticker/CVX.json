@@ -1,6 +1,6 @@
 {
   "ticker": "CVX",
-  "fetchedAt": "2026-12-06T16:02:36.208199Z",
+  "fetchedAt": "2026-12-20T11:55:21.768913Z",
   "people": [
     {
       "qid": "Q48562446",
@@ -29,116 +29,6 @@
           }
         ],
         "positions": []
-      }
-    },
-    {
-      "qid": "Q466993",
-      "name": "Dambisa Moyo, Baroness Moyo",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q466993",
-        "name": "Dambisa Moyo, Baroness Moyo",
-        "dateOfBirth": "1969-02-02",
-        "birthPlace": "Lusaka",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dambisa%20Moyo.jpg",
-        "occupations": [
-          "writer",
-          "economist"
-        ],
-        "education": [
-          "Kogod School of Business",
-          "St Antony's College",
-          "American University",
-          "John F. Kennedy School of Government",
-          "University of Oxford",
-          "Harvard University"
-        ],
-        "employers": [
-          {
-            "company": "World Bank",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2016-10-01",
-            "end": null
-          },
-          {
-            "title": "member of the House of Lords",
-            "company": null,
-            "start": "2022-11-08",
-            "end": null
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2018-08-12",
-            "end": "2023-05-09"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q11607",
-      "name": "Jon Meade Huntsman Jr.",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q11607",
-        "name": "Jon Meade Huntsman Jr.",
-        "dateOfBirth": "1960-03-26",
-        "birthPlace": "Palo Alto",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Jon%20Huntsman.jpg",
-        "occupations": [
-          "missionary",
-          "politician",
-          "diplomat",
-          "governor",
-          "ambassador"
-        ],
-        "education": [
-          "National Taiwan Normal University",
-          "University of Utah",
-          "Highland High School",
-          "The Wharton School"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "United States Ambassador to Singapore",
-            "company": null,
-            "start": "1992-08-11",
-            "end": "1993-06-15"
-          },
-          {
-            "title": "United States Ambassador to China",
-            "company": null,
-            "start": "2009-08-11",
-            "end": "2011-04-30"
-          },
-          {
-            "title": "Governor of Utah",
-            "company": null,
-            "start": "2005-01-03",
-            "end": "2009-08-11"
-          },
-          {
-            "title": "United States Ambassador to the Russian Federation",
-            "company": null,
-            "start": "2017-10-03",
-            "end": "2019-10-03"
-          }
-        ]
       }
     },
     {
@@ -177,9 +67,9 @@
           "businessperson"
         ],
         "education": [
-          "University of Michigan Law School",
           "University of Michigan",
-          "Wesleyan University"
+          "Wesleyan University",
+          "University of Michigan Law School"
         ],
         "employers": [],
         "positions": []
@@ -200,8 +90,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Harvard University",
-          "Harvard Law School"
+          "Harvard Law School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -222,8 +112,8 @@
           "businessperson"
         ],
         "education": [
-          "Georgia Tech",
           "Harvard Business School",
+          "Georgia Tech",
           "Harvard University"
         ],
         "employers": [
@@ -256,10 +146,10 @@
           "businessperson"
         ],
         "education": [
-          "Columbia Business School",
-          "University of Alabama",
           "Harvard Business School",
-          "Columbia University"
+          "Columbia University",
+          "Columbia Business School",
+          "University of Alabama"
         ],
         "employers": [
           {
@@ -303,14 +193,19 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Gast%20%28born%201958%29%20at%20Technology%20Governance%20Outlook%20II.png",
         "occupations": [
           "chemical engineer",
-          "academic administrator",
-          "chemist"
+          "chemist",
+          "academic administrator"
         ],
         "education": [
-          "University of Southern California",
-          "Princeton University"
+          "Princeton University",
+          "University of Southern California"
         ],
         "employers": [
+          {
+            "company": "Massachusetts Institute of Technology",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Imperial College London",
             "start": null,
@@ -318,11 +213,6 @@
           },
           {
             "company": "Stanford University",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Massachusetts Institute of Technology",
             "start": null,
             "end": null
           }
@@ -466,9 +356,9 @@
         "education": [
           "Bronx High School of Science",
           "Franklin & Marshall College",
-          "USC Viterbi School of Engineering",
           "University of Pittsburgh",
-          "University of Southern California"
+          "University of Southern California",
+          "USC Viterbi School of Engineering"
         ],
         "employers": [
           {
@@ -480,9 +370,124 @@
             "company": "Rockwell International",
             "start": "1977-01-01",
             "end": "1979-01-01"
+          },
+          {
+            "company": "Apple Inc.",
+            "start": null,
+            "end": null
           }
         ],
         "positions": []
+      }
+    },
+    {
+      "qid": "Q466993",
+      "name": "Dambisa Moyo, Baroness Moyo",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q466993",
+        "name": "Dambisa Moyo, Baroness Moyo",
+        "dateOfBirth": "1969-02-02",
+        "birthPlace": "Lusaka",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dambisa%20Moyo.jpg",
+        "occupations": [
+          "economist",
+          "writer"
+        ],
+        "education": [
+          "John F. Kennedy School of Government",
+          "Kogod School of Business",
+          "St Antony's College",
+          "American University",
+          "University of Oxford",
+          "Harvard University"
+        ],
+        "employers": [
+          {
+            "company": "World Bank",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2016-10-01",
+            "end": null
+          },
+          {
+            "title": "member of the House of Lords",
+            "company": null,
+            "start": "2022-11-08",
+            "end": null
+          },
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2018-08-12",
+            "end": "2023-05-09"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q11607",
+      "name": "Jon Meade Huntsman Jr.",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q11607",
+        "name": "Jon Meade Huntsman Jr.",
+        "dateOfBirth": "1960-03-26",
+        "birthPlace": "Palo Alto",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Jon%20Huntsman.jpg",
+        "occupations": [
+          "missionary",
+          "diplomat",
+          "politician",
+          "ambassador",
+          "governor"
+        ],
+        "education": [
+          "Highland High School",
+          "The Wharton School",
+          "National Taiwan Normal University",
+          "University of Utah"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "United States Ambassador to Singapore",
+            "company": null,
+            "start": "1992-08-11",
+            "end": "1993-06-15"
+          },
+          {
+            "title": "United States Ambassador to China",
+            "company": null,
+            "start": "2009-08-11",
+            "end": "2011-04-30"
+          },
+          {
+            "title": "Governor of Utah",
+            "company": null,
+            "start": "2005-01-03",
+            "end": "2009-08-11"
+          },
+          {
+            "title": "United States Ambassador to the Russian Federation",
+            "company": null,
+            "start": "2017-10-03",
+            "end": "2019-10-03"
+          }
+        ]
       }
     }
   ]

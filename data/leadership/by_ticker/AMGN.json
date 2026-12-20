@@ -1,5 +1,35 @@
 {
   "ticker": "AMGN",
-  "fetchedAt": "2026-12-06T16:02:36.194810Z",
-  "people": []
+  "fetchedAt": "2026-12-20T11:55:21.754059Z",
+  "people": [
+    {
+      "qid": "Q17180532",
+      "name": "Robert A. Bradway",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q17180532",
+        "name": "Robert A. Bradway",
+        "dateOfBirth": "1963-01-01",
+        "birthPlace": null,
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20A.%20Bradway.jpg",
+        "occupations": [
+          "businessperson"
+        ],
+        "education": [
+          "Amherst College",
+          "Harvard Business School",
+          "Harvard University"
+        ],
+        "employers": [
+          {
+            "company": "Amgen",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
 }

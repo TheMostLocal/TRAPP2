@@ -1,0 +1,28 @@
+{
+  "qid": "Q38589106",
+  "name": "Vasant Narasimhan",
+  "dateOfBirth": "1976-01-01",
+  "birthPlace": "Pittsburgh",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Global%20Investment%20Game%20Changers%20Summit%20I%202018%20%2844788377434%29.jpg",
+  "occupations": [
+    "business manager",
+    "chief executive officer",
+    "physician"
+  ],
+  "education": [
+    "University of Chicago",
+    "John F. Kennedy School of Government",
+    "Harvard Medical School"
+  ],
+  "employers": [
+    {
+      "company": "Novartis",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ANT"
+  ]
+}

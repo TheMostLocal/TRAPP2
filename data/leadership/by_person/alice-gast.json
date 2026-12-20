@@ -6,14 +6,19 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alice%20Gast%20%28born%201958%29%20at%20Technology%20Governance%20Outlook%20II.png",
   "occupations": [
     "chemical engineer",
-    "academic administrator",
-    "chemist"
+    "chemist",
+    "academic administrator"
   ],
   "education": [
-    "University of Southern California",
-    "Princeton University"
+    "Princeton University",
+    "University of Southern California"
   ],
   "employers": [
+    {
+      "company": "Massachusetts Institute of Technology",
+      "start": null,
+      "end": null
+    },
     {
       "company": "Imperial College London",
       "start": null,
@@ -21,11 +26,6 @@
     },
     {
       "company": "Stanford University",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Massachusetts Institute of Technology",
       "start": null,
       "end": null
     }

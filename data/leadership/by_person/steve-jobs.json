@@ -3,18 +3,18 @@
   "name": "Steve Jobs",
   "dateOfBirth": "1955-02-24",
   "birthPlace": "San Francisco",
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20with%20red%20shawl%20edit.jpg",
   "occupations": [
+    "film producer",
+    "financier",
+    "technology entrepreneur",
     "founder",
     "designer",
-    "technology entrepreneur",
-    "film producer",
     "general manager",
     "executive producer",
-    "financier",
     "computer scientist",
-    "inventor",
-    "entrepreneur"
+    "entrepreneur",
+    "inventor"
   ],
   "education": [
     "Homestead High School",
@@ -22,6 +22,11 @@
     "De Anza College"
   ],
   "employers": [
+    {
+      "company": "NeXT",
+      "start": null,
+      "end": null
+    },
     {
       "company": "Atari, Inc.",
       "start": null,
@@ -33,17 +38,7 @@
       "end": null
     },
     {
-      "company": "NeXT",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "Pixar",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Atari, Inc.",
       "start": null,
       "end": null
     }

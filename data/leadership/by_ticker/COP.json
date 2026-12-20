@@ -1,6 +1,6 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T16:02:36.204529Z",
+  "fetchedAt": "2026-12-20T11:55:21.765066Z",
   "people": [
     {
       "qid": "Q7384237",
@@ -159,8 +159,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Harvard University",
-          "Stanford University"
+          "Stanford University",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -181,8 +181,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "The Wharton School"
+          "The Wharton School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -246,8 +246,8 @@
           "lawyer"
         ],
         "education": [
-          "Harvard Law School",
           "University of Toronto",
+          "Harvard Law School",
           "Stanford University"
         ],
         "employers": [
@@ -289,10 +289,10 @@
         "birthPlace": "Pinehurst",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ADM%20William%20H.%20McRaven%202012.jpg",
         "occupations": [
-          "university teacher",
-          "author",
           "admiral",
-          "military officer"
+          "university teacher",
+          "military officer",
+          "author"
         ],
         "education": [
           "Naval Postgraduate School",
@@ -302,14 +302,14 @@
         ],
         "employers": [
           {
-            "company": "University of Texas System",
-            "start": "2015-01-01",
-            "end": "2018-01-01"
-          },
-          {
             "company": "United States Navy",
             "start": "1977-01-01",
             "end": "2014-01-01"
+          },
+          {
+            "company": "University of Texas System",
+            "start": "2015-01-01",
+            "end": "2018-01-01"
           }
         ],
         "positions": []

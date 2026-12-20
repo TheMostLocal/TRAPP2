@@ -1,6 +1,6 @@
 {
   "ticker": "CSCO",
-  "fetchedAt": "2026-12-06T16:02:36.206512Z",
+  "fetchedAt": "2026-12-20T11:55:21.767165Z",
   "people": [
     {
       "qid": "Q21041473",
@@ -60,11 +60,6 @@
         ],
         "employers": [
           {
-            "company": "Cisco",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Stratus Technologies",
             "start": null,
             "end": null
@@ -76,6 +71,11 @@
           },
           {
             "company": "Honeywell",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Cisco",
             "start": null,
             "end": null
           },
@@ -100,15 +100,15 @@
         "birthPlace": "Cleveland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20T.%20Chambers%20World%20Economic%20Forum%202013.jpg",
         "occupations": [
-          "entrepreneur",
-          "computer scientist"
+          "computer scientist",
+          "entrepreneur"
         ],
         "education": [
           "Indiana University",
           "Indiana University Kelley School of Business",
-          "West Virginia University College of Law",
           "Duke University",
-          "West Virginia University"
+          "West Virginia University",
+          "West Virginia University College of Law"
         ],
         "employers": [
           {
@@ -250,11 +250,6 @@
         ],
         "employers": [
           {
-            "company": "Forest Laboratories",
-            "start": "2010-01-01",
-            "end": "2014-01-01"
-          },
-          {
             "company": "Actavis",
             "start": null,
             "end": null
@@ -273,6 +268,11 @@
             "company": "Bausch & Lomb",
             "start": null,
             "end": null
+          },
+          {
+            "company": "Forest Laboratories",
+            "start": "2010-01-01",
+            "end": "2014-01-01"
           }
         ],
         "positions": []
@@ -322,7 +322,7 @@
         "qid": "Q18207172",
         "name": "Lisa Su",
         "dateOfBirth": "1969-11-07",
-        "birthPlace": "Tainan County",
+        "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SXSW-2024-alih-OB7A0861-Lisa%20Su.jpg",
         "occupations": [
           "electrical engineer",

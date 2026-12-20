@@ -1,51 +1,7 @@
 {
   "ticker": "DIS",
-  "fetchedAt": "2026-12-06T16:02:36.209978Z",
+  "fetchedAt": "2026-12-20T11:55:21.770717Z",
   "people": [
-    {
-      "qid": "Q86408516",
-      "name": "Bob Chapek",
-      "role_at_company": "Chief Executive Officer",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q86408516",
-        "name": "Bob Chapek",
-        "dateOfBirth": "1960-01-01",
-        "birthPlace": "Hammond",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Chapek%20%2849607223226%29%20%28cropped%29.jpg",
-        "occupations": [
-          "businessperson",
-          "business executive"
-        ],
-        "education": [
-          "Eli Broad College of Business",
-          "Clark High School",
-          "Indiana University Bloomington",
-          "Michigan State University"
-        ],
-        "employers": [
-          {
-            "company": "The Walt Disney Company",
-            "start": "1993-01-01",
-            "end": "2022-11-20"
-          }
-        ],
-        "positions": [
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2020-02-25",
-            "end": "2022-11-20"
-          },
-          {
-            "title": "chairperson",
-            "company": null,
-            "start": "2015-02-23",
-            "end": "2020-02-25"
-          }
-        ]
-      }
-    },
     {
       "qid": "Q69598904",
       "name": "Josh D'Amaro",
@@ -94,136 +50,6 @@
       }
     },
     {
-      "qid": "Q727953",
-      "name": "Michael Eisner",
-      "role_at_company": "Chief Executive Officer",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q727953",
-        "name": "Michael Eisner",
-        "dateOfBirth": "1942-03-07",
-        "birthPlace": "Mount Kisco",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MichaelEisnerOct10.jpg",
-        "occupations": [
-          "businessperson",
-          "chief executive officer",
-          "entrepreneur"
-        ],
-        "education": [
-          "Lawrenceville School",
-          "The Center for Early Education",
-          "Allen-Stevenson School",
-          "Denison University"
-        ],
-        "employers": [
-          {
-            "company": "Paramount Pictures",
-            "start": "1976-01-01",
-            "end": "1984-01-01"
-          },
-          {
-            "company": "American Broadcasting Company",
-            "start": "1966-01-01",
-            "end": "1976-01-01"
-          },
-          {
-            "company": "The Walt Disney Company",
-            "start": "1984-01-01",
-            "end": "2005-01-01"
-          }
-        ],
-        "positions": [
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "1984-09-22",
-            "end": "2005-09-30"
-          },
-          {
-            "title": "chairperson",
-            "company": null,
-            "start": "1984-09-22",
-            "end": "2004-03-03"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q532423",
-      "name": "Bob Iger",
-      "role_at_company": "Chief Executive Officer",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q532423",
-        "name": "Bob Iger",
-        "dateOfBirth": "1951-02-10",
-        "birthPlace": "Oceanside",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2018%20Bob%20Iger%20%28cropped%29.jpg",
-        "occupations": [
-          "entrepreneur",
-          "television producer",
-          "film producer",
-          "business executive",
-          "businessperson"
-        ],
-        "education": [
-          "The Center for Early Education",
-          "Roy H. Park School of Communications",
-          "Oceanside High School",
-          "Ithaca College"
-        ],
-        "employers": [
-          {
-            "company": "American Broadcasting Company",
-            "start": "1974-01-01",
-            "end": "1999-02-25"
-          },
-          {
-            "company": "The Walt Disney Company",
-            "start": "2022-11-20",
-            "end": "2026-12-31"
-          },
-          {
-            "company": "The Walt Disney Company",
-            "start": "1996-01-01",
-            "end": "2021-12-31"
-          }
-        ],
-        "positions": [
-          {
-            "title": "chairperson",
-            "company": null,
-            "start": "2012-01-01",
-            "end": "2021-01-01"
-          },
-          {
-            "title": "chief operating officer",
-            "company": null,
-            "start": "2000-01-01",
-            "end": "2005-01-01"
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2005-10-01",
-            "end": "2020-02-25"
-          },
-          {
-            "title": "president",
-            "company": null,
-            "start": "1989-01-01",
-            "end": "1992-01-01"
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2022-11-20",
-            "end": "2026-03-17"
-          }
-        ]
-      }
-    },
-    {
       "qid": "Q535362",
       "name": "Susan Arnold",
       "role_at_company": "Chairperson",
@@ -235,8 +61,8 @@
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
-          "manager",
-          "businessperson"
+          "businessperson",
+          "manager"
         ],
         "education": [
           "University of Pennsylvania",
@@ -250,184 +76,6 @@
             "company": null,
             "start": "2021-01-01",
             "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q1900344",
-      "name": "Mark Parker",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q1900344",
-        "name": "Mark Parker",
-        "dateOfBirth": "1955-10-21",
-        "birthPlace": "Poughkeepsie",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Parker%20-%20World%20Economic%20Forum%202008.jpg",
-        "occupations": [
-          "entrepreneur",
-          "director"
-        ],
-        "education": [
-          "Westhill High School",
-          "Pennsylvania State University"
-        ],
-        "employers": [
-          {
-            "company": "Nike",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": []
-      }
-    },
-    {
-      "qid": "Q535362",
-      "name": "Susan Arnold",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q535362",
-        "name": "Susan Arnold",
-        "dateOfBirth": "1954-03-08",
-        "birthPlace": "Pittsburgh",
-        "image": null,
-        "occupations": [
-          "manager",
-          "businessperson"
-        ],
-        "education": [
-          "University of Pennsylvania",
-          "Joseph M. Katz Graduate School of Business",
-          "University of Pittsburgh"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "chairperson of the executive board",
-            "company": null,
-            "start": "2021-01-01",
-            "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q450628",
-      "name": "Safra Catz",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q450628",
-        "name": "Safra Catz",
-        "dateOfBirth": "1961-12-01",
-        "birthPlace": "Holon",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
-        "occupations": [
-          "banker",
-          "businessperson",
-          "chief financial officer"
-        ],
-        "education": [
-          "Brookline High School",
-          "University of Pennsylvania Carey Law School",
-          "The Wharton School",
-          "Harvard Law School"
-        ],
-        "employers": [
-          {
-            "company": "Donaldson, Lufkin & Jenrette",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Oracle Corporation",
-            "start": "1999-04-01",
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "Directrice",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "banker",
-            "company": null,
-            "start": "1986-01-01",
-            "end": null
-          },
-          {
-            "title": "president",
-            "company": null,
-            "start": "2004-01-01",
-            "end": null
-          },
-          {
-            "title": "chief financial officer",
-            "company": null,
-            "start": "2011-04-01",
-            "end": "2008-09-01"
-          },
-          {
-            "title": "chief financial officer",
-            "company": null,
-            "start": "2005-11-01",
-            "end": "2008-09-01"
-          },
-          {
-            "title": "lecturer",
-            "company": null,
-            "start": null,
-            "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q86408516",
-      "name": "Bob Chapek",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q86408516",
-        "name": "Bob Chapek",
-        "dateOfBirth": "1960-01-01",
-        "birthPlace": "Hammond",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Chapek%20%2849607223226%29%20%28cropped%29.jpg",
-        "occupations": [
-          "businessperson",
-          "business executive"
-        ],
-        "education": [
-          "Eli Broad College of Business",
-          "Clark High School",
-          "Indiana University Bloomington",
-          "Michigan State University"
-        ],
-        "employers": [
-          {
-            "company": "The Walt Disney Company",
-            "start": "1993-01-01",
-            "end": "2022-11-20"
-          }
-        ],
-        "positions": [
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2020-02-25",
-            "end": "2022-11-20"
-          },
-          {
-            "title": "chairperson",
-            "company": null,
-            "start": "2015-02-23",
-            "end": "2020-02-25"
           }
         ]
       }
@@ -469,13 +117,12 @@
           "politician"
         ],
         "education": [
+          "University of Oxford",
+          "Princeton University",
+          "Harvard Law School",
           "Princeton School of Public and International Affairs",
           "St Antony's College",
-          "The Branson School",
-          "Harvard Law School",
-          "Princeton University",
-          "University of Oxford",
-          "Princeton University"
+          "The Branson School"
         ],
         "employers": [],
         "positions": [
@@ -608,6 +255,35 @@
       }
     },
     {
+      "qid": "Q109773654",
+      "name": "Amy Chang",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q109773654",
+        "name": "Amy Chang",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "businessperson",
+          "board member"
+        ],
+        "education": [
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2017-01-01",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
       "qid": "Q109743489",
       "name": "Derica W. Rice",
       "role_at_company": "Board Member",
@@ -631,30 +307,179 @@
       }
     },
     {
-      "qid": "Q109773654",
-      "name": "Amy Chang",
+      "qid": "Q86408516",
+      "name": "Bob Chapek",
       "role_at_company": "Board Member",
       "source_field": "board",
       "career": {
-        "qid": "Q109773654",
-        "name": "Amy Chang",
-        "dateOfBirth": null,
-        "birthPlace": null,
-        "image": null,
+        "qid": "Q86408516",
+        "name": "Bob Chapek",
+        "dateOfBirth": "1960-01-01",
+        "birthPlace": "Hammond",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bob%20Chapek%20%2849607223226%29%20%28cropped%29.jpg",
         "occupations": [
-          "board member",
+          "business executive",
           "businessperson"
         ],
         "education": [
-          "Stanford University"
+          "Indiana University Bloomington",
+          "Michigan State University",
+          "Eli Broad College of Business",
+          "Clark High School"
+        ],
+        "employers": [
+          {
+            "company": "The Walt Disney Company",
+            "start": "1993-01-01",
+            "end": "2022-11-20"
+          }
+        ],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "2020-02-25",
+            "end": "2022-11-20"
+          },
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": "2015-02-23",
+            "end": "2020-02-25"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q1900344",
+      "name": "Mark Parker",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q1900344",
+        "name": "Mark Parker",
+        "dateOfBirth": "1955-10-21",
+        "birthPlace": "Poughkeepsie",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Parker%20-%20World%20Economic%20Forum%202008.jpg",
+        "occupations": [
+          "director",
+          "entrepreneur"
+        ],
+        "education": [
+          "Westhill High School",
+          "Pennsylvania State University"
+        ],
+        "employers": [
+          {
+            "company": "Nike",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q535362",
+      "name": "Susan Arnold",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q535362",
+        "name": "Susan Arnold",
+        "dateOfBirth": "1954-03-08",
+        "birthPlace": "Pittsburgh",
+        "image": null,
+        "occupations": [
+          "businessperson",
+          "manager"
+        ],
+        "education": [
+          "University of Pennsylvania",
+          "Joseph M. Katz Graduate School of Business",
+          "University of Pittsburgh"
         ],
         "employers": [],
         "positions": [
           {
-            "title": "board of directors member",
+            "title": "chairperson of the executive board",
             "company": null,
-            "start": "2017-01-01",
+            "start": "2021-01-01",
             "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q450628",
+      "name": "Safra Catz",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q450628",
+        "name": "Safra Catz",
+        "dateOfBirth": "1961-12-01",
+        "birthPlace": "Holon",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
+        "occupations": [
+          "businessperson",
+          "chief financial officer",
+          "banker"
+        ],
+        "education": [
+          "University of Pennsylvania Carey Law School",
+          "The Wharton School",
+          "Harvard Law School",
+          "Brookline High School"
+        ],
+        "employers": [
+          {
+            "company": "Donaldson, Lufkin & Jenrette",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Oracle Corporation",
+            "start": "1999-04-01",
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "2005-11-01",
+            "end": "2008-09-01"
+          },
+          {
+            "title": "lecturer",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "Directrice",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "banker",
+            "company": null,
+            "start": "1986-01-01",
+            "end": null
+          },
+          {
+            "title": "president",
+            "company": null,
+            "start": "2004-01-01",
+            "end": null
+          },
+          {
+            "title": "chief financial officer",
+            "company": null,
+            "start": "2011-04-01",
+            "end": "2008-09-01"
           }
         ]
       }

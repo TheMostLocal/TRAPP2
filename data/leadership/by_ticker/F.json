@@ -1,6 +1,6 @@
 {
   "ticker": "F",
-  "fetchedAt": "2026-12-06T16:02:36.215296Z",
+  "fetchedAt": "2026-12-20T11:55:21.776343Z",
   "people": [
     {
       "qid": "Q18921712",
@@ -14,12 +14,12 @@
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Georgetown University",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Georgetown University"
         ],
         "employers": [
           {
@@ -50,16 +50,16 @@
         "birthPlace": "Detroit",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Ford%202011.jpg",
         "occupations": [
-          "taekwondo athlete",
           "entrepreneur",
+          "taekwondo athlete",
           "business executive"
         ],
         "education": [
-          "Princeton University",
           "Hotchkiss School",
           "MIT Sloan School of Management",
-          "Massachusetts Institute of Technology",
-          "Sloan Fellows Program"
+          "Princeton University",
+          "Sloan Fellows Program",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -117,8 +117,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Princeton University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -243,12 +243,12 @@
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
-          "Georgetown University",
-          "University of California, Los Angeles"
+          "University of California, Los Angeles",
+          "Georgetown University"
         ],
         "employers": [
           {
@@ -367,10 +367,10 @@
           "business executive"
         ],
         "education": [
+          "Harvard College",
           "Yale School of Management",
           "Hotchkiss School",
           "Yale Law School",
-          "Harvard College",
           "University of Oxford",
           "Harvard University"
         ],
@@ -438,16 +438,16 @@
         "birthPlace": "Detroit",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Ford%202011.jpg",
         "occupations": [
-          "taekwondo athlete",
           "entrepreneur",
+          "taekwondo athlete",
           "business executive"
         ],
         "education": [
-          "Princeton University",
           "Hotchkiss School",
           "MIT Sloan School of Management",
-          "Massachusetts Institute of Technology",
-          "Sloan Fellows Program"
+          "Princeton University",
+          "Sloan Fellows Program",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -485,16 +485,16 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Jon%20Huntsman.jpg",
         "occupations": [
           "missionary",
-          "politician",
           "diplomat",
-          "governor",
-          "ambassador"
+          "politician",
+          "ambassador",
+          "governor"
         ],
         "education": [
-          "National Taiwan Normal University",
-          "University of Utah",
           "Highland High School",
-          "The Wharton School"
+          "The Wharton School",
+          "National Taiwan Normal University",
+          "University of Utah"
         ],
         "employers": [],
         "positions": [
