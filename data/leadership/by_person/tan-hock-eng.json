@@ -8,8 +8,8 @@
     "business executive"
   ],
   "education": [
-    "Massachusetts Institute of Technology",
-    "Harvard Business School"
+    "Harvard Business School",
+    "Massachusetts Institute of Technology"
   ],
   "employers": [
     {
@@ -23,17 +23,17 @@
       "end": null
     },
     {
+      "company": "General Motors",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Commodore International",
       "start": "1992-01-01",
       "end": "1994-01-01"
     },
     {
       "company": "PepsiCo",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "General Motors",
       "start": null,
       "end": null
     },

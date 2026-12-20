@@ -1,6 +1,6 @@
 {
   "ticker": "MCK",
-  "fetchedAt": "2026-12-13T21:18:32.138817Z",
+  "fetchedAt": "2026-12-20T12:14:02.012265Z",
   "people": [
     {
       "qid": "Q107769686",
@@ -160,6 +160,11 @@
         ],
         "employers": [
           {
+            "company": "Salesforce",
+            "start": "2010-02-01",
+            "end": "2018-04-01"
+          },
+          {
             "company": "Bell Labs",
             "start": "1980-01-01",
             "end": "1991-01-01"
@@ -168,11 +173,6 @@
             "company": "Motorola",
             "start": "1991-01-01",
             "end": "2000-01-01"
-          },
-          {
-            "company": "Salesforce",
-            "start": "2010-02-01",
-            "end": "2018-04-01"
           },
           {
             "company": "Microsoft",
@@ -318,17 +318,17 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20carmona.jpg",
         "occupations": [
-          "nurse",
           "surgeon",
+          "nurse",
           "politician",
           "paramedic"
         ],
         "education": [
-          "City University of New York",
-          "University of Arizona",
           "DeWitt Clinton High School",
           "Bronx Community College",
-          "University of California, San Francisco"
+          "University of California, San Francisco",
+          "City University of New York",
+          "University of Arizona"
         ],
         "employers": [
           {

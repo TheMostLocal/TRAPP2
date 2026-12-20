@@ -1,6 +1,6 @@
 {
   "ticker": "JNJ",
-  "fetchedAt": "2026-12-13T21:18:32.134066Z",
+  "fetchedAt": "2026-12-20T12:14:01.998706Z",
   "people": [
     {
       "qid": "Q113356474",
@@ -63,8 +63,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
           "entrepreneur",
-          "merchant",
-          "business executive"
+          "business executive",
+          "merchant"
         ],
         "education": [
           "The Wharton School",
@@ -110,12 +110,12 @@
         "birthPlace": "Laxou",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hubert%20Joly%20headshot.jpg",
         "occupations": [
-          "executive",
-          "business manager",
           "lecturer",
-          "merchant",
+          "chief executive officer",
           "entrepreneur",
-          "chief executive officer"
+          "merchant",
+          "executive",
+          "business manager"
         ],
         "education": [
           "HEC Paris",
@@ -169,9 +169,9 @@
         "education": [
           "Case Western Reserve University",
           "Georgetown University Law Center",
+          "Weatherhead School of Management",
           "Emory University",
-          "Georgetown University",
-          "Weatherhead School of Management"
+          "Georgetown University"
         ],
         "employers": [],
         "positions": [
@@ -208,8 +208,8 @@
         "birthPlace": "Medford",
         "image": null,
         "occupations": [
-          "manager",
-          "chief executive officer"
+          "chief executive officer",
+          "manager"
         ],
         "education": [
           "Portland State University"
@@ -340,10 +340,10 @@
           "businessperson"
         ],
         "education": [
-          "USC Gould School of Law",
-          "Georgetown University Law Center",
           "Columbia University",
-          "University of Southern California"
+          "University of Southern California",
+          "USC Gould School of Law",
+          "Georgetown University Law Center"
         ],
         "employers": [],
         "positions": [
@@ -371,10 +371,10 @@
           "businessperson"
         ],
         "education": [
-          "Columbia University",
-          "Harvard Business School",
           "Columbia Business School",
-          "University of Alabama"
+          "University of Alabama",
+          "Harvard Business School",
+          "Columbia University"
         ],
         "employers": [
           {
@@ -494,11 +494,11 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Jennifer%20Doudna%20ForMemRS%20%28cropped%29.jpg",
         "occupations": [
-          "biochemist",
-          "chemist",
-          "molecular biologist",
           "university teacher",
-          "crystallographer"
+          "chemist",
+          "crystallographer",
+          "biochemist",
+          "molecular biologist"
         ],
         "education": [
           "Pomona College",
@@ -507,13 +507,13 @@
         ],
         "employers": [
           {
-            "company": "University of California, San Francisco",
-            "start": null,
+            "company": "University of California, Berkeley",
+            "start": "2002-01-01",
             "end": null
           },
           {
-            "company": "University of California, Berkeley",
-            "start": "2002-01-01",
+            "company": "University of California, San Francisco",
+            "start": null,
             "end": null
           },
           {
@@ -549,8 +549,8 @@
         "birthPlace": "New York",
         "image": null,
         "occupations": [
-          "university teacher",
-          "cardiologist"
+          "cardiologist",
+          "university teacher"
         ],
         "education": [
           "Radcliffe College",
@@ -748,9 +748,9 @@
           "businessperson"
         ],
         "education": [
-          "Syracuse University",
           "Michigan State University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Syracuse University"
         ],
         "employers": [
           {

@@ -5,11 +5,11 @@
   "birthPlace": "California",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
   "occupations": [
+    "electrical engineer",
+    "computer scientist",
     "university teacher",
     "electrotechnician",
-    "academic",
-    "electrical engineer",
-    "computer scientist"
+    "academic"
   ],
   "education": [
     "University of California, Berkeley",
@@ -17,8 +17,8 @@
   ],
   "employers": [
     {
-      "company": "Princeton University",
-      "start": "2020-01-01",
+      "company": "Stanford University",
+      "start": null,
       "end": null
     },
     {
@@ -27,8 +27,8 @@
       "end": null
     },
     {
-      "company": "Stanford University",
-      "start": null,
+      "company": "Princeton University",
+      "start": "2020-01-01",
       "end": null
     }
   ],

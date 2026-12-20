@@ -1,6 +1,6 @@
 {
   "ticker": "INTC",
-  "fetchedAt": "2026-12-13T21:18:32.132841Z",
+  "fetchedAt": "2026-12-20T12:14:01.995463Z",
   "people": [
     {
       "qid": "Q12572999",
@@ -15,8 +15,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Krzanich%2C%20Intel%20Chief%20Executive%20Officer.jpg",
         "occupations": [
           "entrepreneur",
-          "engineer",
           "chemist",
+          "engineer",
           "businessperson"
         ],
         "education": [
@@ -88,8 +88,8 @@
           "engineer"
         ],
         "education": [
-          "Carlmont High School",
-          "Stanford University"
+          "Stanford University",
+          "Carlmont High School"
         ],
         "employers": [],
         "positions": [
@@ -155,16 +155,16 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
+          "professor",
+          "computer scientist",
+          "scientist",
           "entrepreneur",
           "engineer",
-          "professor",
-          "scientist",
-          "writer",
-          "computer scientist"
+          "writer"
         ],
         "education": [
-          "University of California, Berkeley",
-          "City University of New York"
+          "City University of New York",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -240,10 +240,10 @@
           "chief executive officer"
         ],
         "education": [
-          "Binghamton University",
-          "University at Buffalo",
           "State University of New York at Buffalo School of Management",
-          "Corcoran High School"
+          "Corcoran High School",
+          "Binghamton University",
+          "University at Buffalo"
         ],
         "employers": [],
         "positions": []
@@ -262,14 +262,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "entrepreneur",
-          "engineer",
+          "chemist",
           "physicist",
-          "chemist"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
-          "University of California, Berkeley",
           "California Institute of Technology",
+          "University of California, Berkeley",
           "Sequoia High School",
           "San Jos\u00e9 State University"
         ],
@@ -295,14 +295,14 @@
         "birthPlace": "Burlington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
-          "inventor",
-          "computer scientist",
           "physicist",
+          "computer scientist",
+          "inventor",
           "businessperson"
         ],
         "education": [
-          "Grinnell College",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Grinnell College"
         ],
         "employers": [
           {
@@ -326,8 +326,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of California, Berkeley"
@@ -459,11 +459,11 @@
         "birthPlace": "California",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
         "occupations": [
+          "electrical engineer",
+          "computer scientist",
           "university teacher",
           "electrotechnician",
-          "academic",
-          "electrical engineer",
-          "computer scientist"
+          "academic"
         ],
         "education": [
           "University of California, Berkeley",
@@ -471,8 +471,8 @@
         ],
         "employers": [
           {
-            "company": "Princeton University",
-            "start": "2020-01-01",
+            "company": "Stanford University",
+            "start": null,
             "end": null
           },
           {
@@ -481,8 +481,8 @@
             "end": null
           },
           {
-            "company": "Stanford University",
-            "start": null,
+            "company": "Princeton University",
+            "start": "2020-01-01",
             "end": null
           }
         ],
@@ -525,19 +525,19 @@
         "qid": "Q7335804",
         "name": "Risa Lavizzo-Mourey",
         "dateOfBirth": "1934-09-25",
-        "birthPlace": "Philadelphia",
+        "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Risa%20Lavizzo-Mourey%20at%20the%20World%20Economic%20Forum.jpg",
         "occupations": [
           "physician",
           "administrator"
         ],
         "education": [
-          "University of Pennsylvania",
-          "The Bush School",
-          "The Wharton School",
+          "Stony Brook University",
           "Harvard Medical School",
           "Harvard University",
-          "Stony Brook University"
+          "University of Pennsylvania",
+          "The Bush School",
+          "The Wharton School"
         ],
         "employers": [
           {
@@ -648,16 +648,16 @@
         "birthPlace": "Budapest",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
+          "professor",
+          "computer scientist",
+          "scientist",
           "entrepreneur",
           "engineer",
-          "professor",
-          "scientist",
-          "writer",
-          "computer scientist"
+          "writer"
         ],
         "education": [
-          "University of California, Berkeley",
-          "City University of New York"
+          "City University of New York",
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -711,14 +711,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Rajiv%20L%20Gupta%20George%20Barclay%20Gordon%20Moore%20ID2004%20%28cropped%2C%20Moore%29.JPG",
         "occupations": [
           "philanthropist",
-          "entrepreneur",
-          "engineer",
+          "chemist",
           "physicist",
-          "chemist"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
-          "University of California, Berkeley",
           "California Institute of Technology",
+          "University of California, Berkeley",
           "Sequoia High School",
           "San Jos\u00e9 State University"
         ],
@@ -744,14 +744,14 @@
         "birthPlace": "Burlington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
-          "inventor",
-          "computer scientist",
           "physicist",
+          "computer scientist",
+          "inventor",
           "businessperson"
         ],
         "education": [
-          "Grinnell College",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Grinnell College"
         ],
         "employers": [
           {

@@ -1,6 +1,6 @@
 {
   "ticker": "LLY",
-  "fetchedAt": "2026-12-13T21:18:32.136385Z",
+  "fetchedAt": "2026-12-20T12:14:02.006248Z",
   "people": [
     {
       "qid": "Q118706826",
@@ -194,9 +194,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
+          "economist",
           "health economist",
-          "crossword creator",
-          "economist"
+          "crossword creator"
         ],
         "education": [
           "Yale University",
@@ -458,8 +458,8 @@
         "image": null,
         "occupations": [
           "basketball player",
-          "businessperson",
-          "accountant"
+          "accountant",
+          "businessperson"
         ],
         "education": [
           "University of Notre Dame"
@@ -493,9 +493,9 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/William%20G.%20Kaelin%20Jr.%20UNIST%20CGI%202019.jpg",
         "occupations": [
+          "oncologist",
           "university teacher",
-          "researcher",
-          "oncologist"
+          "researcher"
         ],
         "education": [
           "Duke University"
