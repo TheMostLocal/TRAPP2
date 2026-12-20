@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-12-13T21:18:32.139776Z",
+  "fetchedAt": "2026-12-20T12:30:25.005150Z",
   "people": [
     {
       "qid": "Q36215",
@@ -12,11 +12,11 @@
         "name": "Mark Zuckerberg",
         "dateOfBirth": "1984-05-14",
         "birthPlace": "White Plains",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
-          "computer scientist",
           "patron of the arts",
           "philanthropist",
+          "computer scientist",
           "programmer",
           "entrepreneur",
           "chief executive officer"
@@ -58,8 +58,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Columbia Business School",
@@ -128,8 +128,8 @@
         "birthPlace": "Nanjing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20Disrupt%20NY%202016%20-%20Day%203%20%2826348657713%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Harvard University",
@@ -160,8 +160,8 @@
           "business executive"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -286,8 +286,8 @@
           "computer scientist"
         ],
         "education": [
-          "Acton-Boxborough Regional High School",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Acton-Boxborough Regional High School"
         ],
         "employers": [],
         "positions": [
@@ -363,9 +363,9 @@
           "manager",
           "banker",
           "investor",
+          "entrepreneur",
           "computer scientist",
-          "writer",
-          "entrepreneur"
+          "writer"
         ],
         "education": [
           "Stanford Law School",
@@ -409,14 +409,14 @@
         "occupations": [
           "executive",
           "economist",
-          "businessperson",
           "computer scientist",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
-          "North Miami Beach High School",
           "Harvard Business School",
-          "Harvard College"
+          "Harvard College",
+          "North Miami Beach High School"
         ],
         "employers": [
           {
@@ -426,24 +426,6 @@
           }
         ],
         "positions": [
-          {
-            "title": "board member",
-            "company": null,
-            "start": "2012-01-01",
-            "end": null
-          },
-          {
-            "title": "research assistant",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "board member",
-            "company": null,
-            "start": null,
-            "end": null
-          },
           {
             "title": "vice president",
             "company": null,
@@ -473,6 +455,24 @@
             "company": null,
             "start": "2008-03-01",
             "end": "2022-09-01"
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": "2012-01-01",
+            "end": null
+          },
+          {
+            "title": "research assistant",
+            "company": null,
+            "start": null,
+            "end": null
           }
         ]
       }
@@ -489,12 +489,12 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
+          "venture capitalist",
           "blogger",
           "programmer",
-          "investor",
           "software engineer",
+          "investor",
           "inventor",
-          "venture capitalist",
           "entrepreneur",
           "computer scientist",
           "engineer"
@@ -535,11 +535,11 @@
         "name": "Mark Zuckerberg",
         "dateOfBirth": "1984-05-14",
         "birthPlace": "White Plains",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
-          "computer scientist",
           "patron of the arts",
           "philanthropist",
+          "computer scientist",
           "programmer",
           "entrepreneur",
           "chief executive officer"
@@ -584,8 +584,8 @@
           "angel investor"
         ],
         "education": [
-          "Harvard Graduate School of Education",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Graduate School of Education"
         ],
         "employers": [
           {
@@ -607,11 +607,11 @@
         "name": "Mark Zuckerberg",
         "dateOfBirth": "1984-05-14",
         "birthPlace": "White Plains",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Zuckerberg%20%282025%29%20%28cropped%29.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
-          "computer scientist",
           "patron of the arts",
           "philanthropist",
+          "computer scientist",
           "programmer",
           "entrepreneur",
           "chief executive officer"

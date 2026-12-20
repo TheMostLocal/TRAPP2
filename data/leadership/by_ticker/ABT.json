@@ -1,6 +1,6 @@
 {
   "ticker": "ABT",
-  "fetchedAt": "2026-12-06T16:02:36.190891Z",
+  "fetchedAt": "2026-12-20T12:30:24.958535Z",
   "people": [
     {
       "qid": "Q95569597",
@@ -175,9 +175,9 @@
           "businessperson"
         ],
         "education": [
-          "University of Notre Dame Mendoza College of Business",
           "Harvard Business School",
-          "University of Lima"
+          "University of Lima",
+          "University of Notre Dame Mendoza College of Business"
         ],
         "employers": [
           {
@@ -211,9 +211,9 @@
           "researcher"
         ],
         "education": [
-          "Pritzker School of Medicine",
           "University of California, San Francisco",
-          "Northwestern University"
+          "Northwestern University",
+          "Pritzker School of Medicine"
         ],
         "employers": [],
         "positions": [
@@ -328,8 +328,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Roman%2C%20CEO%20of%203M%20%2849651820963%29%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "business executive"
+          "business executive",
+          "engineer"
         ],
         "education": [
           "University of Southern California",

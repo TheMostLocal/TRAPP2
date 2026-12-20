@@ -1,6 +1,6 @@
 {
   "ticker": "WFC",
-  "fetchedAt": "2026-12-13T21:07:21.873691Z",
+  "fetchedAt": "2026-12-20T12:30:25.035253Z",
   "people": [
     {
       "qid": "Q18386868",
@@ -40,8 +40,8 @@
           "businessperson"
         ],
         "education": [
-          "The Wharton School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []
@@ -84,8 +84,8 @@
           "businessperson"
         ],
         "education": [
-          "New York University",
-          "Franklin & Marshall College"
+          "Franklin & Marshall College",
+          "New York University"
         ],
         "employers": [
           {
@@ -235,8 +235,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -334,9 +334,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Valdosta State University",
           "Yale Law School",
-          "University of Wisconsin\u2013Madison"
+          "University of Wisconsin\u2013Madison",
+          "Valdosta State University"
         ],
         "employers": [],
         "positions": []

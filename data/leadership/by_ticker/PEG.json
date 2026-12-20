@@ -1,6 +1,6 @@
 {
   "ticker": "PEG",
-  "fetchedAt": "2026-12-13T21:07:21.852966Z",
+  "fetchedAt": "2026-12-20T12:30:25.014025Z",
   "people": [
     {
       "qid": "Q19862201",
@@ -14,9 +14,9 @@
         "birthPlace": "New York City",
         "image": null,
         "occupations": [
+          "nuclear physicist",
           "baseball player",
           "business executive",
-          "nuclear physicist",
           "nuclear engineer"
         ],
         "education": [

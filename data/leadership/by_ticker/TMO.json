@@ -1,6 +1,6 @@
 {
   "ticker": "TMO",
-  "fetchedAt": "2026-12-13T21:07:21.866394Z",
+  "fetchedAt": "2026-12-20T12:30:25.027663Z",
   "people": [
     {
       "qid": "Q114890303",
@@ -37,8 +37,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "director",
-          "businessperson"
+          "businessperson",
+          "director"
         ],
         "education": [
           "Northwestern University",
@@ -224,8 +224,8 @@
           "investment banker"
         ],
         "education": [
-          "Harvard Business School",
           "The Wharton School",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -254,8 +254,8 @@
         ],
         "education": [
           "Walsh School of Foreign Service",
-          "Georgetown University Law Center",
-          "Harvard University"
+          "Harvard University",
+          "Georgetown University Law Center"
         ],
         "employers": [
           {

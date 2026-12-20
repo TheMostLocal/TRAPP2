@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "fetchedAt": "2026-12-13T21:07:21.851484Z",
+  "fetchedAt": "2026-12-20T12:30:25.012594Z",
   "people": [
     {
       "qid": "Q138570027",
@@ -40,9 +40,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "businessperson",
-          "entrepreneur",
           "computer scientist",
+          "entrepreneur",
+          "businessperson",
           "actor"
         ],
         "education": [
@@ -245,8 +245,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Georgia Tech",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -283,14 +283,14 @@
         ],
         "employers": [
           {
-            "company": "Claris",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Mattel",
             "start": "1980-01-01",
             "end": "1983-01-01"
+          },
+          {
+            "company": "Claris",
+            "start": null,
+            "end": null
           },
           {
             "company": "Adobe",
@@ -371,15 +371,15 @@
         "birthPlace": "Holon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
           "chief financial officer",
+          "businessperson",
           "banker"
         ],
         "education": [
-          "University of Pennsylvania Carey Law School",
-          "The Wharton School",
           "Harvard Law School",
-          "Brookline High School"
+          "Brookline High School",
+          "University of Pennsylvania Carey Law School",
+          "The Wharton School"
         ],
         "employers": [
           {
@@ -447,9 +447,9 @@
         "occupations": [
           "university teacher",
           "Oberleutnant",
-          "political scientist",
-          "jurist",
           "politician",
+          "jurist",
+          "political scientist",
           "lawyer"
         ],
         "education": [
@@ -677,9 +677,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "businessperson",
-          "entrepreneur",
           "computer scientist",
+          "entrepreneur",
+          "businessperson",
           "actor"
         ],
         "education": [
@@ -740,9 +740,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "businessperson",
-          "entrepreneur",
           "computer scientist",
+          "entrepreneur",
+          "businessperson",
           "actor"
         ],
         "education": [

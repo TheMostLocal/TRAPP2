@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-12-13T21:07:21.867047Z",
+  "fetchedAt": "2026-12-20T12:30:25.028339Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -14,15 +14,15 @@
         "birthPlace": "New York City",
         "image": null,
         "occupations": [
-          "chief executive officer",
           "insurance executive",
           "business executive",
-          "entrepreneur",
-          "businessperson"
+          "chief executive officer",
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
-          "University of Pennsylvania",
-          "The Wharton School"
+          "The Wharton School",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -206,8 +206,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "lawyer"
+          "lawyer",
+          "businessperson"
         ],
         "education": [
           "University of Pennsylvania",

@@ -1,6 +1,6 @@
 {
   "ticker": "INTC",
-  "fetchedAt": "2026-12-13T21:18:32.132841Z",
+  "fetchedAt": "2026-12-20T12:30:24.994396Z",
   "people": [
     {
       "qid": "Q12572999",
@@ -14,10 +14,10 @@
         "birthPlace": "Santa Clara County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Krzanich%2C%20Intel%20Chief%20Executive%20Officer.jpg",
         "occupations": [
-          "entrepreneur",
+          "businessperson",
           "engineer",
-          "chemist",
-          "businessperson"
+          "entrepreneur",
+          "chemist"
         ],
         "education": [
           "Lynbrook High School",
@@ -88,8 +88,8 @@
           "engineer"
         ],
         "education": [
-          "Carlmont High School",
-          "Stanford University"
+          "Stanford University",
+          "Carlmont High School"
         ],
         "employers": [],
         "positions": [
@@ -156,11 +156,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
           "entrepreneur",
-          "engineer",
           "professor",
+          "computer scientist",
+          "engineer",
           "scientist",
-          "writer",
-          "computer scientist"
+          "writer"
         ],
         "education": [
           "University of California, Berkeley",
@@ -263,15 +263,15 @@
         "occupations": [
           "philanthropist",
           "entrepreneur",
-          "engineer",
           "physicist",
-          "chemist"
+          "chemist",
+          "engineer"
         ],
         "education": [
           "University of California, Berkeley",
-          "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University"
+          "San Jos\u00e9 State University",
+          "California Institute of Technology"
         ],
         "employers": [
           {
@@ -296,8 +296,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
           "inventor",
-          "computer scientist",
           "physicist",
+          "computer scientist",
           "businessperson"
         ],
         "education": [
@@ -391,8 +391,8 @@
         "image": null,
         "occupations": [
           "businessperson",
-          "board member",
-          "chief financial officer"
+          "chief financial officer",
+          "board member"
         ],
         "education": [],
         "employers": [],
@@ -459,9 +459,9 @@
         "birthPlace": "California",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Goldsmith%2C%20PCAST%20Member%20%28cropped%29.jpg",
         "occupations": [
+          "academic",
           "university teacher",
           "electrotechnician",
-          "academic",
           "electrical engineer",
           "computer scientist"
         ],
@@ -471,11 +471,6 @@
         ],
         "employers": [
           {
-            "company": "Princeton University",
-            "start": "2020-01-01",
-            "end": null
-          },
-          {
             "company": "California Institute of Technology",
             "start": null,
             "end": null
@@ -483,6 +478,11 @@
           {
             "company": "Stanford University",
             "start": null,
+            "end": null
+          },
+          {
+            "company": "Princeton University",
+            "start": "2020-01-01",
             "end": null
           }
         ],
@@ -525,26 +525,21 @@
         "qid": "Q7335804",
         "name": "Risa Lavizzo-Mourey",
         "dateOfBirth": "1934-09-25",
-        "birthPlace": "Philadelphia",
+        "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Risa%20Lavizzo-Mourey%20at%20the%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "physician",
-          "administrator"
+          "administrator",
+          "physician"
         ],
         "education": [
-          "University of Pennsylvania",
+          "Stony Brook University",
+          "Harvard University",
           "The Bush School",
           "The Wharton School",
           "Harvard Medical School",
-          "Harvard University",
-          "Stony Brook University"
+          "University of Pennsylvania"
         ],
         "employers": [
-          {
-            "company": "United States Department of Health and Human Services",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Perelman School of Medicine at the University of Pennsylvania",
             "start": null,
@@ -554,15 +549,14 @@
             "company": "Robert Wood Johnson Foundation",
             "start": "2001-04-01",
             "end": null
+          },
+          {
+            "company": "United States Department of Health and Human Services",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2020-05-26",
-            "end": null
-          },
           {
             "title": "board member",
             "company": null,
@@ -574,6 +568,12 @@
             "company": null,
             "start": "2003-01-01",
             "end": "2017-04-01"
+          },
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2020-05-26",
+            "end": null
           }
         ]
       }
@@ -628,9 +628,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Stanford University",
           "Strongsville High School",
-          "University of Cincinnati"
+          "University of Cincinnati",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -649,11 +649,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
         "occupations": [
           "entrepreneur",
-          "engineer",
           "professor",
+          "computer scientist",
+          "engineer",
           "scientist",
-          "writer",
-          "computer scientist"
+          "writer"
         ],
         "education": [
           "University of California, Berkeley",
@@ -712,15 +712,15 @@
         "occupations": [
           "philanthropist",
           "entrepreneur",
-          "engineer",
           "physicist",
-          "chemist"
+          "chemist",
+          "engineer"
         ],
         "education": [
           "University of California, Berkeley",
-          "California Institute of Technology",
           "Sequoia High School",
-          "San Jos\u00e9 State University"
+          "San Jos\u00e9 State University",
+          "California Institute of Technology"
         ],
         "employers": [
           {
@@ -745,8 +745,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Noyce%20with%20Motherboard%201959.png",
         "occupations": [
           "inventor",
-          "computer scientist",
           "physicist",
+          "computer scientist",
           "businessperson"
         ],
         "education": [

@@ -1,6 +1,6 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-12-13T21:07:21.849113Z",
+  "fetchedAt": "2026-12-20T12:30:25.010104Z",
   "people": [
     {
       "qid": "Q130612644",
@@ -60,15 +60,15 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philknightfootball.jpg",
         "occupations": [
+          "writer",
           "philanthropist",
           "entrepreneur",
-          "businessperson",
-          "writer"
+          "businessperson"
         ],
         "education": [
+          "Stanford University",
           "Oregon State University",
           "University of Oregon",
-          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],
@@ -200,11 +200,11 @@
         "birthPlace": "Hillsboro",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Travis%20Knight%20%2830000495292%29.jpg",
         "occupations": [
-          "film producer",
-          "film director",
           "rapper",
           "chief executive officer",
-          "animator"
+          "animator",
+          "film producer",
+          "film director"
         ],
         "education": [
           "Jesuit High School",
@@ -234,13 +234,13 @@
         ],
         "employers": [
           {
-            "company": "Stanford University",
-            "start": null,
+            "company": "New York University",
+            "start": "2010-01-01",
             "end": null
           },
           {
-            "company": "New York University",
-            "start": "2010-01-01",
+            "company": "Stanford University",
+            "start": null,
             "end": null
           }
         ],
@@ -285,9 +285,9 @@
           "entrepreneur"
         ],
         "education": [
+          "Stanford Graduate School of Business",
           "Dartmouth College",
-          "Stanford University",
-          "Stanford Graduate School of Business"
+          "Stanford University"
         ],
         "employers": [
           {
@@ -359,15 +359,15 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philknightfootball.jpg",
         "occupations": [
+          "writer",
           "philanthropist",
           "entrepreneur",
-          "businessperson",
-          "writer"
+          "businessperson"
         ],
         "education": [
+          "Stanford University",
           "Oregon State University",
           "University of Oregon",
-          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],

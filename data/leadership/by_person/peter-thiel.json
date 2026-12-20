@@ -8,9 +8,9 @@
     "manager",
     "banker",
     "investor",
+    "entrepreneur",
     "computer scientist",
-    "writer",
-    "entrepreneur"
+    "writer"
   ],
   "education": [
     "Stanford Law School",
@@ -39,6 +39,8 @@
     }
   ],
   "currentTickers": [
-    "META"
+    "META",
+    "PLTR",
+    "PLTR"
   ]
 }

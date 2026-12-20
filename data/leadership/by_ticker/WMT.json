@@ -1,6 +1,6 @@
 {
   "ticker": "WMT",
-  "fetchedAt": "2026-12-13T21:07:21.874614Z",
+  "fetchedAt": "2026-12-20T12:30:25.036191Z",
   "people": [
     {
       "qid": "Q99670302",
@@ -37,8 +37,8 @@
           "chairperson"
         ],
         "education": [
-          "Stanford University",
           "Georgetown University",
+          "Stanford University",
           "San Marino High School"
         ],
         "employers": [],
@@ -81,14 +81,19 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20SF%202013%204S2A3709%20Marissa%20Mayer.jpg",
         "occupations": [
           "business executive",
-          "computer scientist",
-          "engineer"
+          "engineer",
+          "computer scientist"
         ],
         "education": [
           "Stanford University",
           "Wausau West High School"
         ],
         "employers": [
+          {
+            "company": "Google",
+            "start": "1999-01-01",
+            "end": "2012-07-01"
+          },
           {
             "company": "Lumi Labs",
             "start": "2017-07-01",
@@ -98,11 +103,6 @@
             "company": "Yahoo",
             "start": "2012-07-16",
             "end": "2017-06-01"
-          },
-          {
-            "company": "Google",
-            "start": "1999-01-01",
-            "end": "2012-07-01"
           }
         ],
         "positions": [
@@ -368,8 +368,8 @@
           "chairperson"
         ],
         "education": [
-          "Stanford University",
           "Georgetown University",
+          "Stanford University",
           "San Marino High School"
         ],
         "employers": [],

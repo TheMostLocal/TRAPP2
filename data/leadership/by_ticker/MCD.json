@@ -1,6 +1,6 @@
 {
   "ticker": "MCD",
-  "fetchedAt": "2026-12-13T21:18:32.138452Z",
+  "fetchedAt": "2026-12-20T12:30:25.002219Z",
   "people": [
     {
       "qid": "Q73426541",
@@ -67,9 +67,9 @@
         "occupations": [
           "restaurateur",
           "salesperson",
-          "writer",
+          "entrepreneur",
           "businessperson",
-          "entrepreneur"
+          "writer"
         ],
         "education": [
           "Chester"

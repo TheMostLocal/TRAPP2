@@ -1,6 +1,6 @@
 {
   "ticker": "GS",
-  "fetchedAt": "2026-12-06T16:02:36.219684Z",
+  "fetchedAt": "2026-12-20T12:30:24.990214Z",
   "people": [
     {
       "qid": "Q29641838",
@@ -14,8 +14,8 @@
         "birthPlace": "Hartsdale",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Solomon.jpg",
         "occupations": [
-          "banker",
-          "club DJ"
+          "club DJ",
+          "banker"
         ],
         "education": [
           "Edgemont Junior \u2013 Senior High School",
@@ -47,19 +47,18 @@
         "qid": "Q4681470",
         "name": "Adebayo O. Ogunlesi",
         "dateOfBirth": "1953-12-20",
-        "birthPlace": "Nigeria",
+        "birthPlace": "Ibadan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adebayo%20Ogunlesi.jpg",
         "occupations": [
-          "lawyer",
+          "businessperson",
           "academic",
           "investment banker",
-          "lawyer",
-          "businessperson"
+          "lawyer"
         ],
         "education": [
+          "University of Oxford",
           "Harvard Business School",
           "Harvard Law School",
-          "University of Oxford",
           "King's College, Lagos"
         ],
         "employers": [
@@ -89,9 +88,9 @@
         "birthPlace": "La Grange",
         "image": null,
         "occupations": [
-          "director",
+          "businessperson",
           "computer scientist",
-          "businessperson"
+          "director"
         ],
         "education": [
           "SCU Leavey School of Business",
@@ -220,8 +219,8 @@
         "birthPlace": "Hartsdale",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Solomon.jpg",
         "occupations": [
-          "banker",
-          "club DJ"
+          "club DJ",
+          "banker"
         ],
         "education": [
           "Edgemont Junior \u2013 Senior High School",
@@ -324,8 +323,8 @@
         "education": [
           "Union College",
           "Bronx High School of Science",
-          "Harvard University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -398,8 +397,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Women%20in%20Economic%20Decision-making%20Drew%20Gilpin%20Faust%20%288414040540%29%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
-          "historian"
+          "historian",
+          "university teacher"
         ],
         "education": [
           "Bryn Mawr College",
@@ -409,11 +408,6 @@
         ],
         "employers": [
           {
-            "company": "University of Pennsylvania",
-            "start": "1975-01-01",
-            "end": null
-          },
-          {
             "company": "Radcliffe College",
             "start": "2001-01-01",
             "end": null
@@ -421,6 +415,11 @@
           {
             "company": "University of Pennsylvania",
             "start": "1975-01-01",
+            "end": null
+          },
+          {
+            "company": "Harvard University",
+            "start": "2007-10-12",
             "end": null
           }
         ],

@@ -1,29 +1,7 @@
 {
   "ticker": "RTX",
-  "fetchedAt": "2026-12-13T21:07:21.859247Z",
+  "fetchedAt": "2026-12-20T12:30:25.020410Z",
   "people": [
-    {
-      "qid": "Q28922190",
-      "name": "Greg Hayes",
-      "role_at_company": "Chief Executive Officer",
-      "source_field": "executives",
-      "career": {
-        "qid": "Q28922190",
-        "name": "Greg Hayes",
-        "dateOfBirth": "1965-01-01",
-        "birthPlace": "United States",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
-        "occupations": [
-          "manager"
-        ],
-        "education": [
-          "Mitchell E. Daniels, Jr. School of Business",
-          "Purdue University"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
     {
       "qid": "Q6809043",
       "name": "Meghan O'Sullivan",
@@ -126,8 +104,8 @@
         "birthPlace": "Agra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DPaliwal%20Sep009.JPG",
         "occupations": [
-          "businessperson",
-          "manager"
+          "manager",
+          "businessperson"
         ],
         "education": [
           "Dr. Hari Singh Gour University",
@@ -300,28 +278,6 @@
       }
     },
     {
-      "qid": "Q28922190",
-      "name": "Greg Hayes",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q28922190",
-        "name": "Greg Hayes",
-        "dateOfBirth": "1965-01-01",
-        "birthPlace": "United States",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gregory-j-hayes-by-bill-cramer.jpg",
-        "occupations": [
-          "manager"
-        ],
-        "education": [
-          "Mitchell E. Daniels, Jr. School of Business",
-          "Purdue University"
-        ],
-        "employers": [],
-        "positions": []
-      }
-    },
-    {
       "qid": "Q27924267",
       "name": "Tracy Atkinson",
       "role_at_company": "Board Member",
@@ -391,17 +347,17 @@
         ],
         "employers": [
           {
-            "company": "United States Department of the Navy",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "United States Department of Defense",
             "start": null,
             "end": null
           },
           {
             "company": "George Washington University",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "United States Department of the Navy",
             "start": null,
             "end": null
           }

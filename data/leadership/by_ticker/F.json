@@ -1,6 +1,6 @@
 {
   "ticker": "F",
-  "fetchedAt": "2026-12-06T16:02:36.215296Z",
+  "fetchedAt": "2026-12-20T12:30:24.985585Z",
   "people": [
     {
       "qid": "Q18921712",
@@ -51,14 +51,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Ford%202011.jpg",
         "occupations": [
           "taekwondo athlete",
-          "entrepreneur",
-          "business executive"
+          "business executive",
+          "entrepreneur"
         ],
         "education": [
-          "Princeton University",
           "Hotchkiss School",
           "MIT Sloan School of Management",
           "Massachusetts Institute of Technology",
+          "Princeton University",
           "Sloan Fellows Program"
         ],
         "employers": [
@@ -117,8 +117,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Princeton University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -139,8 +139,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -371,8 +371,8 @@
           "Hotchkiss School",
           "Yale Law School",
           "Harvard College",
-          "University of Oxford",
-          "Harvard University"
+          "Harvard University",
+          "University of Oxford"
         ],
         "employers": [
           {
@@ -439,14 +439,14 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Ford%202011.jpg",
         "occupations": [
           "taekwondo athlete",
-          "entrepreneur",
-          "business executive"
+          "business executive",
+          "entrepreneur"
         ],
         "education": [
-          "Princeton University",
           "Hotchkiss School",
           "MIT Sloan School of Management",
           "Massachusetts Institute of Technology",
+          "Princeton University",
           "Sloan Fellows Program"
         ],
         "employers": [
@@ -485,9 +485,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ambassador%20Jon%20Huntsman.jpg",
         "occupations": [
           "missionary",
-          "politician",
           "diplomat",
           "governor",
+          "politician",
           "ambassador"
         ],
         "education": [

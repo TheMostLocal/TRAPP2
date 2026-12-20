@@ -1,0 +1,36 @@
+{
+  "qid": "Q119721378",
+  "name": "Daniela Amodei",
+  "dateOfBirth": "1987-08-14",
+  "birthPlace": "San Francisco",
+  "image": null,
+  "occupations": [
+    "entrepreneur"
+  ],
+  "education": [
+    "University of California, Santa Cruz"
+  ],
+  "employers": [
+    {
+      "company": "Stripe",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "OpenAI",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Anthropic",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ANT",
+    "ANT",
+    "ANT"
+  ]
+}

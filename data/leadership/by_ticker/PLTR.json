@@ -1,6 +1,6 @@
 {
   "ticker": "PLTR",
-  "fetchedAt": "2026-12-13T21:07:21.855569Z",
+  "fetchedAt": "2026-12-20T12:30:25.016588Z",
   "people": [
     {
       "qid": "Q19560940",
@@ -105,8 +105,8 @@
           "manager",
           "banker",
           "investor",
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "writer"
         ],
         "education": [
@@ -176,10 +176,15 @@
           "businessperson"
         ],
         "education": [
-          "Mission San Jose High School",
-          "Stanford University"
+          "Stanford University",
+          "Mission San Jose High School"
         ],
         "employers": [
+          {
+            "company": "Clarium Capital",
+            "start": null,
+            "end": "2004-01-01"
+          },
           {
             "company": "Addepar",
             "start": "2009-01-01",
@@ -204,11 +209,6 @@
             "company": "Palantir Technologies",
             "start": "2004-01-01",
             "end": "2009-01-01"
-          },
-          {
-            "company": "Clarium Capital",
-            "start": null,
-            "end": "2004-01-01"
           }
         ],
         "positions": [
@@ -248,8 +248,8 @@
           "manager",
           "banker",
           "investor",
-          "computer scientist",
           "entrepreneur",
+          "computer scientist",
           "writer"
         ],
         "education": [

@@ -1,6 +1,6 @@
 {
   "ticker": "EXC",
-  "fetchedAt": "2026-12-06T16:02:36.214538Z",
+  "fetchedAt": "2026-12-20T12:30:24.984792Z",
   "people": [
     {
       "qid": "Q114959854",
@@ -38,9 +38,9 @@
           "businessperson"
         ],
         "education": [
-          "Paris Institute of Political Studies",
+          "University of Pennsylvania",
           "Stanford Graduate School of Business",
-          "University of Pennsylvania"
+          "Paris Institute of Political Studies"
         ],
         "employers": [],
         "positions": []

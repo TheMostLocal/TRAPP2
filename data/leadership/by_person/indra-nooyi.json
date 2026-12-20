@@ -17,6 +17,16 @@
   ],
   "employers": [
     {
+      "company": "PepsiCo",
+      "start": "1994-01-01",
+      "end": "2018-01-01"
+    },
+    {
+      "company": "Booz Allen Hamilton",
+      "start": null,
+      "end": null
+    },
+    {
       "company": "Motorola",
       "start": null,
       "end": null
@@ -33,26 +43,6 @@
     },
     {
       "company": "ABB Group",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "PepsiCo",
-      "start": "1994-01-01",
-      "end": "2018-01-01"
-    },
-    {
-      "company": "Boston Consulting Group",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "ABB Group",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "Booz Allen Hamilton",
       "start": null,
       "end": null
     },

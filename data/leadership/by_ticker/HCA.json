@@ -1,6 +1,6 @@
 {
   "ticker": "HCA",
-  "fetchedAt": "2026-12-13T21:18:32.129767Z",
+  "fetchedAt": "2026-12-20T12:30:24.991063Z",
   "people": [
     {
       "qid": "Q80049510",
@@ -18,8 +18,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Syracuse University",
-          "University of Chicago"
+          "University of Chicago",
+          "Syracuse University"
         ],
         "employers": [
           {
@@ -56,8 +56,8 @@
           "businessperson"
         ],
         "education": [
-          "Princeton University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [],
         "positions": []
@@ -119,8 +119,8 @@
         "birthPlace": "San Diego",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Meg%20Crofton%20%283694392840%29%20%28cropped%29.jpg",
         "occupations": [
-          "president",
-          "businessperson"
+          "businessperson",
+          "president"
         ],
         "education": [
           "Rollins College",

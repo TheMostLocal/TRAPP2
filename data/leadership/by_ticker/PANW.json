@@ -1,6 +1,6 @@
 {
   "ticker": "PANW",
-  "fetchedAt": "2026-12-13T21:07:21.852481Z",
+  "fetchedAt": "2026-12-20T12:30:25.013578Z",
   "people": [
     {
       "qid": "Q7034852",
@@ -17,11 +17,11 @@
           "scientist"
         ],
         "education": [
-          "Boston College",
-          "Northeastern University",
           "The Air Force School",
           "Indian Institute of Technology (BHU) Varanasi",
-          "Banaras Hindu University"
+          "Banaras Hindu University",
+          "Boston College",
+          "Northeastern University"
         ],
         "employers": [
           {

@@ -1,6 +1,6 @@
 {
   "ticker": "PFE",
-  "fetchedAt": "2026-12-13T21:07:21.853444Z",
+  "fetchedAt": "2026-12-20T12:30:25.014560Z",
   "people": [
     {
       "qid": "Q63400080",
@@ -52,11 +52,11 @@
         "birthPlace": "Boston",
         "image": null,
         "occupations": [
-          "molecular geneticist",
-          "biochemist",
+          "university teacher",
           "researcher",
-          "physician",
-          "university teacher"
+          "biochemist",
+          "molecular geneticist",
+          "physician"
         ],
         "education": [
           "Stanford University"
@@ -147,9 +147,9 @@
           "chief executive officer"
         ],
         "education": [
-          "University of California, Berkeley",
           "University of Nevada, Reno",
           "University of California, San Francisco",
+          "University of California, Berkeley",
           "Bishop Manogue High School"
         ],
         "employers": [
@@ -222,8 +222,8 @@
         "birthPlace": "Bucharest",
         "image": null,
         "occupations": [
-          "immunologist",
-          "researcher"
+          "researcher",
+          "immunologist"
         ],
         "education": [
           "Washington University in St. Louis",
@@ -297,8 +297,8 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Susan%20Hockfield%20-%20World%20Economic%20Forum%20Annual%20Meeting%202012.jpg",
         "occupations": [
-          "physiologist",
           "neuroscientist",
+          "physiologist",
           "university teacher"
         ],
         "education": [
@@ -457,8 +457,8 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Macri%20%26%20Quincey%20Davos%202018%2001%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "King Edward's School",
@@ -510,8 +510,8 @@
         "birthPlace": "Ludwigsburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Carl%20Frederick%20Erhart%20%281821-1891%29%20portrait.jpg",
         "occupations": [
-          "businessperson",
-          "chemist"
+          "chemist",
+          "businessperson"
         ],
         "education": [],
         "employers": [

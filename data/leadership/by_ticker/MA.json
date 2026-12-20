@@ -1,6 +1,6 @@
 {
   "ticker": "MA",
-  "fetchedAt": "2026-12-13T21:18:32.138047Z",
+  "fetchedAt": "2026-12-20T12:30:25.001633Z",
   "people": [
     {
       "qid": "Q115735747",
@@ -116,9 +116,9 @@
           "businessperson"
         ],
         "education": [
-          "Princeton University",
           "Harvard Law School",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Princeton University"
         ],
         "employers": [
           {
@@ -286,8 +286,8 @@
           "teacher"
         ],
         "education": [
-          "Yale University",
-          "Stanford University"
+          "Stanford University",
+          "Yale University"
         ],
         "employers": [
           {
@@ -357,8 +357,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "banker"
+          "banker",
+          "entrepreneur"
         ],
         "education": [
           "California State University, Fullerton"
@@ -436,10 +436,10 @@
           "businessperson"
         ],
         "education": [
-          "Marsha Stern Talmudical Academy",
-          "Columbia College",
           "Columbia University",
-          "Harvard Law School"
+          "Harvard Law School",
+          "Marsha Stern Talmudical Academy",
+          "Columbia College"
         ],
         "employers": [],
         "positions": [

@@ -5,11 +5,11 @@
   "birthPlace": "Boston",
   "image": null,
   "occupations": [
-    "molecular geneticist",
-    "biochemist",
+    "university teacher",
     "researcher",
-    "physician",
-    "university teacher"
+    "biochemist",
+    "molecular geneticist",
+    "physician"
   ],
   "education": [
     "Stanford University"

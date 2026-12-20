@@ -1,6 +1,6 @@
 {
   "ticker": "PINS",
-  "fetchedAt": "2026-12-13T21:07:21.855158Z",
+  "fetchedAt": "2026-12-20T12:30:25.016171Z",
   "people": [
     {
       "qid": "Q4273954",
@@ -14,8 +14,8 @@
         "birthPlace": "Des Moines",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Silbermann%20face.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Theodore Roosevelt High School",

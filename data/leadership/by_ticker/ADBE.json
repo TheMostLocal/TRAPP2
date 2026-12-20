@@ -1,6 +1,6 @@
 {
   "ticker": "ADBE",
-  "fetchedAt": "2026-12-06T16:02:36.192158Z",
+  "fetchedAt": "2026-12-20T12:30:24.959944Z",
   "people": [
     {
       "qid": "Q2622748",
@@ -14,14 +14,14 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
-          "University of California, Berkeley",
           "Haas School of Business",
           "Osmania University",
           "Bowling Green State University",
+          "University of California, Berkeley",
           "North-Eastern Hill University"
         ],
         "employers": [],
@@ -293,7 +293,7 @@
       "career": {
         "qid": "Q110471964",
         "name": "Cristiano Amon",
-        "dateOfBirth": "1972-11-24",
+        "dateOfBirth": "1970-01-01",
         "birthPlace": "Campinas",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CristianoAmon.jpeg",
         "occupations": [
@@ -380,8 +380,8 @@
           "businessperson"
         ],
         "education": [
-          "Temple University Beasley School of Law",
-          "Harvard University"
+          "Harvard University",
+          "Temple University Beasley School of Law"
         ],
         "employers": [
           {
@@ -412,14 +412,14 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adobe%20CEO%20Shantanu%20Narayen.jpg",
         "occupations": [
-          "businessperson",
-          "computer scientist"
+          "computer scientist",
+          "businessperson"
         ],
         "education": [
-          "University of California, Berkeley",
           "Haas School of Business",
           "Osmania University",
           "Bowling Green State University",
+          "University of California, Berkeley",
           "North-Eastern Hill University"
         ],
         "employers": [],
@@ -452,9 +452,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Geschke%20photo.png",
         "occupations": [
           "university teacher",
+          "entrepreneur",
           "software developer",
-          "computer scientist",
-          "entrepreneur"
+          "computer scientist"
         ],
         "education": [
           "Xavier University",
@@ -499,10 +499,10 @@
         "birthPlace": "Salt Lake City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Warnock%202008.jpg",
         "occupations": [
-          "engineer",
           "entrepreneur",
-          "mathematician",
           "computer scientist",
+          "mathematician",
+          "engineer",
           "businessperson"
         ],
         "education": [

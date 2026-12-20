@@ -1,6 +1,6 @@
 {
   "ticker": "NFLX",
-  "fetchedAt": "2026-12-13T21:07:21.848537Z",
+  "fetchedAt": "2026-12-20T12:30:25.009605Z",
   "people": [
     {
       "qid": "Q19661212",
@@ -11,7 +11,7 @@
         "qid": "Q19661212",
         "name": "Ted Sarandos",
         "dateOfBirth": "1964-07-30",
-        "birthPlace": "Phoenix",
+        "birthPlace": "Long Branch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
           "film producer",
@@ -150,13 +150,13 @@
         "birthPlace": "Kingston",
         "image": null,
         "occupations": [
-          "general director",
-          "businessperson"
+          "businessperson",
+          "general director"
         ],
         "education": [
+          "Harvard University",
           "Harvard Graduate School of Education",
-          "College of New Rochelle",
-          "Harvard University"
+          "College of New Rochelle"
         ],
         "employers": [
           {
@@ -186,11 +186,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%B6pfner-Mathias%20%28cropped%29.jpg",
         "occupations": [
           "musicologist",
-          "journalist",
-          "editor-in-chief",
-          "supervisory board member",
           "lobbyist",
           "chairperson of the executive board",
+          "supervisory board member",
+          "journalist",
+          "editor-in-chief",
           "businessperson"
         ],
         "education": [],
@@ -207,7 +207,7 @@
         "qid": "Q19661212",
         "name": "Ted Sarandos",
         "dateOfBirth": "1964-07-30",
-        "birthPlace": "Phoenix",
+        "birthPlace": "Long Branch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
           "film producer",
@@ -253,8 +253,8 @@
         "birthPlace": "Zimbabwe",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Strive%20Masiwia%2C%20Chairman%2C%20Econet%20Wireless%20%2834345475883%29.jpg",
         "occupations": [
-          "philanthropist",
           "humanitarian",
+          "philanthropist",
           "businessperson"
         ],
         "education": [
@@ -303,8 +303,8 @@
         "birthPlace": "Boston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reed%20Hastings%2C%20Web%202.0%20Conference.jpg",
         "occupations": [
-          "chief executive officer",
           "philanthropist",
+          "chief executive officer",
           "entrepreneur"
         ],
         "education": [
@@ -336,9 +336,9 @@
         "birthPlace": "Milwaukee",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Smith%20-%20Microsoft%20-%2001.jpg",
         "occupations": [
-          "jurist",
+          "lawyer",
           "businessperson",
-          "lawyer"
+          "jurist"
         ],
         "education": [
           "Appleton West High School",
@@ -368,8 +368,8 @@
         "birthPlace": "Boston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reed%20Hastings%2C%20Web%202.0%20Conference.jpg",
         "occupations": [
-          "chief executive officer",
           "philanthropist",
+          "chief executive officer",
           "entrepreneur"
         ],
         "education": [

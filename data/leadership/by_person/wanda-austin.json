@@ -9,13 +9,18 @@
     "military flight engineer"
   ],
   "education": [
+    "University of Pittsburgh",
+    "University of Southern California",
     "Bronx High School of Science",
     "Franklin & Marshall College",
-    "USC Viterbi School of Engineering",
-    "University of Pittsburgh",
-    "University of Southern California"
+    "USC Viterbi School of Engineering"
   ],
   "employers": [
+    {
+      "company": "Apple Inc.",
+      "start": null,
+      "end": null
+    },
     {
       "company": "The Aerospace Corporation",
       "start": "1979-01-01",

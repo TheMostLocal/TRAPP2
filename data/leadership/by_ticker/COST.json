@@ -1,6 +1,6 @@
 {
   "ticker": "COST",
-  "fetchedAt": "2026-12-06T16:02:36.205421Z",
+  "fetchedAt": "2026-12-20T12:30:24.975252Z",
   "people": [
     {
       "qid": "Q114361370",
@@ -74,16 +74,6 @@
             "end": null
           },
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Hudson's Bay Company",
-            "start": "2018-02-19",
-            "end": "2020-03-13"
-          },
-          {
             "company": "CVS Pharmacy",
             "start": "1992-01-01",
             "end": "2018-01-01"
@@ -149,9 +139,9 @@
           "businessperson"
         ],
         "education": [
-          "Choate Rosemary Hall",
           "Harvard Business School",
-          "Harvard College"
+          "Harvard College",
+          "Choate Rosemary Hall"
         ],
         "employers": [],
         "positions": [
@@ -217,8 +207,8 @@
         "birthPlace": "Neptune Township",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "College of the Holy Cross"
@@ -259,7 +249,7 @@
       "career": {
         "qid": "Q6262563",
         "name": "John W. Stanton",
-        "dateOfBirth": null,
+        "dateOfBirth": "1955-01-01",
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/2009%20Secretary%20of%20State%27s%20Award%20for%20Corporate%20Excellence.jpg",
         "occupations": [
@@ -296,12 +286,12 @@
         "qid": "Q6174749",
         "name": "Jeff Raikes",
         "dateOfBirth": "1958-05-29",
-        "birthPlace": "Nebraska",
+        "birthPlace": "Ashland",
         "image": null,
         "occupations": [
-          "chief executive officer",
           "computer scientist",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Stanford University"
@@ -347,9 +337,9 @@
         "birthPlace": "London",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Secretary%20Jewell%20and%20the%20Northwest%20Youth%20Corps%20%288818705428%29.jpg",
         "occupations": [
+          "businessperson",
           "politician",
-          "engineer",
-          "businessperson"
+          "engineer"
         ],
         "education": [
           "Seattle Country Day School",
@@ -460,9 +450,9 @@
           "investor"
         ],
         "education": [
+          "Omaha Central High School",
           "California Institute of Technology",
           "Harvard Law School",
-          "Omaha Central High School",
           "University of Michigan College of Literature, Science, and the Arts"
         ],
         "employers": [

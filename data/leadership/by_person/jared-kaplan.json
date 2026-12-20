@@ -1,0 +1,30 @@
+{
+  "qid": "Q102649624",
+  "name": "Jared Kaplan",
+  "dateOfBirth": null,
+  "birthPlace": "Chicago",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Kaplan%20%28cropped%29.jpg",
+  "occupations": [
+    "physicist",
+    "artificial intelligence researcher"
+  ],
+  "education": [
+    "Harvard University"
+  ],
+  "employers": [
+    {
+      "company": "Johns Hopkins University",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "Anthropic",
+      "start": null,
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ANT"
+  ]
+}
