@@ -163,7 +163,8 @@
       "name": "Ronald Sugar",
       "slug": "ronald-sugar",
       "tickers": [
-        "UBER"
+        "AAPL",
+        "CVX"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -255,7 +256,7 @@
       "name": "Rick Waddell",
       "slug": "rick-waddell",
       "tickers": [
-        "IBM"
+        "ABBV"
       ],
       "positionsCount": 1,
       "employersCount": 0
@@ -265,7 +266,8 @@
       "name": "Glenn Tilton",
       "slug": "glenn-tilton",
       "tickers": [
-        "PSX"
+        "ABBV",
+        "ABT"
       ],
       "positionsCount": 2,
       "employersCount": 1
@@ -356,7 +358,7 @@
       "name": "Roxanne Austin",
       "slug": "roxanne-austin",
       "tickers": [
-        "VZ"
+        "ABBV"
       ],
       "positionsCount": 1,
       "employersCount": 0
@@ -622,7 +624,7 @@
       "name": "Tracey Travis",
       "slug": "tracey-travis",
       "tickers": [
-        "META"
+        "ACN"
       ],
       "positionsCount": 3,
       "employersCount": 0
@@ -642,7 +644,8 @@
       "name": "Beth E. Mooney",
       "slug": "beth-e-mooney",
       "tickers": [
-        "T"
+        "ACN",
+        "F"
       ],
       "positionsCount": 2,
       "employersCount": 1
@@ -692,7 +695,8 @@
       "name": "Shantanu Narayen",
       "slug": "shantanu-narayen",
       "tickers": [
-        "PFE"
+        "ADBE",
+        "ADBE"
       ],
       "positionsCount": 2,
       "employersCount": 0
@@ -752,8 +756,7 @@
       "name": "David A. Ricks",
       "slug": "david-a-ricks",
       "tickers": [
-        "LLY",
-        "LLY"
+        "ADBE"
       ],
       "positionsCount": 3,
       "employersCount": 0
@@ -773,7 +776,7 @@
       "name": "Cristiano Amon",
       "slug": "cristiano-amon",
       "tickers": [
-        "QCOM"
+        "ADBE"
       ],
       "positionsCount": 3,
       "employersCount": 1
@@ -904,7 +907,7 @@
       "name": "W. Don Cornwell",
       "slug": "w-don-cornwell",
       "tickers": [
-        "PFE"
+        "AIG"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -1382,7 +1385,7 @@
       "name": "Lisa Davis",
       "slug": "lisa-davis",
       "tickers": [
-        "PSX"
+        "APD"
       ],
       "positionsCount": 1,
       "employersCount": 1
@@ -1422,7 +1425,8 @@
       "name": "Tan Hock Eng",
       "slug": "tan-hock-eng",
       "tickers": [
-        "META"
+        "AVGO",
+        "AVGO"
       ],
       "positionsCount": 1,
       "employersCount": 6
@@ -1734,7 +1738,7 @@
       "name": "Robert A. Bradway",
       "slug": "robert-a-bradway",
       "tickers": [
-        "BA"
+        "AMGN"
       ],
       "positionsCount": 0,
       "employersCount": 1
@@ -1916,8 +1920,7 @@
       "name": "Denise Ramos",
       "slug": "denise-ramos",
       "tickers": [
-        "PSX",
-        "RTX"
+        "BAC"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -2081,7 +2084,7 @@
       "name": "Jim Turley",
       "slug": "jim-turley",
       "tickers": [
-        "NOC"
+        "C"
       ],
       "positionsCount": 0,
       "employersCount": 1
@@ -2091,7 +2094,7 @@
       "name": "Ren\u00e9e James",
       "slug": "ren-e-james",
       "tickers": [
-        "ORCL"
+        "C"
       ],
       "positionsCount": 2,
       "employersCount": 2
@@ -2101,7 +2104,7 @@
       "name": "Peter Henry",
       "slug": "peter-henry",
       "tickers": [
-        "NKE"
+        "C"
       ],
       "positionsCount": 0,
       "employersCount": 2
@@ -2223,7 +2226,8 @@
       "name": "Debra Reed",
       "slug": "debra-reed",
       "tickers": [
-        "LMT"
+        "CAT",
+        "CVX"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -2383,7 +2387,7 @@
       "name": "Mark McClellan",
       "slug": "mark-mcclellan",
       "tickers": [
-        "JNJ"
+        "CI"
       ],
       "positionsCount": 2,
       "employersCount": 0
@@ -2537,8 +2541,7 @@
       "slug": "ryan-lance",
       "tickers": [
         "COP",
-        "COP",
-        "FCX"
+        "COP"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -2840,7 +2843,7 @@
       "name": "John W. Stanton",
       "slug": "john-w-stanton",
       "tickers": [
-        "MSFT"
+        "COST"
       ],
       "positionsCount": 2,
       "employersCount": 0
@@ -2994,8 +2997,7 @@
       "name": "Dan Schulman",
       "slug": "dan-schulman",
       "tickers": [
-        "PYPL",
-        "VZ"
+        "CSCO"
       ],
       "positionsCount": 1,
       "employersCount": 0
@@ -3045,7 +3047,7 @@
       "name": "John Harris",
       "slug": "john-harris",
       "tickers": [
-        "XOM"
+        "CSCO"
       ],
       "positionsCount": 1,
       "employersCount": 0
@@ -3147,7 +3149,7 @@
       "name": "Roger N. Farah",
       "slug": "roger-n-farah",
       "tickers": [
-        "PGR"
+        "CVS"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -3227,7 +3229,7 @@
       "name": "Mark T. Bertolini",
       "slug": "mark-t-bertolini",
       "tickers": [
-        "VZ"
+        "CVS"
       ],
       "positionsCount": 0,
       "employersCount": 2
@@ -3237,7 +3239,7 @@
       "name": "Nancy-Ann DeParle",
       "slug": "nancy-ann-deparle",
       "tickers": [
-        "HCA"
+        "CVS"
       ],
       "positionsCount": 0,
       "employersCount": 1
@@ -3298,7 +3300,7 @@
       "name": "Charles Moorman",
       "slug": "charles-moorman",
       "tickers": [
-        "ORCL"
+        "CVX"
       ],
       "positionsCount": 0,
       "employersCount": 2
@@ -3308,7 +3310,7 @@
       "name": "Marillyn Hewson",
       "slug": "marillyn-hewson",
       "tickers": [
-        "JNJ"
+        "CVX"
       ],
       "positionsCount": 3,
       "employersCount": 1
@@ -3341,7 +3343,7 @@
         "CVX"
       ],
       "positionsCount": 0,
-      "employersCount": 2
+      "employersCount": 3
     },
     {
       "qid": "Q466993",
@@ -3369,7 +3371,7 @@
       "name": "Tony Xu",
       "slug": "tony-xu",
       "tickers": [
-        "META"
+        "DASH"
       ],
       "positionsCount": 0,
       "employersCount": 1
@@ -3409,7 +3411,6 @@
       "name": "Bob Chapek",
       "slug": "bob-chapek",
       "tickers": [
-        "DIS",
         "DIS"
       ],
       "positionsCount": 2,
@@ -3545,7 +3546,7 @@
       "name": "Mark Parker",
       "slug": "mark-parker",
       "tickers": [
-        "NKE"
+        "DIS"
       ],
       "positionsCount": 0,
       "employersCount": 1
@@ -3555,7 +3556,7 @@
       "name": "Safra Catz",
       "slug": "safra-catz",
       "tickers": [
-        "ORCL"
+        "DIS"
       ],
       "positionsCount": 6,
       "employersCount": 2
@@ -3939,7 +3940,7 @@
       "name": "William Kennard",
       "slug": "william-kennard",
       "tickers": [
-        "T"
+        "F"
       ],
       "positionsCount": 2,
       "employersCount": 1
@@ -4021,7 +4022,8 @@
       "name": "Phebe Novakovic",
       "slug": "phebe-novakovic",
       "tickers": [
-        "JPM"
+        "GD",
+        "GD"
       ],
       "positionsCount": 2,
       "employersCount": 3
@@ -4071,7 +4073,7 @@
       "name": "James Crown",
       "slug": "james-crown",
       "tickers": [
-        "JPM"
+        "GD"
       ],
       "positionsCount": 1,
       "employersCount": 0
@@ -4313,7 +4315,7 @@
       "name": "Patricia Russo",
       "slug": "patricia-russo",
       "tickers": [
-        "MRK"
+        "GM"
       ],
       "positionsCount": 2,
       "employersCount": 2
@@ -4363,8 +4365,7 @@
       "name": "Thomas Schoewe",
       "slug": "thomas-schoewe",
       "tickers": [
-        "GM",
-        "NOC"
+        "GM"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -4424,8 +4425,7 @@
       "name": "Aneel Bhusri",
       "slug": "aneel-bhusri",
       "tickers": [
-        "WDAY",
-        "WDAY"
+        "GM"
       ],
       "positionsCount": 2,
       "employersCount": 0
@@ -4538,7 +4538,7 @@
       "name": "Jan E. Tighe",
       "slug": "jan-e-tighe",
       "tickers": [
-        "PGR"
+        "GS"
       ],
       "positionsCount": 0,
       "employersCount": 0
@@ -9717,6 +9717,7 @@
       "name": "Ken Xie",
       "slug": "ken-xie",
       "tickers": [
+        "FTNT",
         "FTNT"
       ],
       "positionsCount": 0,
@@ -9731,6 +9732,110 @@
       ],
       "positionsCount": 0,
       "employersCount": 0
+    },
+    {
+      "qid": "Q103335665",
+      "name": "Dario Amodei",
+      "slug": "dario-amodei",
+      "tickers": [
+        "ANT",
+        "ANT",
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q119721378",
+      "name": "Daniela Amodei",
+      "slug": "daniela-amodei",
+      "tickers": [
+        "ANT",
+        "ANT",
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q38589106",
+      "name": "Vasant Narasimhan",
+      "slug": "vasant-narasimhan",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q7306657",
+      "name": "Reed Hastings",
+      "slug": "reed-hastings",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 1,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q5107236",
+      "name": "Chris Liddell",
+      "slug": "chris-liddell",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 1,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q50358648",
+      "name": "Chris Olah",
+      "slug": "chris-olah",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 3
+    },
+    {
+      "qid": "Q135111322",
+      "name": "Jack Clark",
+      "slug": "jack-clark",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 4
+    },
+    {
+      "qid": "Q115662131",
+      "name": "Tom B. Brown",
+      "slug": "tom-b-brown",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q105285886",
+      "name": "Sam McCandlish",
+      "slug": "sam-mccandlish",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
+    },
+    {
+      "qid": "Q102649624",
+      "name": "Jared Kaplan",
+      "slug": "jared-kaplan",
+      "tickers": [
+        "ANT"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
     }
   ]
 }

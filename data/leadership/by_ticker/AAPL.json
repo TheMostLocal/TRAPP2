@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-12-06T16:02:36.189350Z",
+  "fetchedAt": "2026-12-20T11:55:21.748451Z",
   "people": [
     {
       "qid": "Q709063",
@@ -14,9 +14,9 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
+          "molecular biologist",
           "biochemist",
-          "businessperson",
-          "molecular biologist"
+          "businessperson"
         ],
         "education": [
           "University of California, San Francisco",
@@ -35,108 +35,6 @@
             "company": null,
             "start": "2011-01-01",
             "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q19673",
-      "name": "Al Gore",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q19673",
-        "name": "Al Gore",
-        "dateOfBirth": "1948-03-31",
-        "birthPlace": "Washington, D.C.",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Al%20Gore%2C%20Vice%20President%20of%20the%20United%20States%2C%20official%20portrait%201994.jpg",
-        "occupations": [
-          "climate activist",
-          "orator",
-          "university teacher",
-          "blogger",
-          "businessperson",
-          "environmentalist",
-          "financier",
-          "farmer",
-          "journalist",
-          "politician",
-          "writer"
-        ],
-        "education": [
-          "Vanderbilt University Divinity School",
-          "St. Albans School",
-          "Defense Information School",
-          "Harvard College",
-          "Vanderbilt University"
-        ],
-        "employers": [
-          {
-            "company": "University of California, Los Angeles",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "United States senator",
-            "company": null,
-            "start": "1989-01-03",
-            "end": "1991-01-03"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1983-01-03",
-            "end": "1985-01-03"
-          },
-          {
-            "title": "United States senator",
-            "company": null,
-            "start": "1987-01-03",
-            "end": "1989-01-03"
-          },
-          {
-            "title": "Vice President of the United States",
-            "company": null,
-            "start": "1993-01-20",
-            "end": "2001-01-20"
-          },
-          {
-            "title": "board member",
-            "company": null,
-            "start": null,
-            "end": null
-          },
-          {
-            "title": "United States senator",
-            "company": null,
-            "start": "1985-01-03",
-            "end": "1987-01-03"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1979-01-03",
-            "end": "1981-01-03"
-          },
-          {
-            "title": "United States senator",
-            "company": null,
-            "start": "1991-01-03",
-            "end": "1993-01-02"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1981-01-03",
-            "end": "1983-01-03"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1977-01-03",
-            "end": "1979-01-03"
           }
         ]
       }
@@ -231,9 +129,9 @@
         "birthPlace": "Seattle",
         "image": null,
         "occupations": [
+          "molecular biologist",
           "biochemist",
-          "businessperson",
-          "molecular biologist"
+          "businessperson"
         ],
         "education": [
           "University of California, San Francisco",
@@ -292,6 +190,108 @@
       }
     },
     {
+      "qid": "Q19673",
+      "name": "Al Gore",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q19673",
+        "name": "Al Gore",
+        "dateOfBirth": "1948-03-31",
+        "birthPlace": "Washington, D.C.",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Al%20Gore%2C%20Vice%20President%20of%20the%20United%20States%2C%20official%20portrait%201994.jpg",
+        "occupations": [
+          "financier",
+          "journalist",
+          "university teacher",
+          "climate activist",
+          "orator",
+          "farmer",
+          "blogger",
+          "environmentalist",
+          "businessperson",
+          "writer",
+          "politician"
+        ],
+        "education": [
+          "Harvard College",
+          "Vanderbilt University",
+          "Vanderbilt University Divinity School",
+          "St. Albans School",
+          "Defense Information School"
+        ],
+        "employers": [
+          {
+            "company": "University of California, Los Angeles",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "United States senator",
+            "company": null,
+            "start": "1989-01-03",
+            "end": "1991-01-03"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1983-01-03",
+            "end": "1985-01-03"
+          },
+          {
+            "title": "United States senator",
+            "company": null,
+            "start": "1987-01-03",
+            "end": "1989-01-03"
+          },
+          {
+            "title": "Vice President of the United States",
+            "company": null,
+            "start": "1993-01-20",
+            "end": "2001-01-20"
+          },
+          {
+            "title": "board member",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
+            "title": "United States senator",
+            "company": null,
+            "start": "1985-01-03",
+            "end": "1987-01-03"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1981-01-03",
+            "end": "1983-01-03"
+          },
+          {
+            "title": "United States senator",
+            "company": null,
+            "start": "1991-01-03",
+            "end": "1993-01-02"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1977-01-03",
+            "end": "1979-01-03"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1979-01-03",
+            "end": "1981-01-03"
+          }
+        ]
+      }
+    },
+    {
       "qid": "Q483382",
       "name": "Steve Wozniak",
       "role_at_company": "Founder",
@@ -304,21 +304,21 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak.jpg",
         "occupations": [
           "programmer",
+          "engineer",
           "electronics technician",
           "inventor",
           "entrepreneur",
-          "engineer",
           "computer scientist",
           "businessperson",
           "teacher",
           "actor"
         ],
         "education": [
+          "Homestead High School",
           "University of Colorado",
           "De Anza College",
           "University of Colorado Boulder",
-          "University of California, Berkeley",
-          "Homestead High School"
+          "University of California, Berkeley"
         ],
         "employers": [
           {
@@ -355,18 +355,18 @@
         "name": "Steve Jobs",
         "dateOfBirth": "1955-02-24",
         "birthPlace": "San Francisco",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20Headshot%202010-CROP2.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20with%20red%20shawl%20edit.jpg",
         "occupations": [
+          "film producer",
+          "financier",
+          "technology entrepreneur",
           "founder",
           "designer",
-          "technology entrepreneur",
-          "film producer",
           "general manager",
           "executive producer",
-          "financier",
           "computer scientist",
-          "inventor",
-          "entrepreneur"
+          "entrepreneur",
+          "inventor"
         ],
         "education": [
           "Homestead High School",
@@ -374,6 +374,11 @@
           "De Anza College"
         ],
         "employers": [
+          {
+            "company": "NeXT",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Atari, Inc.",
             "start": null,
@@ -385,17 +390,7 @@
             "end": null
           },
           {
-            "company": "NeXT",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Pixar",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Atari, Inc.",
             "start": null,
             "end": null
           }

@@ -1,0 +1,28 @@
+{
+  "qid": "Q5107236",
+  "name": "Chris Liddell",
+  "dateOfBirth": "1958-04-24",
+  "birthPlace": "Matamata",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Liddell.jpg",
+  "occupations": [
+    "politician",
+    "businessperson",
+    "philanthropist"
+  ],
+  "education": [
+    "Worcester College",
+    "University of Auckland"
+  ],
+  "employers": [],
+  "positions": [
+    {
+      "title": "White House Deputy Chief of Staff",
+      "company": null,
+      "start": "2018-03-19",
+      "end": "2021-01-20"
+    }
+  ],
+  "currentTickers": [
+    "ANT"
+  ]
+}

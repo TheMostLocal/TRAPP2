@@ -1,6 +1,6 @@
 {
   "ticker": "CMCSA",
-  "fetchedAt": "2026-12-06T16:02:36.203211Z",
+  "fetchedAt": "2026-12-20T11:55:21.763619Z",
   "people": [
     {
       "qid": "Q4964404",
@@ -14,8 +14,8 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Roberts%20Comcast.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "Germantown Academy",
@@ -50,8 +50,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "academic"
+          "academic",
+          "businessperson"
         ],
         "education": [
           "Rice University",
@@ -101,6 +101,11 @@
         ],
         "employers": [
           {
+            "company": "Bright House Networks",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Advance Publications",
             "start": null,
             "end": null
@@ -112,11 +117,6 @@
           },
           {
             "company": "Syracuse University",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Bright House Networks",
             "start": null,
             "end": null
           }
@@ -156,11 +156,11 @@
         "qid": "Q108809595",
         "name": "Madeline Bell",
         "dateOfBirth": "1961-05-11",
-        "birthPlace": null,
+        "birthPlace": "Delaware County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Madeline%20Bell%20Headshot%202022.jpg",
         "occupations": [
-          "nurse",
-          "business executive"
+          "business executive",
+          "nurse"
         ],
         "education": [
           "Villanova University",
@@ -229,8 +229,8 @@
         ],
         "education": [
           "Duke University",
-          "New York University",
-          "Stern School of Business"
+          "Stern School of Business",
+          "New York University"
         ],
         "employers": [
           {
@@ -288,8 +288,8 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Roberts%20Comcast.jpg",
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "Germantown Academy",
@@ -327,8 +327,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Pennsylvania",
-          "The Wharton School"
+          "The Wharton School",
+          "University of Pennsylvania"
         ],
         "employers": [
           {

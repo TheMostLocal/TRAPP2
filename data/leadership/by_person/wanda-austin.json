@@ -11,9 +11,9 @@
   "education": [
     "Bronx High School of Science",
     "Franklin & Marshall College",
-    "USC Viterbi School of Engineering",
     "University of Pittsburgh",
-    "University of Southern California"
+    "University of Southern California",
+    "USC Viterbi School of Engineering"
   ],
   "employers": [
     {
@@ -25,6 +25,11 @@
       "company": "Rockwell International",
       "start": "1977-01-01",
       "end": "1979-01-01"
+    },
+    {
+      "company": "Apple Inc.",
+      "start": null,
+      "end": null
     }
   ],
   "positions": [],

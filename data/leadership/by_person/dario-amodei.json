@@ -1,0 +1,28 @@
+{
+  "qid": "Q103335665",
+  "name": "Dario Amodei",
+  "dateOfBirth": "1983-01-13",
+  "birthPlace": "San Francisco",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
+  "occupations": [
+    "artificial intelligence researcher",
+    "physicist",
+    "technology entrepreneur"
+  ],
+  "education": [
+    "Princeton University"
+  ],
+  "employers": [
+    {
+      "company": "OpenAI",
+      "start": null,
+      "end": "2020-12-01"
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ANT",
+    "ANT",
+    "ANT"
+  ]
+}

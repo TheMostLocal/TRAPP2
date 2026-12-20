@@ -1,6 +1,6 @@
 {
   "ticker": "BA",
-  "fetchedAt": "2026-12-06T16:02:36.198138Z",
+  "fetchedAt": "2026-12-20T11:55:21.758177Z",
   "people": [
     {
       "qid": "Q104862847",
@@ -132,8 +132,8 @@
         "occupations": [
           "merchant",
           "cricketer",
-          "engineer",
-          "businessperson"
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "Christ Church Grammar School",
@@ -177,8 +177,8 @@
         "birthPlace": "Dublin",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Willie%20Walsh%20%28cropped%29.jpg",
         "occupations": [
-          "entrepreneur",
           "literary scholar",
+          "entrepreneur",
           "businessperson"
         ],
         "education": [
@@ -243,9 +243,9 @@
         "image": null,
         "occupations": [
           "manager",
+          "economist",
           "politician",
-          "university teacher",
-          "economist"
+          "university teacher"
         ],
         "education": [
           "University of Glasgow",
@@ -274,8 +274,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "businessperson",
-          "politician"
+          "politician",
+          "businessperson"
         ],
         "education": [
           "Haileybury and Imperial Service College",
@@ -331,8 +331,8 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "businessperson",
-          "association football player"
+          "association football player",
+          "businessperson"
         ],
         "education": [
           "Westminster City School"

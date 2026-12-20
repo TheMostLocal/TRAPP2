@@ -1,0 +1,39 @@
+{
+  "qid": "Q135111322",
+  "name": "Jack Clark",
+  "dateOfBirth": "1989-01-01",
+  "birthPlace": "Brighton",
+  "image": null,
+  "occupations": [
+    "artificial intelligence researcher"
+  ],
+  "education": [
+    "University of East Anglia"
+  ],
+  "employers": [
+    {
+      "company": "Bloomberg L.P.",
+      "start": "2014-01-01",
+      "end": "2016-01-01"
+    },
+    {
+      "company": "OpenAI",
+      "start": "2016-01-01",
+      "end": "2020-01-01"
+    },
+    {
+      "company": "The Register",
+      "start": "2013-01-01",
+      "end": "2014-01-01"
+    },
+    {
+      "company": "Anthropic",
+      "start": "2021-01-01",
+      "end": null
+    }
+  ],
+  "positions": [],
+  "currentTickers": [
+    "ANT"
+  ]
+}

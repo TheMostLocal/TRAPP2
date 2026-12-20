@@ -1,0 +1,466 @@
+{
+  "ticker": "ANT",
+  "fetchedAt": "2026-12-20T11:55:21.755349Z",
+  "people": [
+    {
+      "qid": "Q103335665",
+      "name": "Dario Amodei",
+      "role_at_company": "Chief Executive Officer",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q103335665",
+        "name": "Dario Amodei",
+        "dateOfBirth": "1983-01-13",
+        "birthPlace": "San Francisco",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
+        "occupations": [
+          "artificial intelligence researcher",
+          "physicist",
+          "technology entrepreneur"
+        ],
+        "education": [
+          "Princeton University"
+        ],
+        "employers": [
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": "2020-12-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q119721378",
+      "name": "Daniela Amodei",
+      "role_at_company": "Chairperson",
+      "source_field": "executives",
+      "career": {
+        "qid": "Q119721378",
+        "name": "Daniela Amodei",
+        "dateOfBirth": "1987-08-14",
+        "birthPlace": "San Francisco",
+        "image": null,
+        "occupations": [
+          "entrepreneur"
+        ],
+        "education": [
+          "University of California, Santa Cruz"
+        ],
+        "employers": [
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Stripe",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q103335665",
+      "name": "Dario Amodei",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q103335665",
+        "name": "Dario Amodei",
+        "dateOfBirth": "1983-01-13",
+        "birthPlace": "San Francisco",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
+        "occupations": [
+          "artificial intelligence researcher",
+          "physicist",
+          "technology entrepreneur"
+        ],
+        "education": [
+          "Princeton University"
+        ],
+        "employers": [
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": "2020-12-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q38589106",
+      "name": "Vasant Narasimhan",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q38589106",
+        "name": "Vasant Narasimhan",
+        "dateOfBirth": "1976-01-01",
+        "birthPlace": "Pittsburgh",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Global%20Investment%20Game%20Changers%20Summit%20I%202018%20%2844788377434%29.jpg",
+        "occupations": [
+          "business manager",
+          "chief executive officer",
+          "physician"
+        ],
+        "education": [
+          "University of Chicago",
+          "John F. Kennedy School of Government",
+          "Harvard Medical School"
+        ],
+        "employers": [
+          {
+            "company": "Novartis",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q7306657",
+      "name": "Reed Hastings",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q7306657",
+        "name": "Reed Hastings",
+        "dateOfBirth": "1960-10-08",
+        "birthPlace": "Boston",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Reed%20Hastings%2C%20Web%202.0%20Conference.jpg",
+        "occupations": [
+          "philanthropist",
+          "chief executive officer",
+          "entrepreneur"
+        ],
+        "education": [
+          "Stanford Graduate School of Education",
+          "Bowdoin College",
+          "Buckingham Browne & Nichols School",
+          "Stanford University"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": null,
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q5107236",
+      "name": "Chris Liddell",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q5107236",
+        "name": "Chris Liddell",
+        "dateOfBirth": "1958-04-24",
+        "birthPlace": "Matamata",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chris%20Liddell.jpg",
+        "occupations": [
+          "politician",
+          "businessperson",
+          "philanthropist"
+        ],
+        "education": [
+          "Worcester College",
+          "University of Auckland"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "White House Deputy Chief of Staff",
+            "company": null,
+            "start": "2018-03-19",
+            "end": "2021-01-20"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q119721378",
+      "name": "Daniela Amodei",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q119721378",
+        "name": "Daniela Amodei",
+        "dateOfBirth": "1987-08-14",
+        "birthPlace": "San Francisco",
+        "image": null,
+        "occupations": [
+          "entrepreneur"
+        ],
+        "education": [
+          "University of California, Santa Cruz"
+        ],
+        "employers": [
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Stripe",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q50358648",
+      "name": "Chris Olah",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q50358648",
+        "name": "Chris Olah",
+        "dateOfBirth": "1992-01-01",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "programmer",
+          "mathematician",
+          "researcher"
+        ],
+        "education": [],
+        "employers": [
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Google",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q135111322",
+      "name": "Jack Clark",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q135111322",
+        "name": "Jack Clark",
+        "dateOfBirth": "1989-01-01",
+        "birthPlace": "Brighton",
+        "image": null,
+        "occupations": [
+          "artificial intelligence researcher"
+        ],
+        "education": [
+          "University of East Anglia"
+        ],
+        "employers": [
+          {
+            "company": "Bloomberg L.P.",
+            "start": "2014-01-01",
+            "end": "2016-01-01"
+          },
+          {
+            "company": "OpenAI",
+            "start": "2016-01-01",
+            "end": "2020-01-01"
+          },
+          {
+            "company": "The Register",
+            "start": "2013-01-01",
+            "end": "2014-01-01"
+          },
+          {
+            "company": "Anthropic",
+            "start": "2021-01-01",
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q119721378",
+      "name": "Daniela Amodei",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q119721378",
+        "name": "Daniela Amodei",
+        "dateOfBirth": "1987-08-14",
+        "birthPlace": "San Francisco",
+        "image": null,
+        "occupations": [
+          "entrepreneur"
+        ],
+        "education": [
+          "University of California, Santa Cruz"
+        ],
+        "employers": [
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Stripe",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q115662131",
+      "name": "Tom B. Brown",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q115662131",
+        "name": "Tom B. Brown",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "researcher"
+        ],
+        "education": [
+          "Massachusetts Institute of Technology"
+        ],
+        "employers": [
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q105285886",
+      "name": "Sam McCandlish",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q105285886",
+        "name": "Sam McCandlish",
+        "dateOfBirth": "1990-01-07",
+        "birthPlace": null,
+        "image": null,
+        "occupations": [
+          "theoretical physicist",
+          "artificial intelligence researcher"
+        ],
+        "education": [
+          "Stanford University"
+        ],
+        "employers": [
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q103335665",
+      "name": "Dario Amodei",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q103335665",
+        "name": "Dario Amodei",
+        "dateOfBirth": "1983-01-13",
+        "birthPlace": "San Francisco",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
+        "occupations": [
+          "artificial intelligence researcher",
+          "physicist",
+          "technology entrepreneur"
+        ],
+        "education": [
+          "Princeton University"
+        ],
+        "employers": [
+          {
+            "company": "OpenAI",
+            "start": null,
+            "end": "2020-12-01"
+          }
+        ],
+        "positions": []
+      }
+    },
+    {
+      "qid": "Q102649624",
+      "name": "Jared Kaplan",
+      "role_at_company": "Founder",
+      "source_field": "founders",
+      "career": {
+        "qid": "Q102649624",
+        "name": "Jared Kaplan",
+        "dateOfBirth": null,
+        "birthPlace": "Chicago",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jared%20Kaplan%20%28cropped%29.jpg",
+        "occupations": [
+          "artificial intelligence researcher",
+          "physicist"
+        ],
+        "education": [
+          "Harvard University"
+        ],
+        "employers": [
+          {
+            "company": "Anthropic",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Johns Hopkins University",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": []
+      }
+    }
+  ]
+}
