@@ -4,9 +4,9 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.134,
-    "liquidity": -0.355,
+    "liquidity": -0.357,
     "volatility": 0.487,
-    "valuation": -0.111,
+    "valuation": -0.118,
     "trend": 0.025,
     "breadth": -0.455,
     "commodity": -0.427,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.0205,
+    "expansion": 0.0204,
     "risk_on_melt_up": 0.0005,
-    "inflation_shock": 0.0489,
-    "recession_fear": 0.0657,
-    "risk_off": 0.3275,
-    "neutral": 0.5368
+    "inflation_shock": 0.0488,
+    "recession_fear": 0.066,
+    "risk_off": 0.328,
+    "neutral": 0.5362
   },
   "drivers": [
     {
@@ -60,7 +60,7 @@
       "indpro_yoy": 0.0184
     },
     "liquidity": {
-      "t10y2y": 0.18,
+      "t10y2y": 0.17,
       "hy_spread": 3.71,
       "hy_spread_z": 2.0,
       "hyg_minus_lqd_1m": -0.0084
@@ -72,8 +72,8 @@
     "valuation": {
       "spy_pe": 22.07,
       "earnings_yield": 0.0453,
-      "real_10y": 0.0117,
-      "fed_model_spread": 0.0336
+      "real_10y": 0.0126,
+      "fed_model_spread": 0.0327
     },
     "trend": {
       "spy_price": 727.39,
