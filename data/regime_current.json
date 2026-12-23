@@ -4,8 +4,8 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.641,
-    "liquidity": -0.103,
-    "volatility": 0.688,
+    "liquidity": -0.105,
+    "volatility": 0.666,
     "valuation": -0.127,
     "trend": -0.003,
     "breadth": -0.273,
@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1086,
-    "risk_on_melt_up": 0.0064,
-    "inflation_shock": 0.0205,
-    "recession_fear": 0.011,
-    "risk_off": 0.1294,
-    "neutral": 0.7241
+    "expansion": 0.1058,
+    "risk_on_melt_up": 0.0061,
+    "inflation_shock": 0.0211,
+    "recession_fear": 0.0115,
+    "risk_off": 0.1337,
+    "neutral": 0.7218
   },
   "drivers": [
     {
       "signal": "volatility",
-      "score": 0.688,
+      "score": 0.666,
       "confidence": 1.0,
-      "weight": 0.688,
+      "weight": 0.666,
       "direction": "bullish"
     },
     {
@@ -61,13 +61,13 @@
     },
     "liquidity": {
       "t10y2y": 0.17,
-      "hy_spread": 3.57,
-      "hy_spread_z": 1.57,
+      "hy_spread": 3.58,
+      "hy_spread_z": 1.6,
       "hyg_minus_lqd_1m": 0.0047
     },
     "volatility": {
-      "vix_level": 17.0,
-      "vix9d_over_vix": 0.8824
+      "vix_level": 17.35,
+      "vix9d_over_vix": 0.8646
     },
     "valuation": {
       "spy_pe": 22.14,
