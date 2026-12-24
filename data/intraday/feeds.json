@@ -5,7 +5,7 @@
  ],
  "inputs": {
   "bars": {
-   "at": "2026-12-24T21:15:15Z",
+   "at": "2026-12-24T21:30:14Z",
    "eligibleFirst": 278,
    "errors": {},
    "fellBack": false,
@@ -31,7 +31,7 @@
    "wanted": 332
   },
   "quotes": {
-   "at": "2026-12-24T21:15:04Z",
+   "at": "2026-12-24T21:30:05Z",
    "eligibleFirst": 278,
    "errors": {},
    "fellBack": false,
