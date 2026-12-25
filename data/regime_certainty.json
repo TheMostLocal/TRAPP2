@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-24",
- "generatedAt": "2026-12-24T21:25:14+00:00",
+ "asOf": "2026-12-25",
+ "generatedAt": "2026-12-25T19:16:46+00:00",
  "regime": "neutral",
  "quadNowcast": null,
  "quadOfficial": null,
@@ -10,7 +10,7 @@
  "mode": "regime-agnostic",
  "components": {
   "margin": {
-   "value": 0.625,
+   "value": 0.6,
    "score": 1.0,
    "weight": 0.3
   },
@@ -33,28 +33,21 @@
  },
  "trackRecord": {
   "horizonSessions": 21,
-  "n": 116,
+  "n": 117,
   "correct": 65,
-  "accuracyPct": 56.0,
-  "baseRateUpPct": 47.4,
+  "accuracyPct": 55.6,
+  "baseRateUpPct": 47.9,
   "minN": 20,
   "capped": false
  },
  "why": [
-  "classifier picks neutral at 74% vs 11% runner-up",
+  "classifier picks neutral at 74% vs 14% runner-up",
   "2 regime flip(s) in the last 20 sessions",
   "quad nowcast or official quad missing",
   "market regime family 'flat' vs quad growth axis \u2192 0.5",
-  "track record 56% right over 116 judged calls (naive base rate 47%)"
+  "track record 56% right over 117 judged calls (naive base rate 48%)"
  ],
  "calls": [
-  {
-   "date": "2026-09-02",
-   "regime": "risk_on_melt_up",
-   "family": "up",
-   "fwd21Pct": 0.59,
-   "correct": true
-  },
   {
    "date": "2026-09-03",
    "regime": "risk_on_melt_up",
@@ -478,7 +471,9 @@
   {
    "date": "2026-11-24",
    "regime": "risk_off",
-   "family": "down"
+   "family": "down",
+   "fwd21Pct": 2.98,
+   "correct": false
   },
   {
    "date": "2026-11-25",
@@ -607,6 +602,11 @@
   },
   {
    "date": "2026-12-24",
+   "regime": "neutral",
+   "family": "flat"
+  },
+  {
+   "date": "2026-12-25",
    "regime": "neutral",
    "family": "flat"
   }
