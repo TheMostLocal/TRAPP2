@@ -1,6 +1,6 @@
 {
   "ticker": "NVDA",
-  "fetchedAt": "2026-12-20T12:30:25.011202Z",
+  "fetchedAt": "2026-12-27T12:53:44.252256Z",
   "people": [
     {
       "qid": "Q305177",
@@ -14,12 +14,12 @@
         "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
-          "chief executive officer",
+          "electrical engineer",
           "entrepreneur",
+          "chief executive officer",
           "computer scientist",
-          "manager",
-          "electrical engineer"
+          "founder",
+          "manager"
         ],
         "education": [
           "Oregon State University",
@@ -59,9 +59,9 @@
         "occupations": [],
         "education": [
           "Harvard Business School",
-          "USC Viterbi School of Engineering",
           "Harvard University",
-          "University of Southern California"
+          "University of Southern California",
+          "USC Viterbi School of Engineering"
         ],
         "employers": [],
         "positions": [
@@ -316,12 +316,12 @@
         "birthPlace": "Tainan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
-          "chief executive officer",
+          "electrical engineer",
           "entrepreneur",
+          "chief executive officer",
           "computer scientist",
-          "manager",
-          "electrical engineer"
+          "founder",
+          "manager"
         ],
         "education": [
           "Oregon State University",

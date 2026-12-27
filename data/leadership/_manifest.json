@@ -4957,7 +4957,6 @@
       "name": "Dion Weisler",
       "slug": "dion-weisler",
       "tickers": [
-        "INTC",
         "TMO"
       ],
       "positionsCount": 0,
@@ -5061,7 +5060,7 @@
         "JNJ",
         "JNJ"
       ],
-      "positionsCount": 3,
+      "positionsCount": 4,
       "employersCount": 1
     },
     {
@@ -5221,7 +5220,6 @@
       "name": "Timothy P. Flynn",
       "slug": "timothy-p-flynn",
       "tickers": [
-        "JPM",
         "WMT"
       ],
       "positionsCount": 2,
@@ -5766,7 +5764,6 @@
       "name": "Brian Rogers",
       "slug": "brian-rogers",
       "tickers": [
-        "LOW",
         "RTX"
       ],
       "positionsCount": 0,
@@ -5880,7 +5877,6 @@
       "name": "Richard K. Davis",
       "slug": "richard-k-davis",
       "tickers": [
-        "MA",
         "WFC"
       ],
       "positionsCount": 1,
@@ -6022,7 +6018,6 @@
       "name": "Kathleen Wilson-Thompson",
       "slug": "kathleen-wilson-thompson",
       "tickers": [
-        "MCK",
         "TSLA"
       ],
       "positionsCount": 1,
@@ -6146,7 +6141,6 @@
       "name": "Peter Thiel",
       "slug": "peter-thiel",
       "tickers": [
-        "META",
         "PLTR",
         "PLTR"
       ],
@@ -6229,8 +6223,6 @@
       "name": "Kenneth Frazier",
       "slug": "kenneth-frazier",
       "tickers": [
-        "MRK",
-        "MRK",
         "XOM"
       ],
       "positionsCount": 2,
@@ -6272,7 +6264,6 @@
       "name": "Pamela Craig",
       "slug": "pamela-craig",
       "tickers": [
-        "MRK",
         "PGR"
       ],
       "positionsCount": 2,
@@ -6384,7 +6375,6 @@
       "name": "Teri List",
       "slug": "teri-list",
       "tickers": [
-        "MSFT",
         "V"
       ],
       "positionsCount": 1,
@@ -6435,7 +6425,6 @@
       "name": "Charlie Scharf",
       "slug": "charlie-scharf",
       "tickers": [
-        "MSFT",
         "WFC",
         "WFC"
       ],
@@ -8543,7 +8532,7 @@
         "UBER"
       ],
       "positionsCount": 0,
-      "employersCount": 4
+      "employersCount": 3
     },
     {
       "qid": "Q99880011",

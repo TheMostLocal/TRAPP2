@@ -1,6 +1,6 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-12-20T12:30:25.010104Z",
+  "fetchedAt": "2026-12-27T12:53:44.251159Z",
   "people": [
     {
       "qid": "Q130612644",
@@ -60,15 +60,15 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philknightfootball.jpg",
         "occupations": [
-          "writer",
-          "philanthropist",
           "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "philanthropist",
+          "writer"
         ],
         "education": [
-          "Stanford University",
           "Oregon State University",
           "University of Oregon",
+          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],
@@ -97,8 +97,8 @@
           "businessperson"
         ],
         "education": [
-          "The Wharton School",
-          "University of Oxford"
+          "University of Oxford",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []
@@ -203,8 +203,8 @@
           "rapper",
           "chief executive officer",
           "animator",
-          "film producer",
-          "film director"
+          "film director",
+          "film producer"
         ],
         "education": [
           "Jesuit High School",
@@ -229,8 +229,8 @@
           "economist"
         ],
         "education": [
-          "St Catherine's College",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "St Catherine's College"
         ],
         "employers": [
           {
@@ -285,9 +285,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Stanford Graduate School of Business",
           "Dartmouth College",
-          "Stanford University"
+          "Stanford University",
+          "Stanford Graduate School of Business"
         ],
         "employers": [
           {
@@ -311,12 +311,12 @@
         "birthPlace": "Mobile",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Tim%20Cook%20in%20New%20York%20City%20-%202026%20%28cropped%29.jpg",
         "occupations": [
-          "presenter",
           "manager",
+          "presenter",
           "chief executive officer",
           "computer scientist",
-          "engineer",
-          "businessperson"
+          "businessperson",
+          "engineer"
         ],
         "education": [
           "Rostrevor College",
@@ -359,15 +359,15 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philknightfootball.jpg",
         "occupations": [
-          "writer",
-          "philanthropist",
           "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "philanthropist",
+          "writer"
         ],
         "education": [
-          "Stanford University",
           "Oregon State University",
           "University of Oregon",
+          "Stanford University",
           "Charles H. Lundquist College of Business",
           "Cleveland High School"
         ],

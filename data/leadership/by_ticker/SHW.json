@@ -1,6 +1,6 @@
 {
   "ticker": "SHW",
-  "fetchedAt": "2026-12-20T12:30:25.021586Z",
+  "fetchedAt": "2026-12-27T12:53:44.262756Z",
   "people": [
     {
       "qid": "Q99694465",
@@ -14,9 +14,9 @@
         "birthPlace": "Wolfen",
         "image": null,
         "occupations": [
-          "painter",
-          "photographer",
           "graphic artist",
+          "photographer",
+          "painter",
           "graphic designer"
         ],
         "education": [],

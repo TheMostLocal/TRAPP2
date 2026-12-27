@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-12-20T12:30:25.028787Z",
+  "fetchedAt": "2026-12-27T12:53:44.269327Z",
   "people": [
     {
       "qid": "Q317521",
@@ -14,33 +14,33 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "dub actor",
-          "financier",
-          "programmer",
+          "philanthropist",
           "investor",
           "technology entrepreneur",
-          "philanthropist",
+          "dub actor",
+          "programmer",
+          "financier",
           "civil servant",
           "entrepreneur",
-          "politician",
-          "engineer"
+          "engineer",
+          "politician"
         ],
         "education": [
-          "Queen's University",
-          "The Wharton School",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
+          "Queen's University",
+          "The Wharton School",
           "University of Pretoria",
           "Smith School of Business",
+          "University of Pennsylvania",
           "Stanford University"
         ],
         "employers": [
           {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
+            "company": "Neuralink",
+            "start": "2016-07-01",
+            "end": null
           },
           {
             "company": "The Boring Company",
@@ -48,9 +48,9 @@
             "end": null
           },
           {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
           },
           {
             "company": "SolarCity",
@@ -68,13 +68,13 @@
             "end": null
           },
           {
-            "company": "SpaceX",
-            "start": "2002-06-01",
+            "company": "Tesla",
+            "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "Tesla",
-            "start": "2004-04-23",
+            "company": "SpaceX",
+            "start": "2002-06-01",
             "end": null
           }
         ],
@@ -134,11 +134,16 @@
           "businessperson"
         ],
         "education": [
-          "University of Sydney",
           "Georges River College",
-          "University of New South Wales"
+          "University of New South Wales",
+          "University of Sydney"
         ],
         "employers": [
+          {
+            "company": "Sun Microsystems",
+            "start": "1996-01-01",
+            "end": "2007-08-01"
+          },
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
@@ -173,11 +178,6 @@
             "company": "ABB Group",
             "start": "2016-04-01",
             "end": "2017-04-01"
-          },
-          {
-            "company": "Sun Microsystems",
-            "start": "1996-01-01",
-            "end": "2007-08-01"
           }
         ],
         "positions": [
@@ -221,8 +221,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/KIMBAL%20MUSK%20OFFICIAL%20HEADSHOT.jpg",
         "occupations": [
           "environmentalist",
-          "entrepreneur",
-          "restaurateur"
+          "restaurateur",
+          "entrepreneur"
         ],
         "education": [
           "International Culinary Center",
@@ -397,11 +397,16 @@
           "businessperson"
         ],
         "education": [
-          "University of Sydney",
           "Georges River College",
-          "University of New South Wales"
+          "University of New South Wales",
+          "University of Sydney"
         ],
         "employers": [
+          {
+            "company": "Sun Microsystems",
+            "start": "1996-01-01",
+            "end": "2007-08-01"
+          },
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
@@ -436,11 +441,6 @@
             "company": "ABB Group",
             "start": "2016-04-01",
             "end": "2017-04-01"
-          },
-          {
-            "company": "Sun Microsystems",
-            "start": "1996-01-01",
-            "end": "2007-08-01"
           }
         ],
         "positions": [
@@ -530,33 +530,33 @@
         "birthPlace": "Pretoria",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
-          "dub actor",
-          "financier",
-          "programmer",
+          "philanthropist",
           "investor",
           "technology entrepreneur",
-          "philanthropist",
+          "dub actor",
+          "programmer",
+          "financier",
           "civil servant",
           "entrepreneur",
-          "politician",
-          "engineer"
+          "engineer",
+          "politician"
         ],
         "education": [
-          "Queen's University",
-          "The Wharton School",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
+          "Queen's University",
+          "The Wharton School",
           "University of Pretoria",
           "Smith School of Business",
+          "University of Pennsylvania",
           "Stanford University"
         ],
         "employers": [
           {
-            "company": "Department of Government Efficiency",
-            "start": "2025-01-20",
-            "end": "2025-05-30"
+            "company": "Neuralink",
+            "start": "2016-07-01",
+            "end": null
           },
           {
             "company": "The Boring Company",
@@ -564,9 +564,9 @@
             "end": null
           },
           {
-            "company": "Neuralink",
-            "start": "2016-07-01",
-            "end": null
+            "company": "Department of Government Efficiency",
+            "start": "2025-01-20",
+            "end": "2025-05-30"
           },
           {
             "company": "SolarCity",
@@ -584,13 +584,13 @@
             "end": null
           },
           {
-            "company": "SpaceX",
-            "start": "2002-06-01",
+            "company": "Tesla",
+            "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "Tesla",
-            "start": "2004-04-23",
+            "company": "SpaceX",
+            "start": "2002-06-01",
             "end": null
           }
         ],
@@ -646,9 +646,9 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
+          "entrepreneur",
           "aircraft pilot",
           "computer scientist",
-          "entrepreneur",
           "businessperson",
           "actor"
         ],
@@ -709,13 +709,13 @@
         "birthPlace": "Wimbledon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Murdoch%202008-%20NRKbeta%20%28cropped%29.jpg",
         "occupations": [
+          "businessperson",
           "karateka",
-          "publisher",
-          "businessperson"
+          "publisher"
         ],
         "education": [
-          "Horace Mann School",
-          "Harvard University"
+          "Harvard University",
+          "Horace Mann School"
         ],
         "employers": [],
         "positions": [
@@ -746,8 +746,8 @@
         "birthPlace": "Berkeley",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Eberhard%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "York Community High School",

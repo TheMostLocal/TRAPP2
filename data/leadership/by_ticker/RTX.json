@@ -1,6 +1,6 @@
 {
   "ticker": "RTX",
-  "fetchedAt": "2026-12-20T12:30:25.020410Z",
+  "fetchedAt": "2026-12-27T12:53:44.261515Z",
   "people": [
     {
       "qid": "Q6809043",
@@ -18,9 +18,9 @@
           "civil servant"
         ],
         "education": [
+          "Georgetown University",
           "Saddleback High School",
           "Lexington High School",
-          "Georgetown University",
           "University of Oxford"
         ],
         "employers": [
@@ -185,8 +185,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "University of Miami"
@@ -207,8 +207,8 @@
         "birthPlace": "Dubuque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ortberg-Senate%20%28cropped%29.png",
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of Iowa"
@@ -347,17 +347,17 @@
         ],
         "employers": [
           {
+            "company": "United States Department of the Navy",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "United States Department of Defense",
             "start": null,
             "end": null
           },
           {
             "company": "George Washington University",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "United States Department of the Navy",
             "start": null,
             "end": null
           }
