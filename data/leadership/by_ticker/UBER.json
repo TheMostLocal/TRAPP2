@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-12-20T12:30:25.030231Z",
+  "fetchedAt": "2026-12-27T12:53:44.270730Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -18,8 +18,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Hackley School",
-          "Brown University"
+          "Brown University",
+          "Hackley School"
         ],
         "employers": [
           {
@@ -31,11 +31,6 @@
             "company": "Expedia Group",
             "start": "2004-01-01",
             "end": "2017-01-01"
-          },
-          {
-            "company": "People Incorporated",
-            "start": null,
-            "end": null
           },
           {
             "company": "Allen & Company",
@@ -306,8 +301,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Hackley School",
-          "Brown University"
+          "Brown University",
+          "Hackley School"
         ],
         "employers": [
           {
@@ -319,11 +314,6 @@
             "company": "Expedia Group",
             "start": "2004-01-01",
             "end": "2017-01-01"
-          },
-          {
-            "company": "People Incorporated",
-            "start": null,
-            "end": null
           },
           {
             "company": "Allen & Company",
@@ -352,8 +342,8 @@
         "education": [
           "Antioch Community High School",
           "Howard University",
-          "Yale University",
           "Harvard Business School",
+          "Yale University",
           "Massachusetts Institute of Technology",
           "Harvard University"
         ],
@@ -383,10 +373,10 @@
           "business executive"
         ],
         "education": [
+          "Columbia University",
           "Fu Foundation School of Engineering and Applied Science",
           "Cathedral High School",
-          "New York University Tandon School of Engineering",
-          "Columbia University"
+          "New York University Tandon School of Engineering"
         ],
         "employers": [
           {

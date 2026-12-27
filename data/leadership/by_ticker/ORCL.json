@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "fetchedAt": "2026-12-20T12:30:25.012594Z",
+  "fetchedAt": "2026-12-27T12:53:44.253563Z",
   "people": [
     {
       "qid": "Q138570027",
@@ -39,9 +39,9 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
+          "entrepreneur",
           "aircraft pilot",
           "computer scientist",
-          "entrepreneur",
           "businessperson",
           "actor"
         ],
@@ -223,8 +223,8 @@
           "chief financial officer"
         ],
         "education": [
-          "University of California, Los Angeles",
-          "University of California, Santa Barbara"
+          "University of California, Santa Barbara",
+          "University of California, Los Angeles"
         ],
         "employers": [],
         "positions": []
@@ -288,11 +288,6 @@
             "end": "1983-01-01"
           },
           {
-            "company": "Claris",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Adobe",
             "start": null,
             "end": null
@@ -301,6 +296,11 @@
             "company": "Microsoft",
             "start": "1983-01-01",
             "end": "1987-01-01"
+          },
+          {
+            "company": "Claris",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -341,12 +341,12 @@
             "end": null
           },
           {
-            "company": "University of California, Berkeley",
+            "company": "Stanford University",
             "start": null,
             "end": null
           },
           {
-            "company": "Stanford University",
+            "company": "University of California, Berkeley",
             "start": null,
             "end": null
           },
@@ -371,9 +371,9 @@
         "birthPlace": "Holon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
         "occupations": [
+          "banker",
           "chief financial officer",
-          "businessperson",
-          "banker"
+          "businessperson"
         ],
         "education": [
           "Harvard Law School",
@@ -445,8 +445,8 @@
         "birthPlace": "Monterey",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leon%20Panetta%2C%20official%20DoD%20photo%20portrait%2C%202011.jpg",
         "occupations": [
-          "university teacher",
           "Oberleutnant",
+          "university teacher",
           "politician",
           "jurist",
           "political scientist",
@@ -676,9 +676,9 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
+          "entrepreneur",
           "aircraft pilot",
           "computer scientist",
-          "entrepreneur",
           "businessperson",
           "actor"
         ],
@@ -739,9 +739,9 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
+          "entrepreneur",
           "aircraft pilot",
           "computer scientist",
-          "entrepreneur",
           "businessperson",
           "actor"
         ],

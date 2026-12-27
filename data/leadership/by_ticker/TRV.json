@@ -1,6 +1,6 @@
 {
   "ticker": "TRV",
-  "fetchedAt": "2026-12-20T12:30:25.028339Z",
+  "fetchedAt": "2026-12-27T12:53:44.268905Z",
   "people": [
     {
       "qid": "Q1405941",
@@ -17,12 +17,12 @@
           "insurance executive",
           "business executive",
           "chief executive officer",
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
-          "The Wharton School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": []
@@ -124,8 +124,8 @@
           "businessperson"
         ],
         "education": [
-          "Columbia University",
-          "Williams College"
+          "Williams College",
+          "Columbia University"
         ],
         "employers": [],
         "positions": []
@@ -210,8 +210,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Yale University"
+          "Yale University",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -253,9 +253,9 @@
           "entrepreneur"
         ],
         "education": [
+          "University of Johannesburg",
           "University of South Africa",
-          "University of the Witwatersrand",
-          "University of Johannesburg"
+          "University of the Witwatersrand"
         ],
         "employers": [
           {
@@ -279,8 +279,8 @@
         "birthPlace": "United States",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Schnitzer.png",
         "occupations": [
-          "chairperson",
-          "lawyer"
+          "lawyer",
+          "chairperson"
         ],
         "education": [
           "The Wharton School",

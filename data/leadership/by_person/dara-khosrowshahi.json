@@ -9,8 +9,8 @@
     "entrepreneur"
   ],
   "education": [
-    "Hackley School",
-    "Brown University"
+    "Brown University",
+    "Hackley School"
   ],
   "employers": [
     {
@@ -22,11 +22,6 @@
       "company": "Expedia Group",
       "start": "2004-01-01",
       "end": "2017-01-01"
-    },
-    {
-      "company": "People Incorporated",
-      "start": null,
-      "end": null
     },
     {
       "company": "Allen & Company",

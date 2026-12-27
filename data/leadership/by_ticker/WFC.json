@@ -1,6 +1,6 @@
 {
   "ticker": "WFC",
-  "fetchedAt": "2026-12-20T12:30:25.035253Z",
+  "fetchedAt": "2026-12-27T12:53:44.275194Z",
   "people": [
     {
       "qid": "Q18386868",
@@ -84,8 +84,8 @@
           "businessperson"
         ],
         "education": [
-          "Franklin & Marshall College",
-          "New York University"
+          "New York University",
+          "Franklin & Marshall College"
         ],
         "employers": [
           {
@@ -304,8 +304,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "banker",
-          "entrepreneur"
+          "entrepreneur",
+          "banker"
         ],
         "education": [
           "California State University, Fullerton"

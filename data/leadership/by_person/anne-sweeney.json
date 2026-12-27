@@ -5,13 +5,13 @@
   "birthPlace": "Kingston",
   "image": null,
   "occupations": [
-    "businessperson",
-    "general director"
+    "general director",
+    "businessperson"
   ],
   "education": [
-    "Harvard University",
     "Harvard Graduate School of Education",
-    "College of New Rochelle"
+    "College of New Rochelle",
+    "Harvard University"
   ],
   "employers": [
     {

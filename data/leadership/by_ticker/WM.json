@@ -1,6 +1,6 @@
 {
   "ticker": "WM",
-  "fetchedAt": "2026-12-20T12:30:25.035745Z",
+  "fetchedAt": "2026-12-27T12:53:44.275675Z",
   "people": [
     {
       "qid": "Q7608947",
@@ -36,10 +36,10 @@
         "birthPlace": "London",
         "image": null,
         "occupations": [
-          "investment banker",
           "chief executive officer",
-          "businessperson",
-          "entrepreneur"
+          "investment banker",
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Harvard Business School",

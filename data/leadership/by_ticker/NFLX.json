@@ -1,6 +1,6 @@
 {
   "ticker": "NFLX",
-  "fetchedAt": "2026-12-20T12:30:25.009605Z",
+  "fetchedAt": "2026-12-27T12:53:44.250549Z",
   "people": [
     {
       "qid": "Q19661212",
@@ -11,12 +11,12 @@
         "qid": "Q19661212",
         "name": "Ted Sarandos",
         "dateOfBirth": "1964-07-30",
-        "birthPlace": "Long Branch",
+        "birthPlace": "Phoenix",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
           "film producer",
-          "chief content officer",
-          "businessperson"
+          "businessperson",
+          "chief content officer"
         ],
         "education": [
           "Glendale Community College",
@@ -95,9 +95,9 @@
           "businessperson"
         ],
         "education": [
+          "Lyc\u00e9e Kl\u00e9ber",
           "HEC Paris",
-          "Prytan\u00e9e National Militaire",
-          "Lyc\u00e9e Kl\u00e9ber"
+          "Prytan\u00e9e National Militaire"
         ],
         "employers": [
           {
@@ -150,13 +150,13 @@
         "birthPlace": "Kingston",
         "image": null,
         "occupations": [
-          "businessperson",
-          "general director"
+          "general director",
+          "businessperson"
         ],
         "education": [
-          "Harvard University",
           "Harvard Graduate School of Education",
-          "College of New Rochelle"
+          "College of New Rochelle",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -185,10 +185,10 @@
         "birthPlace": "Bonn",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%B6pfner-Mathias%20%28cropped%29.jpg",
         "occupations": [
+          "supervisory board member",
           "musicologist",
           "lobbyist",
           "chairperson of the executive board",
-          "supervisory board member",
           "journalist",
           "editor-in-chief",
           "businessperson"
@@ -207,12 +207,12 @@
         "qid": "Q19661212",
         "name": "Ted Sarandos",
         "dateOfBirth": "1964-07-30",
-        "birthPlace": "Long Branch",
+        "birthPlace": "Phoenix",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
           "film producer",
-          "chief content officer",
-          "businessperson"
+          "businessperson",
+          "chief content officer"
         ],
         "education": [
           "Glendale Community College",
@@ -253,8 +253,8 @@
         "birthPlace": "Zimbabwe",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Strive%20Masiwia%2C%20Chairman%2C%20Econet%20Wireless%20%2834345475883%29.jpg",
         "occupations": [
-          "humanitarian",
           "philanthropist",
+          "humanitarian",
           "businessperson"
         ],
         "education": [
@@ -336,9 +336,9 @@
         "birthPlace": "Milwaukee",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Smith%20-%20Microsoft%20-%2001.jpg",
         "occupations": [
-          "lawyer",
+          "jurist",
           "businessperson",
-          "jurist"
+          "lawyer"
         ],
         "education": [
           "Appleton West High School",

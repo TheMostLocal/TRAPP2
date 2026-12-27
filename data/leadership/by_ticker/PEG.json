@@ -1,6 +1,6 @@
 {
   "ticker": "PEG",
-  "fetchedAt": "2026-12-20T12:30:25.014025Z",
+  "fetchedAt": "2026-12-27T12:53:44.255046Z",
   "people": [
     {
       "qid": "Q19862201",
@@ -15,9 +15,9 @@
         "image": null,
         "occupations": [
           "nuclear physicist",
+          "nuclear engineer",
           "baseball player",
-          "business executive",
-          "nuclear engineer"
+          "business executive"
         ],
         "education": [
           "Rutgers Business School \u2013 Newark and New Brunswick",
