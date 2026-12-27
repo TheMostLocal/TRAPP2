@@ -1,6 +1,6 @@
 {
   "ticker": "MSFT",
-  "fetchedAt": "2026-12-20T12:30:25.007613Z",
+  "fetchedAt": "2026-12-27T12:51:49.694761Z",
   "people": [
     {
       "qid": "Q7426870",
@@ -14,11 +14,11 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MS-Exec-Nadella-Satya-2017-08-31-22%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "manager",
           "electrotechnician",
-          "chief executive officer",
           "entrepreneur",
-          "computer scientist",
+          "chief executive officer",
           "engineer"
         ],
         "education": [
@@ -103,9 +103,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "business executive",
           "manager",
-          "accountant"
+          "accountant",
+          "business executive"
         ],
         "education": [],
         "employers": [
@@ -125,14 +125,14 @@
             "end": "2015-05-01"
           },
           {
-            "company": "Dick's Sporting Goods",
-            "start": "2015-08-01",
-            "end": "2016-08-01"
-          },
-          {
             "company": "Procter & Gamble",
             "start": "1994-01-01",
             "end": "2013-01-01"
+          },
+          {
+            "company": "Dick's Sporting Goods",
+            "start": "2015-08-01",
+            "end": "2016-08-01"
           }
         ],
         "positions": [
@@ -157,19 +157,14 @@
         "birthPlace": "Jersey City",
         "image": null,
         "occupations": [
-          "entrepreneur",
-          "manager"
+          "manager",
+          "entrepreneur"
         ],
         "education": [
-          "University of Chicago",
-          "Syracuse University"
+          "Syracuse University",
+          "University of Chicago"
         ],
         "employers": [
-          {
-            "company": "PepsiCo",
-            "start": null,
-            "end": null
-          },
           {
             "company": "General Electric",
             "start": null,
@@ -177,6 +172,11 @@
           },
           {
             "company": "Merck & Co.",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "PepsiCo",
             "start": null,
             "end": null
           }
@@ -273,9 +273,9 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Penny%20Pritzker%20official%20portrait.jpg",
         "occupations": [
+          "business executive",
           "entrepreneur",
-          "politician",
-          "business executive"
+          "politician"
         ],
         "education": [
           "Stanford Graduate School of Business",
@@ -307,9 +307,9 @@
         "occupations": [
           "consultant",
           "podcaster",
-          "investor",
           "financier",
           "entrepreneur",
+          "investor",
           "businessperson",
           "writer"
         ],
@@ -320,17 +320,17 @@
         ],
         "employers": [
           {
-            "company": "PayPal",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Chaosium",
             "start": null,
             "end": null
           },
           {
             "company": "LinkedIn Corporation",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "PayPal",
             "start": null,
             "end": null
           }
@@ -372,8 +372,8 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Scharf%20in%202020.png",
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
           "Johns Hopkins University",
@@ -395,11 +395,11 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MS-Exec-Nadella-Satya-2017-08-31-22%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "manager",
           "electrotechnician",
-          "chief executive officer",
           "entrepreneur",
-          "computer scientist",
+          "chief executive officer",
           "engineer"
         ],
         "education": [
@@ -443,18 +443,18 @@
         "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20G.%20Allen%20%28cropped%29.jpg",
         "occupations": [
+          "co-founder",
           "philanthropist",
           "art collector",
-          "co-founder",
           "film producer",
           "programmer",
-          "television producer",
           "musician",
-          "investor",
-          "inventor",
+          "television producer",
           "record producer",
-          "entrepreneur",
+          "inventor",
+          "investor",
           "computer scientist",
+          "entrepreneur",
           "businessperson",
           "composer"
         ],

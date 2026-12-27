@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "fetchedAt": "2026-12-20T12:30:25.005150Z",
+  "fetchedAt": "2026-12-27T12:51:49.692653Z",
   "people": [
     {
       "qid": "Q36215",
@@ -15,12 +15,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
-          "computer scientist",
-          "entrepreneur",
           "philanthropist",
-          "computer scientist",
           "programmer",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
           "Mercy University",
@@ -59,8 +58,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "Columbia Business School",
@@ -129,8 +128,8 @@
         "birthPlace": "Nanjing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20Disrupt%20NY%202016%20-%20Day%203%20%2826348657713%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Lynbrook High School",
@@ -166,6 +165,16 @@
         ],
         "employers": [
           {
+            "company": "Commodore International",
+            "start": "1992-01-01",
+            "end": "1994-01-01"
+          },
+          {
+            "company": "PepsiCo",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Broadcom",
             "start": "2006-03-01",
             "end": null
@@ -177,16 +186,6 @@
           },
           {
             "company": "General Motors",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Commodore International",
-            "start": "1992-01-01",
-            "end": "1994-01-01"
-          },
-          {
-            "company": "PepsiCo",
             "start": null,
             "end": null
           },
@@ -283,12 +282,12 @@
         "birthPlace": "Acton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Drew%20Houston.jpg",
         "occupations": [
-          "computer scientist",
-          "entrepreneur"
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Acton-Boxborough Regional High School"
+          "Acton-Boxborough Regional High School",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": [
@@ -361,8 +360,8 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
-          "manager",
           "banker",
+          "manager",
           "investor",
           "entrepreneur",
           "computer scientist",
@@ -408,11 +407,11 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
         "occupations": [
-          "executive",
           "economist",
+          "executive",
+          "businessperson",
           "computer scientist",
-          "entrepreneur",
-          "businessperson"
+          "entrepreneur"
         ],
         "education": [
           "Harvard Business School",
@@ -490,16 +489,15 @@
         "birthPlace": "Cedar Falls",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marc%20Andreessen-9%20%28cropped%29.jpg",
         "occupations": [
-          "venture capitalist",
-          "blogger",
-          "venture capitalist",
           "programmer",
           "software engineer",
-          "investor",
+          "blogger",
+          "venture capitalist",
           "inventor",
+          "investor",
           "entrepreneur",
-          "computer scientist",
-          "entrepreneur"
+          "engineer",
+          "computer scientist"
         ],
         "education": [
           "New Lisbon High School",
@@ -540,12 +538,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
-          "computer scientist",
-          "entrepreneur",
           "philanthropist",
-          "computer scientist",
           "programmer",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
           "Mercy University",
@@ -587,8 +584,8 @@
           "angel investor"
         ],
         "education": [
-          "Harvard University",
-          "Harvard Graduate School of Education"
+          "Harvard Graduate School of Education",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -613,12 +610,11 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1655%20%2855561811540%29%20%28cropped%202%29.jpg",
         "occupations": [
           "patron of the arts",
-          "computer scientist",
-          "entrepreneur",
           "philanthropist",
-          "computer scientist",
           "programmer",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur",
+          "computer scientist"
         ],
         "education": [
           "Mercy University",

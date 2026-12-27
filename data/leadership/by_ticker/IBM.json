@@ -1,6 +1,6 @@
 {
   "ticker": "IBM",
-  "fetchedAt": "2026-12-20T12:30:24.993037Z",
+  "fetchedAt": "2026-12-27T12:51:49.683564Z",
   "people": [
     {
       "qid": "Q84053114",
@@ -196,8 +196,8 @@
         "birthPlace": "Cologne",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20Buberl%20at%20World%20Economic%20Forum%20Davos%202021.png",
         "occupations": [
-          "business manager",
           "bank teller",
+          "business manager",
           "businessperson",
           "chairperson of the executive board"
         ],
@@ -259,8 +259,8 @@
         "birthPlace": "Stamford",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Martha%20E.%20Pollack%20in%202017.jpg",
         "occupations": [
-          "computer scientist",
-          "university president"
+          "university president",
+          "computer scientist"
         ],
         "education": [
           "University of Pennsylvania",
@@ -334,8 +334,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
           "business executive",
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [
           "The Wharton School",
@@ -417,8 +417,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [],
         "employers": [],
@@ -471,8 +471,8 @@
         "birthPlace": "Kansas City",
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "University of California, San Diego"
@@ -615,8 +615,8 @@
         "birthPlace": "Campbell",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Thomas%20J%20Watson%20Sr.jpg",
         "occupations": [
-          "entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "entrepreneur"
         ],
         "education": [
           "Columbia University"

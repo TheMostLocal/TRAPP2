@@ -1,6 +1,6 @@
 {
   "ticker": "JPM",
-  "fetchedAt": "2026-12-20T12:30:24.996923Z",
+  "fetchedAt": "2026-12-27T12:51:49.686856Z",
   "people": [
     {
       "qid": "Q922169",
@@ -18,8 +18,8 @@
         ],
         "education": [
           "Harvard Business School",
-          "Tufts University",
           "Harvard University",
+          "Tufts University",
           "Browning School"
         ],
         "employers": [
@@ -34,17 +34,17 @@
             "end": "1985-01-01"
           },
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           }
@@ -74,11 +74,16 @@
           "engineer"
         ],
         "education": [
+          "Indiana University",
           "Northwestern University",
-          "Rensselaer Polytechnic Institute",
-          "Indiana University"
+          "Rensselaer Polytechnic Institute"
         ],
         "employers": [
+          {
+            "company": "Amazon",
+            "start": "2019-01-01",
+            "end": "2022-01-01"
+          },
           {
             "company": "General Motors",
             "start": "1994-01-01",
@@ -88,11 +93,6 @@
             "company": "Alto Pharmacy",
             "start": "2022-09-01",
             "end": null
-          },
-          {
-            "company": "Amazon",
-            "start": "2019-01-01",
-            "end": "2022-01-01"
           }
         ],
         "positions": [
@@ -118,8 +118,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
           "business executive",
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [
           "The Wharton School",
@@ -194,15 +194,15 @@
         "birthPlace": "Scranton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Weinberger%20at%20the%20EY%20World%20Entrepreneur%20of%20the%20Year%202016.png",
         "occupations": [
-          "entrepreneur",
-          "politician"
+          "politician",
+          "entrepreneur"
         ],
         "education": [
           "Case Western Reserve University",
           "Georgetown University Law Center",
-          "Weatherhead School of Management",
           "Emory University",
-          "Georgetown University"
+          "Georgetown University",
+          "Weatherhead School of Management"
         ],
         "employers": [],
         "positions": [
@@ -240,9 +240,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Riverview High School",
           "Columbia Business School",
-          "Florida State University"
+          "Florida State University",
+          "Riverview High School"
         ],
         "employers": [
           {
@@ -370,9 +370,9 @@
           "chief executive officer"
         ],
         "education": [
+          "Colgate University",
           "Harvard University",
-          "Harvard Business School",
-          "Colgate University"
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -413,8 +413,8 @@
         ],
         "education": [
           "Harvard Business School",
-          "Tufts University",
           "Harvard University",
+          "Tufts University",
           "Browning School"
         ],
         "employers": [
@@ -429,17 +429,17 @@
             "end": "1985-01-01"
           },
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           }
@@ -575,8 +575,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "University of Michigan"
+          "University of Michigan",
+          "Stanford University"
         ],
         "employers": [],
         "positions": [

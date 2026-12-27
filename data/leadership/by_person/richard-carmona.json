@@ -5,10 +5,10 @@
   "birthPlace": "New York City",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Richard%20carmona.jpg",
   "occupations": [
-    "surgeon",
-    "paramedic",
     "nurse",
-    "politician"
+    "paramedic",
+    "politician",
+    "surgeon"
   ],
   "education": [
     "DeWitt Clinton High School",
