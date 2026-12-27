@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "fetchedAt": "2026-12-20T12:30:25.028787Z",
+  "fetchedAt": "2026-12-27T13:36:12.083062Z",
   "people": [
     {
       "qid": "Q317521",
@@ -15,28 +15,33 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
           "dub actor",
-          "financier",
-          "programmer",
-          "investor",
-          "technology entrepreneur",
           "philanthropist",
+          "programmer",
+          "technology entrepreneur",
+          "financier",
+          "investor",
           "civil servant",
           "entrepreneur",
-          "politician",
-          "engineer"
+          "engineer",
+          "politician"
         ],
         "education": [
-          "Queen's University",
-          "The Wharton School",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
+          "Queen's University",
+          "The Wharton School",
           "University of Pretoria",
           "Smith School of Business",
+          "University of Pennsylvania",
           "Stanford University"
         ],
         "employers": [
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
+            "end": null
+          },
           {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
@@ -45,11 +50,6 @@
           {
             "company": "The Boring Company",
             "start": "2016-12-17",
-            "end": null
-          },
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
             "end": null
           },
           {
@@ -68,13 +68,13 @@
             "end": null
           },
           {
-            "company": "SpaceX",
-            "start": "2002-06-01",
+            "company": "Tesla",
+            "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "Tesla",
-            "start": "2004-04-23",
+            "company": "SpaceX",
+            "start": "2002-06-01",
             "end": null
           }
         ],
@@ -221,8 +221,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/KIMBAL%20MUSK%20OFFICIAL%20HEADSHOT.jpg",
         "occupations": [
           "environmentalist",
-          "entrepreneur",
-          "restaurateur"
+          "restaurateur",
+          "entrepreneur"
         ],
         "education": [
           "International Culinary Center",
@@ -250,13 +250,13 @@
         "birthPlace": "Wisconsin",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/The%202012%20Fast%20500%20and%20VC%20of%20the%20Year%20Awards.jpg",
         "occupations": [
-          "businessperson",
           "chief technology officer",
-          "inventor"
+          "inventor",
+          "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "Edgewood High School of the Sacred Heart"
+          "Edgewood High School of the Sacred Heart",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -531,28 +531,33 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Elon%20Musk%20%2854816836217%29%20%28cropped%202%29%20%28b%29.jpg",
         "occupations": [
           "dub actor",
-          "financier",
-          "programmer",
-          "investor",
-          "technology entrepreneur",
           "philanthropist",
+          "programmer",
+          "technology entrepreneur",
+          "financier",
+          "investor",
           "civil servant",
           "entrepreneur",
-          "politician",
-          "engineer"
+          "engineer",
+          "politician"
         ],
         "education": [
-          "Queen's University",
-          "The Wharton School",
           "Bryanston High School",
           "Waterkloof House Preparatory School",
           "Pretoria Boys High School",
-          "University of Pennsylvania",
+          "Queen's University",
+          "The Wharton School",
           "University of Pretoria",
           "Smith School of Business",
+          "University of Pennsylvania",
           "Stanford University"
         ],
         "employers": [
+          {
+            "company": "Neuralink",
+            "start": "2016-07-01",
+            "end": null
+          },
           {
             "company": "Department of Government Efficiency",
             "start": "2025-01-20",
@@ -561,11 +566,6 @@
           {
             "company": "The Boring Company",
             "start": "2016-12-17",
-            "end": null
-          },
-          {
-            "company": "Neuralink",
-            "start": "2016-07-01",
             "end": null
           },
           {
@@ -584,13 +584,13 @@
             "end": null
           },
           {
-            "company": "SpaceX",
-            "start": "2002-06-01",
+            "company": "Tesla",
+            "start": "2004-04-23",
             "end": null
           },
           {
-            "company": "Tesla",
-            "start": "2004-04-23",
+            "company": "SpaceX",
+            "start": "2002-06-01",
             "end": null
           }
         ],
@@ -647,9 +647,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "computer scientist",
           "entrepreneur",
           "businessperson",
+          "computer scientist",
           "actor"
         ],
         "education": [
@@ -746,8 +746,8 @@
         "birthPlace": "Berkeley",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Eberhard%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "York Community High School",

@@ -1,6 +1,6 @@
 {
   "ticker": "MRK",
-  "fetchedAt": "2026-12-20T12:30:25.006718Z",
+  "fetchedAt": "2026-12-27T13:36:12.061784Z",
   "people": [
     {
       "qid": "Q1289900",
@@ -15,8 +15,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20C.%20Frazier.jpg",
         "occupations": [
           "business executive",
-          "businessperson",
-          "lawyer"
+          "lawyer",
+          "businessperson"
         ],
         "education": [
           "Northeast High School",
@@ -140,8 +140,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Harvard University",
-          "Princeton University"
+          "Princeton University",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -338,8 +338,8 @@
           "researcher"
         ],
         "education": [
-          "Harvard University",
-          "George Washington University Medical School"
+          "George Washington University Medical School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -398,8 +398,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Paul%20B.%20Rothman.JPG",
         "occupations": [],
         "education": [
-          "Yale University",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "Yale University"
         ],
         "employers": [
           {
@@ -446,11 +446,11 @@
         ],
         "education": [
           "Stony Brook University",
-          "Harvard University",
           "The Bush School",
           "The Wharton School",
           "Harvard Medical School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -532,8 +532,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20C.%20Frazier.jpg",
         "occupations": [
           "business executive",
-          "businessperson",
-          "lawyer"
+          "lawyer",
+          "businessperson"
         ],
         "education": [
           "Northeast High School",

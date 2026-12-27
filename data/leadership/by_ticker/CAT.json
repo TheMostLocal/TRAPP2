@@ -1,6 +1,6 @@
 {
   "ticker": "CAT",
-  "fetchedAt": "2026-12-20T12:30:24.970614Z",
+  "fetchedAt": "2026-12-27T13:36:12.028220Z",
   "people": [
     {
       "qid": "Q137168946",
@@ -204,9 +204,9 @@
         ],
         "education": [
           "Booth School of Business",
+          "Edina High School",
           "University of Chicago",
-          "Amherst College",
-          "Edina High School"
+          "Amherst College"
         ],
         "employers": [],
         "positions": []
@@ -279,9 +279,9 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Susan%20Schwab%2C%20USTR%20official%20photo.jpg",
         "occupations": [
+          "university teacher",
           "diplomat",
-          "politician",
-          "university teacher"
+          "politician"
         ],
         "education": [
           "Aiglon College",

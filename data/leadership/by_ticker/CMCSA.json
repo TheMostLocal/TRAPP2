@@ -1,6 +1,6 @@
 {
   "ticker": "CMCSA",
-  "fetchedAt": "2026-12-20T12:30:24.972756Z",
+  "fetchedAt": "2026-12-27T13:36:12.030168Z",
   "people": [
     {
       "qid": "Q4964404",
@@ -50,8 +50,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "academic",
-          "businessperson"
+          "businessperson",
+          "academic"
         ],
         "education": [
           "Rice University",
@@ -139,9 +139,9 @@
           "businessperson"
         ],
         "education": [
+          "Stanford University",
           "London School of Economics and Political Science",
-          "Harvard Business School",
-          "Stanford University"
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -159,12 +159,12 @@
         "birthPlace": "Delaware County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Madeline%20Bell%20Headshot%202022.jpg",
         "occupations": [
-          "business executive",
-          "nurse"
+          "nurse",
+          "business executive"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Villanova University"
+          "Villanova University",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -229,8 +229,8 @@
         ],
         "education": [
           "Duke University",
-          "Stern School of Business",
-          "New York University"
+          "New York University",
+          "Stern School of Business"
         ],
         "employers": [
           {

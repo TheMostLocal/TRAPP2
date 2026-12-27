@@ -5,9 +5,6 @@
   "birthPlace": "Budapest",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrew%20Grove.jpg",
   "occupations": [
-    "professor",
-    "computer scientist",
-    "scientist",
     "entrepreneur",
     "professor",
     "computer scientist",
@@ -16,8 +13,8 @@
     "writer"
   ],
   "education": [
-    "City University of New York",
-    "University of California, Berkeley"
+    "University of California, Berkeley",
+    "City University of New York"
   ],
   "employers": [
     {

@@ -12,11 +12,6 @@
   ],
   "employers": [
     {
-      "company": "Anthropic",
-      "start": "2021-01-01",
-      "end": null
-    },
-    {
       "company": "Bloomberg L.P.",
       "start": "2014-01-01",
       "end": "2016-01-01"
@@ -30,6 +25,11 @@
       "company": "The Register",
       "start": "2013-01-01",
       "end": "2014-01-01"
+    },
+    {
+      "company": "Anthropic",
+      "start": "2021-01-01",
+      "end": null
     }
   ],
   "positions": [],

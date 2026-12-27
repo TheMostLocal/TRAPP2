@@ -6,8 +6,8 @@
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dwenig.jpg",
   "occupations": [
     "business executive",
-    "businessperson",
     "board member",
+    "businessperson",
     "chief executive officer",
     "lawyer"
   ],
@@ -22,11 +22,6 @@
       "end": "2011-01-01"
     },
     {
-      "company": "Reuters",
-      "start": "2003-01-01",
-      "end": "2008-01-01"
-    },
-    {
       "company": "General Motors",
       "start": "2018-01-01",
       "end": null
@@ -35,6 +30,11 @@
       "company": "eBay",
       "start": "2011-01-01",
       "end": "2019-01-01"
+    },
+    {
+      "company": "Reuters",
+      "start": "2003-01-01",
+      "end": "2008-01-01"
     }
   ],
   "positions": [],

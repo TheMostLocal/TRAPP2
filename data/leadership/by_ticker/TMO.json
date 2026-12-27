@@ -1,6 +1,6 @@
 {
   "ticker": "TMO",
-  "fetchedAt": "2026-12-20T12:30:25.027663Z",
+  "fetchedAt": "2026-12-27T13:36:12.082059Z",
   "people": [
     {
       "qid": "Q114890303",
@@ -37,8 +37,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "director"
+          "director",
+          "businessperson"
         ],
         "education": [
           "Northwestern University",
@@ -253,8 +253,8 @@
           "writer"
         ],
         "education": [
-          "Walsh School of Foreign Service",
           "Harvard University",
+          "Walsh School of Foreign Service",
           "Georgetown University Law Center"
         ],
         "employers": [

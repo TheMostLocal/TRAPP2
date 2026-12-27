@@ -7,16 +7,16 @@
   "occupations": [
     "consultant",
     "podcaster",
-    "investor",
     "financier",
+    "investor",
     "entrepreneur",
     "businessperson",
     "writer"
   ],
   "education": [
-    "Stanford University",
     "The Putney School",
-    "Wolfson College"
+    "Wolfson College",
+    "Stanford University"
   ],
   "employers": [
     {

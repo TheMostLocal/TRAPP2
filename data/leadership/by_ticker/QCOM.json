@@ -1,6 +1,6 @@
 {
   "ticker": "QCOM",
-  "fetchedAt": "2026-12-20T12:30:25.018771Z",
+  "fetchedAt": "2026-12-27T13:36:12.073300Z",
   "people": [
     {
       "qid": "Q110471964",
@@ -14,8 +14,8 @@
         "birthPlace": "Campinas",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CristianoAmon.jpeg",
         "occupations": [
-          "businessperson",
-          "electronic engineer"
+          "electronic engineer",
+          "businessperson"
         ],
         "education": [],
         "employers": [

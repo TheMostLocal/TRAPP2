@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "fetchedAt": "2026-12-20T12:30:25.012594Z",
+  "fetchedAt": "2026-12-27T13:36:12.067487Z",
   "people": [
     {
       "qid": "Q138570027",
@@ -40,9 +40,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "computer scientist",
           "entrepreneur",
           "businessperson",
+          "computer scientist",
           "actor"
         ],
         "education": [
@@ -174,8 +174,8 @@
           "chief executive officer"
         ],
         "education": [
-          "Syracuse University",
           "Stanford University",
+          "Syracuse University",
           "Rosary High School",
           "Maharaja Sayajirao University of Baroda"
         ],
@@ -223,8 +223,8 @@
           "chief financial officer"
         ],
         "education": [
-          "University of California, Los Angeles",
-          "University of California, Santa Barbara"
+          "University of California, Santa Barbara",
+          "University of California, Los Angeles"
         ],
         "employers": [],
         "positions": []
@@ -283,16 +283,6 @@
         ],
         "employers": [
           {
-            "company": "Mattel",
-            "start": "1980-01-01",
-            "end": "1983-01-01"
-          },
-          {
-            "company": "Claris",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Adobe",
             "start": null,
             "end": null
@@ -301,6 +291,16 @@
             "company": "Microsoft",
             "start": "1983-01-01",
             "end": "1987-01-01"
+          },
+          {
+            "company": "Mattel",
+            "start": "1980-01-01",
+            "end": "1983-01-01"
+          },
+          {
+            "company": "Claris",
+            "start": null,
+            "end": null
           }
         ],
         "positions": [
@@ -371,8 +371,8 @@
         "birthPlace": "Holon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Safra%20Catz%202014%20%28cropped%29.jpg",
         "occupations": [
-          "chief financial officer",
           "businessperson",
+          "chief financial officer",
           "banker"
         ],
         "education": [
@@ -445,12 +445,12 @@
         "birthPlace": "Monterey",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leon%20Panetta%2C%20official%20DoD%20photo%20portrait%2C%202011.jpg",
         "occupations": [
-          "university teacher",
           "Oberleutnant",
-          "politician",
+          "university teacher",
           "jurist",
           "political scientist",
-          "lawyer"
+          "lawyer",
+          "politician"
         ],
         "education": [
           "Santa Clara University School of Law",
@@ -509,26 +509,8 @@
           {
             "title": "United States representative",
             "company": null,
-            "start": "1983-01-03",
-            "end": "1985-01-03"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
-            "start": "1987-01-03",
-            "end": "1989-01-03"
-          },
-          {
-            "title": "United States representative",
-            "company": null,
             "start": "1991-01-03",
             "end": "1993-01-03"
-          },
-          {
-            "title": "White House Chief of Staff",
-            "company": null,
-            "start": "1994-07-17",
-            "end": "1997-01-20"
           },
           {
             "title": "United States representative",
@@ -549,10 +531,28 @@
             "end": "2011-06-30"
           },
           {
+            "title": "White House Chief of Staff",
+            "company": null,
+            "start": "1994-07-17",
+            "end": "1997-01-20"
+          },
+          {
             "title": "United States representative",
             "company": null,
             "start": "1981-01-03",
             "end": "1983-01-03"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1983-01-03",
+            "end": "1985-01-03"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
+            "start": "1987-01-03",
+            "end": "1989-01-03"
           }
         ]
       }
@@ -677,9 +677,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "computer scientist",
           "entrepreneur",
           "businessperson",
+          "computer scientist",
           "actor"
         ],
         "education": [
@@ -740,9 +740,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
           "aircraft pilot",
-          "computer scientist",
           "entrepreneur",
           "businessperson",
+          "computer scientist",
           "actor"
         ],
         "education": [

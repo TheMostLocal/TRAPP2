@@ -1,6 +1,6 @@
 {
   "ticker": "JNJ",
-  "fetchedAt": "2026-12-20T12:30:24.996124Z",
+  "fetchedAt": "2026-12-27T13:36:12.052640Z",
   "people": [
     {
       "qid": "Q113356474",
@@ -29,6 +29,12 @@
           }
         ],
         "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": null,
+            "end": null
+          },
           {
             "title": "chief executive officer",
             "company": null,
@@ -63,8 +69,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
           "business executive",
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [
           "The Wharton School",
@@ -111,9 +117,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Hubert%20Joly%20headshot.jpg",
         "occupations": [
           "lecturer",
+          "chief executive officer",
           "executive",
           "business manager",
-          "chief executive officer",
           "merchant",
           "entrepreneur"
         ],
@@ -169,9 +175,9 @@
         "education": [
           "Case Western Reserve University",
           "Georgetown University Law Center",
-          "Weatherhead School of Management",
           "Emory University",
-          "Georgetown University"
+          "Georgetown University",
+          "Weatherhead School of Management"
         ],
         "employers": [],
         "positions": [
@@ -208,8 +214,8 @@
         "birthPlace": "Medford",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "manager"
+          "manager",
+          "chief executive officer"
         ],
         "education": [
           "Portland State University"
@@ -301,12 +307,12 @@
           "physician"
         ],
         "education": [
-          "Harvard University",
-          "Massachusetts Institute of Technology",
+          "Harvard\u2013MIT Division of Health Sciences and Technology",
+          "Austin High School",
           "University of Texas at Austin",
           "John F. Kennedy School of Government",
-          "Harvard\u2013MIT Division of Health Sciences and Technology",
-          "Austin High School"
+          "Massachusetts Institute of Technology",
+          "Harvard University"
         ],
         "employers": [],
         "positions": [
@@ -452,8 +458,8 @@
         "birthPlace": "Rockville Centre",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Marymount College, Tarrytown",
@@ -494,11 +500,11 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Professor%20Jennifer%20Doudna%20ForMemRS%20%28cropped%29.jpg",
         "occupations": [
-          "biochemist",
           "molecular biologist",
-          "crystallographer",
+          "biochemist",
           "university teacher",
-          "chemist"
+          "chemist",
+          "crystallographer"
         ],
         "education": [
           "Pomona College",
@@ -506,11 +512,6 @@
           "Harvard University"
         ],
         "employers": [
-          {
-            "company": "University of California, Berkeley",
-            "start": "2002-01-01",
-            "end": null
-          },
           {
             "company": "University of California, San Francisco",
             "start": null,
@@ -520,6 +521,11 @@
             "company": "Yale University",
             "start": "1994-01-01",
             "end": "2002-01-01"
+          },
+          {
+            "company": "University of California, Berkeley",
+            "start": "2002-01-01",
+            "end": null
           },
           {
             "company": "Howard Hughes Medical Institute",
@@ -679,6 +685,12 @@
         ],
         "positions": [
           {
+            "title": "board of directors member",
+            "company": null,
+            "start": null,
+            "end": null
+          },
+          {
             "title": "chief executive officer",
             "company": null,
             "start": "2022-01-03",
@@ -711,8 +723,8 @@
         "birthPlace": "Houston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/A%20Eugene%20Washington%2C%20MD%20%28cropped%29.jpg",
         "occupations": [
-          "university teacher",
-          "business executive"
+          "business executive",
+          "university teacher"
         ],
         "education": [],
         "employers": [],
@@ -744,8 +756,8 @@
         "birthPlace": "Poland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Darius%20Adamczyk.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Michigan State University",

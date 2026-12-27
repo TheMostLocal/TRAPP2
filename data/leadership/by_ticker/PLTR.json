@@ -1,6 +1,6 @@
 {
   "ticker": "PLTR",
-  "fetchedAt": "2026-12-20T12:30:25.016588Z",
+  "fetchedAt": "2026-12-27T13:36:12.071237Z",
   "people": [
     {
       "qid": "Q19560940",
@@ -22,8 +22,8 @@
         ],
         "education": [
           "Goethe University Frankfurt",
-          "Haverford College",
-          "Stanford University"
+          "Stanford University",
+          "Haverford College"
         ],
         "employers": [
           {
@@ -55,8 +55,8 @@
         ],
         "education": [
           "Goethe University Frankfurt",
-          "Haverford College",
-          "Stanford University"
+          "Stanford University",
+          "Haverford College"
         ],
         "employers": [
           {
@@ -102,9 +102,9 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
+          "investor",
           "manager",
           "banker",
-          "investor",
           "entrepreneur",
           "computer scientist",
           "writer"
@@ -176,15 +176,10 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "Mission San Jose High School"
+          "Mission San Jose High School",
+          "Stanford University"
         ],
         "employers": [
-          {
-            "company": "Clarium Capital",
-            "start": null,
-            "end": "2004-01-01"
-          },
           {
             "company": "Addepar",
             "start": "2009-01-01",
@@ -209,6 +204,11 @@
             "company": "Palantir Technologies",
             "start": "2004-01-01",
             "end": "2009-01-01"
+          },
+          {
+            "company": "Clarium Capital",
+            "start": null,
+            "end": "2004-01-01"
           }
         ],
         "positions": [
@@ -245,9 +245,9 @@
         "birthPlace": "Frankfurt",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Thiel%20by%20Gage%20Skidmore.jpg",
         "occupations": [
+          "investor",
           "manager",
           "banker",
-          "investor",
           "entrepreneur",
           "computer scientist",
           "writer"
@@ -300,8 +300,8 @@
         ],
         "education": [
           "Goethe University Frankfurt",
-          "Haverford College",
-          "Stanford University"
+          "Stanford University",
+          "Haverford College"
         ],
         "employers": [
           {

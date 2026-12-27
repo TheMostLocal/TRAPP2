@@ -1,6 +1,6 @@
 {
   "ticker": "UBER",
-  "fetchedAt": "2026-12-20T12:30:25.030231Z",
+  "fetchedAt": "2026-12-27T13:36:12.084401Z",
   "people": [
     {
       "qid": "Q5221979",
@@ -14,12 +14,12 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
-          "Hackley School",
-          "Brown University"
+          "Brown University",
+          "Hackley School"
         ],
         "employers": [
           {
@@ -31,11 +31,6 @@
             "company": "Expedia Group",
             "start": "2004-01-01",
             "end": "2017-01-01"
-          },
-          {
-            "company": "People Incorporated",
-            "start": null,
-            "end": null
           },
           {
             "company": "Allen & Company",
@@ -107,8 +102,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Yale University",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Yale University"
         ],
         "employers": [],
         "positions": []
@@ -302,12 +297,12 @@
         "birthPlace": "Tehran",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/CEO%20of%20Uber%20Technologies%20Dara%20Khosrowshahi%20in%20New%20York%20-%202019%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
-          "Hackley School",
-          "Brown University"
+          "Brown University",
+          "Hackley School"
         ],
         "employers": [
           {
@@ -319,11 +314,6 @@
             "company": "Expedia Group",
             "start": "2004-01-01",
             "end": "2017-01-01"
-          },
-          {
-            "company": "People Incorporated",
-            "start": null,
-            "end": null
           },
           {
             "company": "Allen & Company",
@@ -352,8 +342,8 @@
         "education": [
           "Antioch Community High School",
           "Howard University",
-          "Yale University",
           "Harvard Business School",
+          "Yale University",
           "Massachusetts Institute of Technology",
           "Harvard University"
         ],

@@ -1,6 +1,6 @@
 {
   "ticker": "RTX",
-  "fetchedAt": "2026-12-20T12:30:25.020410Z",
+  "fetchedAt": "2026-12-27T13:36:12.074914Z",
   "people": [
     {
       "qid": "Q6809043",
@@ -14,13 +14,13 @@
         "birthPlace": "Lexington",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mosullivan-100.jpg",
         "occupations": [
-          "political scientist",
-          "civil servant"
+          "civil servant",
+          "political scientist"
         ],
         "education": [
+          "Georgetown University",
           "Saddleback High School",
           "Lexington High School",
-          "Georgetown University",
           "University of Oxford"
         ],
         "employers": [
@@ -52,8 +52,8 @@
         "birthPlace": "Coronado",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Admiral%20James%20A.%20Winnefeld%2C%20Jr.jpg",
         "occupations": [
-          "admiral",
           "military officer",
+          "admiral",
           "naval air force"
         ],
         "education": [
@@ -104,8 +104,8 @@
         "birthPlace": "Agra",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DPaliwal%20Sep009.JPG",
         "occupations": [
-          "manager",
-          "businessperson"
+          "businessperson",
+          "manager"
         ],
         "education": [
           "Dr. Hari Singh Gour University",

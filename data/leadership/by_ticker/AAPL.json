@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "fetchedAt": "2026-12-20T12:30:24.956856Z",
+  "fetchedAt": "2026-12-27T13:36:12.015308Z",
   "people": [
     {
       "qid": "Q709063",
@@ -166,8 +166,8 @@
         "birthPlace": "Toronto",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Andrea%20Jung%202010.jpg",
         "occupations": [
-          "linguist",
-          "businessperson"
+          "businessperson",
+          "linguist"
         ],
         "education": [
           "Princeton University"
@@ -203,15 +203,15 @@
         "occupations": [
           "environmentalist",
           "financier",
+          "blogger",
           "climate activist",
           "orator",
-          "blogger",
-          "university teacher",
-          "farmer",
           "journalist",
+          "farmer",
           "politician",
-          "writer",
-          "businessperson"
+          "university teacher",
+          "businessperson",
+          "writer"
         ],
         "education": [
           "Harvard College",
@@ -241,12 +241,6 @@
             "end": "1985-01-03"
           },
           {
-            "title": "United States senator",
-            "company": null,
-            "start": "1987-01-03",
-            "end": "1989-01-03"
-          },
-          {
             "title": "Vice President of the United States",
             "company": null,
             "start": "1993-01-20",
@@ -265,10 +259,10 @@
             "end": "1987-01-03"
           },
           {
-            "title": "United States representative",
+            "title": "United States senator",
             "company": null,
-            "start": "1979-01-03",
-            "end": "1981-01-03"
+            "start": "1987-01-03",
+            "end": "1989-01-03"
           },
           {
             "title": "United States senator",
@@ -279,14 +273,20 @@
           {
             "title": "United States representative",
             "company": null,
+            "start": "1977-01-03",
+            "end": "1979-01-03"
+          },
+          {
+            "title": "United States representative",
+            "company": null,
             "start": "1981-01-03",
             "end": "1983-01-03"
           },
           {
             "title": "United States representative",
             "company": null,
-            "start": "1977-01-03",
-            "end": "1979-01-03"
+            "start": "1979-01-03",
+            "end": "1981-01-03"
           }
         ]
       }
@@ -304,29 +304,23 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Wozniak.jpg",
         "occupations": [
           "programmer",
-          "engineer",
           "electronics technician",
           "inventor",
           "entrepreneur",
+          "engineer",
           "computer scientist",
           "businessperson",
           "teacher",
           "actor"
         ],
         "education": [
-          "Homestead High School",
           "University of Colorado",
           "De Anza College",
           "University of Colorado Boulder",
-          "Homestead High School",
-          "University of California, Berkeley"
+          "University of California, Berkeley",
+          "Homestead High School"
         ],
         "employers": [
-          {
-            "company": "Atari, Inc.",
-            "start": null,
-            "end": null
-          },
           {
             "company": "Hewlett-Packard",
             "start": null,
@@ -334,6 +328,11 @@
           },
           {
             "company": "University of Technology Sydney",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Atari, Inc.",
             "start": null,
             "end": null
           },
@@ -358,15 +357,15 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20Jobs%20with%20red%20shawl%20edit.jpg",
         "occupations": [
+          "designer",
           "technology entrepreneur",
           "film producer",
-          "designer",
+          "founder",
+          "financier",
           "general manager",
           "executive producer",
-          "financier",
-          "founder",
-          "inventor",
           "entrepreneur",
+          "inventor",
           "computer scientist"
         ],
         "education": [

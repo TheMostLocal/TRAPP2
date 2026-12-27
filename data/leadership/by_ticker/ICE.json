@@ -1,6 +1,6 @@
 {
   "ticker": "ICE",
-  "fetchedAt": "2026-12-20T12:30:24.993725Z",
+  "fetchedAt": "2026-12-27T13:36:12.050313Z",
   "people": [
     {
       "qid": "Q6175884",
@@ -17,9 +17,9 @@
           "businessperson"
         ],
         "education": [
-          "James Madison Memorial High School",
           "University of Wisconsin\u2013Madison",
-          "Pepperdine University"
+          "Pepperdine University",
+          "James Madison Memorial High School"
         ],
         "employers": [
           {
@@ -51,9 +51,9 @@
           "businessperson"
         ],
         "education": [
-          "James Madison Memorial High School",
           "University of Wisconsin\u2013Madison",
-          "Pepperdine University"
+          "Pepperdine University",
+          "James Madison Memorial High School"
         ],
         "employers": [
           {

@@ -1,6 +1,6 @@
 {
   "ticker": "PGR",
-  "fetchedAt": "2026-12-20T12:30:25.015370Z",
+  "fetchedAt": "2026-12-27T13:36:12.070047Z",
   "people": [
     {
       "qid": "Q114795441",
@@ -17,9 +17,9 @@
           "businessperson"
         ],
         "education": [
+          "New York University",
           "Rockefeller College of Public Affairs & Policy",
-          "UCLA Anderson School of Management",
-          "New York University"
+          "UCLA Anderson School of Management"
         ],
         "employers": [],
         "positions": []

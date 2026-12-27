@@ -1,6 +1,6 @@
 {
   "ticker": "CVX",
-  "fetchedAt": "2026-12-20T12:30:24.978365Z",
+  "fetchedAt": "2026-12-27T13:36:12.035441Z",
   "people": [
     {
       "qid": "Q48562446",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "University of Colorado",
@@ -112,8 +112,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Georgia Tech",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -146,10 +146,10 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Columbia University",
           "Columbia Business School",
-          "University of Alabama"
+          "University of Alabama",
+          "Harvard Business School",
+          "Columbia University"
         ],
         "employers": [
           {
@@ -202,22 +202,17 @@
         ],
         "employers": [
           {
-            "company": "Massachusetts Institute of Technology",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Imperial College London",
             "start": null,
             "end": null
           },
           {
-            "company": "Massachusetts Institute of Technology",
+            "company": "Stanford University",
             "start": null,
             "end": null
           },
           {
-            "company": "Stanford University",
+            "company": "Massachusetts Institute of Technology",
             "start": null,
             "end": null
           }
@@ -269,8 +264,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "University of Colorado",
@@ -355,22 +350,17 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/DrWandaMAustin.jpg",
         "occupations": [
-          "engineer",
-          "military flight engineer"
+          "military flight engineer",
+          "engineer"
         ],
         "education": [
-          "University of Pittsburgh",
-          "University of Southern California",
           "Bronx High School of Science",
           "Franklin & Marshall College",
+          "University of Pittsburgh",
+          "University of Southern California",
           "USC Viterbi School of Engineering"
         ],
         "employers": [
-          {
-            "company": "Apple Inc.",
-            "start": null,
-            "end": null
-          },
           {
             "company": "The Aerospace Corporation",
             "start": "1979-01-01",
@@ -402,8 +392,8 @@
         "birthPlace": "Lusaka",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dambisa%20Moyo.jpg",
         "occupations": [
-          "economist",
-          "writer"
+          "writer",
+          "economist"
         ],
         "education": [
           "Kogod School of Business",
@@ -415,12 +405,12 @@
         ],
         "employers": [
           {
-            "company": "Goldman Sachs",
+            "company": "World Bank",
             "start": null,
             "end": null
           },
           {
-            "company": "World Bank",
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           }
@@ -461,8 +451,8 @@
         "occupations": [
           "missionary",
           "diplomat",
-          "governor",
           "politician",
+          "governor",
           "ambassador"
         ],
         "education": [

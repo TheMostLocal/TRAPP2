@@ -1,6 +1,6 @@
 {
   "ticker": "CVS",
-  "fetchedAt": "2026-12-20T12:30:24.977777Z",
+  "fetchedAt": "2026-12-27T13:36:12.034932Z",
   "people": [
     {
       "qid": "Q130783979",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "business executive"
+          "business executive",
+          "businessperson"
         ],
         "education": [
           "Texas Tech University"
@@ -469,8 +469,8 @@
         "birthPlace": "Brooklyn",
         "image": null,
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Quinnipiac University"

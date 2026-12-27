@@ -2,15 +2,15 @@
   "qid": "Q305177",
   "name": "Jensen Huang",
   "dateOfBirth": "1963-02-17",
-  "birthPlace": "Tainan",
+  "birthPlace": "Taipei",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
   "occupations": [
-    "founder",
+    "electrical engineer",
+    "computer scientist",
     "chief executive officer",
     "entrepreneur",
-    "computer scientist",
-    "manager",
-    "electrical engineer"
+    "founder",
+    "manager"
   ],
   "education": [
     "Oregon State University",

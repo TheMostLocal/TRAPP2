@@ -1,6 +1,6 @@
 {
   "ticker": "BAC",
-  "fetchedAt": "2026-12-20T12:30:24.967758Z",
+  "fetchedAt": "2026-12-27T13:36:12.025460Z",
   "people": [
     {
       "qid": "Q912811",
@@ -18,10 +18,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame",
-          "Brown University"
+          "University of Notre Dame"
         ],
         "employers": [
           {
@@ -65,8 +65,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Keynote%20%2826689303657%29.jpg",
         "occupations": [
           "chief executive officer",
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "St. Augustine High School",
@@ -311,8 +311,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Booth School of Business",
           "University of Chicago",
+          "Booth School of Business",
           "University of Pennsylvania"
         ],
         "employers": [
@@ -447,10 +447,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame",
-          "Brown University"
+          "University of Notre Dame"
         ],
         "employers": [
           {

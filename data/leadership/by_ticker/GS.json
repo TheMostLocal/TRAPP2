@@ -1,6 +1,6 @@
 {
   "ticker": "GS",
-  "fetchedAt": "2026-12-20T12:30:24.990214Z",
+  "fetchedAt": "2026-12-27T13:36:12.047044Z",
   "people": [
     {
       "qid": "Q29641838",
@@ -14,8 +14,8 @@
         "birthPlace": "Hartsdale",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Solomon.jpg",
         "occupations": [
-          "club DJ",
-          "banker"
+          "banker",
+          "club DJ"
         ],
         "education": [
           "Edgemont Junior \u2013 Senior High School",
@@ -50,16 +50,16 @@
         "birthPlace": "Ibadan",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Adebayo%20Ogunlesi.jpg",
         "occupations": [
-          "businessperson",
           "academic",
           "investment banker",
+          "businessperson",
           "lawyer"
         ],
         "education": [
-          "University of Oxford",
           "Harvard Business School",
           "Harvard Law School",
-          "King's College, Lagos"
+          "King's College, Lagos",
+          "University of Oxford"
         ],
         "employers": [
           {
@@ -88,9 +88,9 @@
         "birthPlace": "La Grange",
         "image": null,
         "occupations": [
-          "businessperson",
+          "director",
           "computer scientist",
-          "director"
+          "businessperson"
         ],
         "education": [
           "SCU Leavey School of Business",
@@ -219,8 +219,8 @@
         "birthPlace": "Hartsdale",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Solomon.jpg",
         "occupations": [
-          "club DJ",
-          "banker"
+          "banker",
+          "club DJ"
         ],
         "education": [
           "Edgemont Junior \u2013 Senior High School",
@@ -397,14 +397,14 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Women%20in%20Economic%20Decision-making%20Drew%20Gilpin%20Faust%20%288414040540%29%20%28cropped%29.jpg",
         "occupations": [
-          "historian",
-          "university teacher"
+          "university teacher",
+          "historian"
         ],
         "education": [
-          "Bryn Mawr College",
           "Concord Academy",
-          "University of Pennsylvania",
-          "Harvard University"
+          "Bryn Mawr College",
+          "Harvard University",
+          "University of Pennsylvania"
         ],
         "employers": [
           {

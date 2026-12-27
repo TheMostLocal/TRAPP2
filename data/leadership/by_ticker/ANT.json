@@ -1,6 +1,6 @@
 {
   "ticker": "ANT",
-  "fetchedAt": "2026-12-20T12:30:24.964147Z",
+  "fetchedAt": "2026-12-27T13:36:12.022075Z",
   "people": [
     {
       "qid": "Q103335665",
@@ -14,8 +14,8 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
         "occupations": [
-          "artificial intelligence researcher",
           "physicist",
+          "artificial intelligence researcher",
           "technology entrepreneur"
         ],
         "education": [
@@ -80,8 +80,8 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
         "occupations": [
-          "artificial intelligence researcher",
           "physicist",
+          "artificial intelligence researcher",
           "technology entrepreneur"
         ],
         "education": [
@@ -109,8 +109,8 @@
         "birthPlace": "Pittsburgh",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Global%20Investment%20Game%20Changers%20Summit%20I%202018%20%2844788377434%29.jpg",
         "occupations": [
-          "business manager",
           "physician",
+          "business manager",
           "chief executive officer"
         ],
         "education": [
@@ -242,8 +242,8 @@
         "image": null,
         "occupations": [
           "programmer",
-          "researcher",
-          "mathematician"
+          "mathematician",
+          "researcher"
         ],
         "education": [],
         "employers": [
@@ -253,12 +253,12 @@
             "end": null
           },
           {
-            "company": "Google",
+            "company": "Anthropic",
             "start": null,
             "end": null
           },
           {
-            "company": "Anthropic",
+            "company": "Google",
             "start": null,
             "end": null
           }
@@ -285,11 +285,6 @@
         ],
         "employers": [
           {
-            "company": "Anthropic",
-            "start": "2021-01-01",
-            "end": null
-          },
-          {
             "company": "Bloomberg L.P.",
             "start": "2014-01-01",
             "end": "2016-01-01"
@@ -303,6 +298,11 @@
             "company": "The Register",
             "start": "2013-01-01",
             "end": "2014-01-01"
+          },
+          {
+            "company": "Anthropic",
+            "start": "2021-01-01",
+            "end": null
           }
         ],
         "positions": []
@@ -412,8 +412,8 @@
         "birthPlace": "San Francisco",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Dario%20Amodei%20at%20TechCrunch%20Disrupt%202023%2002%20%28cropped%29.jpg",
         "occupations": [
-          "artificial intelligence researcher",
           "physicist",
+          "artificial intelligence researcher",
           "technology entrepreneur"
         ],
         "education": [

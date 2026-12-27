@@ -1,6 +1,6 @@
 {
   "ticker": "ABBV",
-  "fetchedAt": "2026-12-20T12:30:24.957410Z",
+  "fetchedAt": "2026-12-27T13:36:12.015840Z",
   "people": [
     {
       "qid": "Q125257078",
@@ -395,9 +395,9 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "researcher",
           "academic",
-          "nephrologist"
+          "nephrologist",
+          "researcher"
         ],
         "education": [
           "Yale School of Medicine"
@@ -485,8 +485,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "Kellogg School of Management",

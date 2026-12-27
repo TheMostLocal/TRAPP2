@@ -1,6 +1,6 @@
 {
   "ticker": "NFLX",
-  "fetchedAt": "2026-12-20T12:30:25.009605Z",
+  "fetchedAt": "2026-12-27T13:36:12.064598Z",
   "people": [
     {
       "qid": "Q19661212",
@@ -14,9 +14,9 @@
         "birthPlace": "Long Branch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
-          "film producer",
           "chief content officer",
-          "businessperson"
+          "businessperson",
+          "film producer"
         ],
         "education": [
           "Glendale Community College",
@@ -91,8 +91,8 @@
         "birthPlace": "Rennes",
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "HEC Paris",
@@ -154,9 +154,9 @@
           "general director"
         ],
         "education": [
-          "Harvard University",
           "Harvard Graduate School of Education",
-          "College of New Rochelle"
+          "College of New Rochelle",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -190,8 +190,8 @@
           "chairperson of the executive board",
           "supervisory board member",
           "journalist",
-          "editor-in-chief",
-          "businessperson"
+          "businessperson",
+          "editor-in-chief"
         ],
         "education": [],
         "employers": [],
@@ -210,9 +210,9 @@
         "birthPlace": "Long Branch",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
-          "film producer",
           "chief content officer",
-          "businessperson"
+          "businessperson",
+          "film producer"
         ],
         "education": [
           "Glendale Community College",
@@ -254,8 +254,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Strive%20Masiwia%2C%20Chairman%2C%20Econet%20Wireless%20%2834345475883%29.jpg",
         "occupations": [
           "humanitarian",
-          "philanthropist",
-          "businessperson"
+          "businessperson",
+          "philanthropist"
         ],
         "education": [
           "University of Wales"
@@ -336,9 +336,9 @@
         "birthPlace": "Milwaukee",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brad%20Smith%20-%20Microsoft%20-%2001.jpg",
         "occupations": [
+          "jurist",
           "lawyer",
-          "businessperson",
-          "jurist"
+          "businessperson"
         ],
         "education": [
           "Appleton West High School",

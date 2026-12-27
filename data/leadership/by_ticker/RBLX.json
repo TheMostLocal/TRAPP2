@@ -1,6 +1,6 @@
 {
   "ticker": "RBLX",
-  "fetchedAt": "2026-12-20T12:30:25.019140Z",
+  "fetchedAt": "2026-12-27T13:36:12.073641Z",
   "people": [
     {
       "qid": "Q20117554",
@@ -15,8 +15,8 @@
         "image": null,
         "occupations": [
           "programmer",
-          "entrepreneur",
-          "engineer"
+          "engineer",
+          "entrepreneur"
         ],
         "education": [
           "Stanford University",

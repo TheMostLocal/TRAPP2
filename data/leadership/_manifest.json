@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T12:30:25.229127Z",
+  "generatedAt": "2026-12-27T13:36:12.281355Z",
   "totalPeople": 981,
   "totalTickers": 144,
   "lastRangeFilter": "ALL",
-  "thisRunPeople": 835,
+  "thisRunPeople": 834,
   "thisRunTickers": 263,
   "index": [
     {
@@ -5099,7 +5099,7 @@
         "JNJ",
         "JNJ"
       ],
-      "positionsCount": 3,
+      "positionsCount": 4,
       "employersCount": 1
     },
     {
@@ -8581,7 +8581,7 @@
         "UBER"
       ],
       "positionsCount": 0,
-      "employersCount": 4
+      "employersCount": 3
     },
     {
       "qid": "Q99880011",

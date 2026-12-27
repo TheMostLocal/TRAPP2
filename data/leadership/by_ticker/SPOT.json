@@ -1,6 +1,6 @@
 {
   "ticker": "SPOT",
-  "fetchedAt": "2026-12-20T12:30:25.023986Z",
+  "fetchedAt": "2026-12-27T13:36:12.078353Z",
   "people": [
     {
       "qid": "Q901670",
@@ -14,9 +14,9 @@
         "birthPlace": "Vant\u00f6rs parish",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Ek%20EC%202025%20%28cropped%29.jpg",
         "occupations": [
-          "computer scientist",
           "entrepreneur",
-          "manager"
+          "manager",
+          "computer scientist"
         ],
         "education": [],
         "employers": [],
@@ -60,9 +60,9 @@
         "birthPlace": "Vant\u00f6rs parish",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Ek%20EC%202025%20%28cropped%29.jpg",
         "occupations": [
-          "computer scientist",
           "entrepreneur",
-          "manager"
+          "manager",
+          "computer scientist"
         ],
         "education": [],
         "employers": [],
@@ -106,9 +106,9 @@
         "birthPlace": "Vant\u00f6rs parish",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Daniel%20Ek%20EC%202025%20%28cropped%29.jpg",
         "occupations": [
-          "computer scientist",
           "entrepreneur",
-          "manager"
+          "manager",
+          "computer scientist"
         ],
         "education": [],
         "employers": [],

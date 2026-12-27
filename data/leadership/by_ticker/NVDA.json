@@ -1,6 +1,6 @@
 {
   "ticker": "NVDA",
-  "fetchedAt": "2026-12-20T12:30:25.011202Z",
+  "fetchedAt": "2026-12-27T13:36:12.066151Z",
   "people": [
     {
       "qid": "Q305177",
@@ -11,15 +11,15 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Tainan",
+        "birthPlace": "Taipei",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
+          "electrical engineer",
+          "computer scientist",
           "chief executive officer",
           "entrepreneur",
-          "computer scientist",
-          "manager",
-          "electrical engineer"
+          "founder",
+          "manager"
         ],
         "education": [
           "Oregon State University",
@@ -58,10 +58,10 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Stevens%2C%202017.jpg",
         "occupations": [],
         "education": [
-          "Harvard Business School",
-          "USC Viterbi School of Engineering",
           "Harvard University",
-          "University of Southern California"
+          "University of Southern California",
+          "Harvard Business School",
+          "USC Viterbi School of Engineering"
         ],
         "employers": [],
         "positions": [
@@ -88,8 +88,8 @@
         "occupations": [
           "biophysicist",
           "military flight engineer",
-          "engineer",
-          "university teacher"
+          "university teacher",
+          "engineer"
         ],
         "education": [
           "California Institute of Technology",
@@ -313,15 +313,15 @@
         "qid": "Q305177",
         "name": "Jensen Huang",
         "dateOfBirth": "1963-02-17",
-        "birthPlace": "Tainan",
+        "birthPlace": "Taipei",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jensen%20Huang%20Stanford%202026-04-30%20010%20%28cropped%29.jpg",
         "occupations": [
-          "founder",
+          "electrical engineer",
+          "computer scientist",
           "chief executive officer",
           "entrepreneur",
-          "computer scientist",
-          "manager",
-          "electrical engineer"
+          "founder",
+          "manager"
         ],
         "education": [
           "Oregon State University",

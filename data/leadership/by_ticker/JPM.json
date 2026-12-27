@@ -1,6 +1,6 @@
 {
   "ticker": "JPM",
-  "fetchedAt": "2026-12-20T12:30:24.996923Z",
+  "fetchedAt": "2026-12-27T13:36:12.053356Z",
   "people": [
     {
       "qid": "Q922169",
@@ -19,8 +19,8 @@
         "education": [
           "Harvard Business School",
           "Tufts University",
-          "Harvard University",
-          "Browning School"
+          "Browning School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -85,14 +85,14 @@
             "end": "2019-01-01"
           },
           {
-            "company": "Alto Pharmacy",
-            "start": "2022-09-01",
-            "end": null
-          },
-          {
             "company": "Amazon",
             "start": "2019-01-01",
             "end": "2022-01-01"
+          },
+          {
+            "company": "Alto Pharmacy",
+            "start": "2022-09-01",
+            "end": null
           }
         ],
         "positions": [
@@ -118,8 +118,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alex%20Gorsky%20at%20World%20Economic%20Forum.jpg",
         "occupations": [
           "business executive",
-          "merchant",
-          "entrepreneur"
+          "entrepreneur",
+          "merchant"
         ],
         "education": [
           "The Wharton School",
@@ -200,9 +200,9 @@
         "education": [
           "Case Western Reserve University",
           "Georgetown University Law Center",
-          "Weatherhead School of Management",
           "Emory University",
-          "Georgetown University"
+          "Georgetown University",
+          "Weatherhead School of Management"
         ],
         "employers": [],
         "positions": [
@@ -240,9 +240,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Riverview High School",
           "Columbia Business School",
-          "Florida State University"
+          "Florida State University",
+          "Riverview High School"
         ],
         "employers": [
           {
@@ -323,11 +323,6 @@
         ],
         "employers": [
           {
-            "company": "General Dynamics",
-            "start": "2001-05-01",
-            "end": null
-          },
-          {
             "company": "United States Department of Defense",
             "start": "1997-01-01",
             "end": "2001-01-01"
@@ -335,6 +330,11 @@
           {
             "company": "Central Intelligence Agency",
             "start": null,
+            "end": null
+          },
+          {
+            "company": "General Dynamics",
+            "start": "2001-05-01",
             "end": null
           }
         ],
@@ -366,13 +366,13 @@
         "birthPlace": "Birmingham",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20burke%20comcast%20coo.jpg",
         "occupations": [
-          "businessperson",
-          "chief executive officer"
+          "chief executive officer",
+          "businessperson"
         ],
         "education": [
+          "Colgate University",
           "Harvard University",
-          "Harvard Business School",
-          "Colgate University"
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -414,8 +414,8 @@
         "education": [
           "Harvard Business School",
           "Tufts University",
-          "Harvard University",
-          "Browning School"
+          "Browning School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -575,8 +575,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "University of Michigan"
+          "University of Michigan",
+          "Stanford University"
         ],
         "employers": [],
         "positions": [

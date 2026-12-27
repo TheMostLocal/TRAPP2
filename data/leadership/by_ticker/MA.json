@@ -1,6 +1,6 @@
 {
   "ticker": "MA",
-  "fetchedAt": "2026-12-20T12:30:25.001633Z",
+  "fetchedAt": "2026-12-27T13:36:12.057889Z",
   "people": [
     {
       "qid": "Q115735747",
@@ -117,8 +117,8 @@
         ],
         "education": [
           "Harvard Law School",
-          "Harvard Business School",
-          "Princeton University"
+          "Princeton University",
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -286,8 +286,8 @@
           "teacher"
         ],
         "education": [
-          "Stanford University",
-          "Yale University"
+          "Yale University",
+          "Stanford University"
         ],
         "employers": [
           {
@@ -437,9 +437,9 @@
         ],
         "education": [
           "Columbia University",
-          "Harvard Law School",
           "Marsha Stern Talmudical Academy",
-          "Columbia College"
+          "Columbia College",
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": [

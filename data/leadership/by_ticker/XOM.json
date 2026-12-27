@@ -1,6 +1,6 @@
 {
   "ticker": "XOM",
-  "fetchedAt": "2026-12-20T12:30:25.037083Z",
+  "fetchedAt": "2026-12-27T13:36:12.090672Z",
   "people": [
     {
       "qid": "Q28018191",
@@ -59,8 +59,8 @@
           "businessperson"
         ],
         "education": [
-          "Clark University",
           "Georgetown University",
+          "Clark University",
           "Harvard Business School",
           "Harvard University"
         ],
@@ -100,8 +100,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20C.%20Frazier.jpg",
         "occupations": [
           "business executive",
-          "businessperson",
-          "lawyer"
+          "lawyer",
+          "businessperson"
         ],
         "education": [
           "Northeast High School",
@@ -149,8 +149,8 @@
         "birthPlace": "Dallas",
         "image": null,
         "occupations": [
-          "lawyer",
-          "businessperson"
+          "businessperson",
+          "lawyer"
         ],
         "education": [
           "Southern Methodist University",

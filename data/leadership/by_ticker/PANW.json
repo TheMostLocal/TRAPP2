@@ -1,6 +1,6 @@
 {
   "ticker": "PANW",
-  "fetchedAt": "2026-12-20T12:30:25.013578Z",
+  "fetchedAt": "2026-12-27T13:36:12.068382Z",
   "people": [
     {
       "qid": "Q7034852",
@@ -55,8 +55,8 @@
         "birthPlace": "Rehovot",
         "image": null,
         "occupations": [
-          "industrialist",
-          "entrepreneur"
+          "entrepreneur",
+          "industrialist"
         ],
         "education": [
           "Tel Aviv University"

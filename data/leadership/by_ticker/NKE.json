@@ -1,6 +1,6 @@
 {
   "ticker": "NKE",
-  "fetchedAt": "2026-12-20T12:30:25.010104Z",
+  "fetchedAt": "2026-12-27T13:36:12.065072Z",
   "people": [
     {
       "qid": "Q130612644",
@@ -60,9 +60,9 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philknightfootball.jpg",
         "occupations": [
-          "writer",
-          "philanthropist",
           "entrepreneur",
+          "philanthropist",
+          "writer",
           "businessperson"
         ],
         "education": [
@@ -137,8 +137,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "venture capitalist"
+          "venture capitalist",
+          "businessperson"
         ],
         "education": [
           "University of Montana"
@@ -200,11 +200,11 @@
         "birthPlace": "Hillsboro",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Travis%20Knight%20%2830000495292%29.jpg",
         "occupations": [
+          "film director",
           "rapper",
-          "chief executive officer",
-          "animator",
           "film producer",
-          "film director"
+          "chief executive officer",
+          "animator"
         ],
         "education": [
           "Jesuit High School",
@@ -285,9 +285,9 @@
           "entrepreneur"
         ],
         "education": [
-          "Stanford Graduate School of Business",
           "Dartmouth College",
-          "Stanford University"
+          "Stanford University",
+          "Stanford Graduate School of Business"
         ],
         "employers": [
           {
@@ -359,9 +359,9 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Philknightfootball.jpg",
         "occupations": [
-          "writer",
-          "philanthropist",
           "entrepreneur",
+          "philanthropist",
+          "writer",
           "businessperson"
         ],
         "education": [

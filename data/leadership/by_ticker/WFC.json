@@ -1,6 +1,6 @@
 {
   "ticker": "WFC",
-  "fetchedAt": "2026-12-20T12:30:25.035253Z",
+  "fetchedAt": "2026-12-27T13:36:12.088984Z",
   "people": [
     {
       "qid": "Q18386868",
@@ -40,8 +40,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Pennsylvania",
-          "The Wharton School"
+          "The Wharton School",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -84,8 +84,8 @@
           "businessperson"
         ],
         "education": [
-          "Franklin & Marshall College",
-          "New York University"
+          "New York University",
+          "Franklin & Marshall College"
         ],
         "employers": [
           {

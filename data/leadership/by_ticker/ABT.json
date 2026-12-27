@@ -1,6 +1,6 @@
 {
   "ticker": "ABT",
-  "fetchedAt": "2026-12-20T12:30:24.958535Z",
+  "fetchedAt": "2026-12-27T13:36:12.016798Z",
   "people": [
     {
       "qid": "Q95569597",
@@ -385,11 +385,11 @@
           "military officer"
         ],
         "education": [
+          "National Defense University",
+          "Virginia Military Institute",
           "Syracuse University",
           "George Washington University",
           "Air University",
-          "National Defense University",
-          "Virginia Military Institute",
           "Hampton High School",
           "Embry\u2013Riddle Aeronautical University"
         ],

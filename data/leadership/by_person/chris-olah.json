@@ -6,8 +6,8 @@
   "image": null,
   "occupations": [
     "programmer",
-    "researcher",
-    "mathematician"
+    "mathematician",
+    "researcher"
   ],
   "education": [],
   "employers": [
@@ -17,12 +17,12 @@
       "end": null
     },
     {
-      "company": "Google",
+      "company": "Anthropic",
       "start": null,
       "end": null
     },
     {
-      "company": "Anthropic",
+      "company": "Google",
       "start": null,
       "end": null
     }

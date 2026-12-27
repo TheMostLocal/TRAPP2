@@ -1,6 +1,6 @@
 {
   "ticker": "COIN",
-  "fetchedAt": "2026-12-20T12:30:24.973950Z",
+  "fetchedAt": "2026-12-27T13:36:12.031297Z",
   "people": [
     {
       "qid": "Q64705310",
@@ -14,11 +14,10 @@
         "birthPlace": "San Jose",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Armstrong%20-%20TechCrunch%20Disrupt%202018%2001.jpg",
         "occupations": [
-          "businessperson",
           "business executive",
           "software engineer",
-          "chief executive officer",
-          "software engineer"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Bellarmine College Preparatory"
@@ -45,11 +44,10 @@
         "birthPlace": "San Jose",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Brian%20Armstrong%20-%20TechCrunch%20Disrupt%202018%2001.jpg",
         "occupations": [
-          "businessperson",
           "business executive",
           "software engineer",
-          "chief executive officer",
-          "software engineer"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Bellarmine College Preparatory"

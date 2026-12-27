@@ -1,6 +1,6 @@
 {
   "ticker": "F",
-  "fetchedAt": "2026-12-20T12:30:24.985585Z",
+  "fetchedAt": "2026-12-27T13:36:12.042574Z",
   "people": [
     {
       "qid": "Q18921712",
@@ -14,8 +14,8 @@
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "business executive",
-          "businessperson"
+          "businessperson",
+          "business executive"
         ],
         "education": [
           "University of California, Los Angeles",
@@ -50,8 +50,8 @@
         "birthPlace": "Detroit",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Ford%202011.jpg",
         "occupations": [
-          "taekwondo athlete",
           "business executive",
+          "taekwondo athlete",
           "entrepreneur"
         ],
         "education": [
@@ -243,8 +243,8 @@
         "birthPlace": "Argentina",
         "image": null,
         "occupations": [
-          "business executive",
-          "businessperson"
+          "businessperson",
+          "business executive"
         ],
         "education": [
           "University of California, Los Angeles",
@@ -344,8 +344,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Princeton University",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [],
@@ -367,13 +367,12 @@
           "business executive"
         ],
         "education": [
-          "Harvard College",
           "Yale School of Management",
           "Hotchkiss School",
           "Yale Law School",
           "Harvard College",
-          "Harvard University",
-          "University of Oxford"
+          "University of Oxford",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -439,8 +438,8 @@
         "birthPlace": "Detroit",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Bill%20Ford%202011.jpg",
         "occupations": [
-          "taekwondo athlete",
           "business executive",
+          "taekwondo athlete",
           "entrepreneur"
         ],
         "education": [
@@ -487,15 +486,15 @@
         "occupations": [
           "missionary",
           "diplomat",
-          "governor",
           "politician",
+          "governor",
           "ambassador"
         ],
         "education": [
-          "Highland High School",
-          "The Wharton School",
           "National Taiwan Normal University",
-          "University of Utah"
+          "University of Utah",
+          "Highland High School",
+          "The Wharton School"
         ],
         "employers": [],
         "positions": [
