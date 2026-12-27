@@ -5,9 +5,9 @@
   "birthPlace": "Cold Spring Harbor",
   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Meg%20Whitman%2C%20U.S.%20Ambassador.jpg",
   "occupations": [
+    "entrepreneur",
     "business executive",
-    "politician",
-    "entrepreneur"
+    "politician"
   ],
   "education": [
     "Cold Spring Harbor Jr./Sr. High School",
@@ -22,16 +22,6 @@
     },
     {
       "company": "Bain & Company",
-      "start": null,
-      "end": null
-    },
-    {
-      "company": "eBay",
-      "start": "1998-01-01",
-      "end": "2008-01-01"
-    },
-    {
-      "company": "The Walt Disney Company",
       "start": null,
       "end": null
     },
@@ -51,7 +41,12 @@
       "end": null
     },
     {
-      "company": "Quibi",
+      "company": "eBay",
+      "start": "1998-01-01",
+      "end": "2008-01-01"
+    },
+    {
+      "company": "The Walt Disney Company",
       "start": null,
       "end": null
     },
@@ -63,6 +58,12 @@
   ],
   "positions": [
     {
+      "title": "general manager",
+      "company": null,
+      "start": "1997-01-01",
+      "end": null
+    },
+    {
       "title": "chief executive officer",
       "company": null,
       "start": "1995-01-01",
@@ -72,12 +73,6 @@
       "title": "consultant",
       "company": null,
       "start": null,
-      "end": null
-    },
-    {
-      "title": "general manager",
-      "company": null,
-      "start": "1997-01-01",
       "end": null
     },
     {

@@ -11,19 +11,19 @@
     "lawyer"
   ],
   "education": [
+    "Harvard Law School",
     "University of Oxford",
     "Harvard Business School",
-    "Harvard Law School",
     "King's College, Lagos"
   ],
   "employers": [
     {
-      "company": "Credit Suisse First Boston",
+      "company": "Harvard University",
       "start": null,
       "end": null
     },
     {
-      "company": "Harvard University",
+      "company": "Credit Suisse First Boston",
       "start": null,
       "end": null
     }

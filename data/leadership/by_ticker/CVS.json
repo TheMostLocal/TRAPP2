@@ -1,6 +1,6 @@
 {
   "ticker": "CVS",
-  "fetchedAt": "2026-12-20T12:30:24.977777Z",
+  "fetchedAt": "2026-12-27T13:01:20.387663Z",
   "people": [
     {
       "qid": "Q130783979",
@@ -46,8 +46,8 @@
           "businessperson"
         ],
         "education": [
-          "Boston University",
-          "Boston College"
+          "Boston College",
+          "Boston University"
         ],
         "employers": [
           {
@@ -241,8 +241,8 @@
           "businessperson"
         ],
         "education": [
-          "Boston University",
-          "Boston College"
+          "Boston College",
+          "Boston University"
         ],
         "employers": [
           {
@@ -469,8 +469,8 @@
         "birthPlace": "Brooklyn",
         "image": null,
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Quinnipiac University"

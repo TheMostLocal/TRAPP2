@@ -1,6 +1,6 @@
 {
   "ticker": "AIG",
-  "fetchedAt": "2026-12-20T12:30:24.961002Z",
+  "fetchedAt": "2026-12-27T13:01:20.371754Z",
   "people": [
     {
       "qid": "Q20687650",
@@ -215,8 +215,8 @@
           "businessperson"
         ],
         "education": [
-          "Occidental College",
           "Harvard Business School",
+          "Occidental College",
           "Harvard University"
         ],
         "employers": [],

@@ -1,6 +1,6 @@
 {
   "ticker": "CVX",
-  "fetchedAt": "2026-12-20T12:30:24.978365Z",
+  "fetchedAt": "2026-12-27T13:01:20.388190Z",
   "people": [
     {
       "qid": "Q48562446",
@@ -14,8 +14,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "University of Colorado",
@@ -67,9 +67,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Michigan Law School",
           "University of Michigan",
-          "Wesleyan University",
-          "University of Michigan Law School"
+          "Wesleyan University"
         ],
         "employers": [],
         "positions": []
@@ -90,8 +90,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Harvard Law School",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": []
@@ -112,8 +112,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Georgia Tech",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -146,10 +146,10 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Columbia University",
           "Columbia Business School",
-          "University of Alabama"
+          "University of Alabama",
+          "Harvard Business School",
+          "Columbia University"
         ],
         "employers": [
           {
@@ -202,22 +202,17 @@
         ],
         "employers": [
           {
-            "company": "Massachusetts Institute of Technology",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Imperial College London",
             "start": null,
             "end": null
           },
           {
-            "company": "Massachusetts Institute of Technology",
+            "company": "Stanford University",
             "start": null,
             "end": null
           },
           {
-            "company": "Stanford University",
+            "company": "Massachusetts Institute of Technology",
             "start": null,
             "end": null
           }
@@ -269,8 +264,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "chief executive officer",
-          "engineer"
+          "engineer",
+          "chief executive officer"
         ],
         "education": [
           "University of Colorado",
@@ -367,11 +362,6 @@
         ],
         "employers": [
           {
-            "company": "Apple Inc.",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "The Aerospace Corporation",
             "start": "1979-01-01",
             "end": "2016-01-01"
@@ -410,8 +400,8 @@
           "St Antony's College",
           "American University",
           "John F. Kennedy School of Government",
-          "University of Oxford",
-          "Harvard University"
+          "Harvard University",
+          "University of Oxford"
         ],
         "employers": [
           {

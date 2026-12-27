@@ -1,6 +1,6 @@
 {
   "ticker": "BX",
-  "fetchedAt": "2026-12-20T12:30:24.969605Z",
+  "fetchedAt": "2026-12-27T13:01:20.380037Z",
   "people": [
     {
       "qid": "Q552465",
@@ -22,11 +22,11 @@
           "entrepreneur"
         ],
         "education": [
-          "Yale University",
           "Davenport College",
           "Abington Senior High School",
           "Yale College",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Yale University"
         ],
         "employers": [
           {
@@ -65,11 +65,11 @@
           "entrepreneur"
         ],
         "education": [
-          "Yale University",
           "Davenport College",
           "Abington Senior High School",
           "Yale College",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Yale University"
         ],
         "employers": [
           {

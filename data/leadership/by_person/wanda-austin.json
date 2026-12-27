@@ -17,11 +17,6 @@
   ],
   "employers": [
     {
-      "company": "Apple Inc.",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "The Aerospace Corporation",
       "start": "1979-01-01",
       "end": "2016-01-01"

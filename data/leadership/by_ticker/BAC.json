@@ -1,6 +1,6 @@
 {
   "ticker": "BAC",
-  "fetchedAt": "2026-12-20T12:30:24.967758Z",
+  "fetchedAt": "2026-12-27T13:01:20.378193Z",
   "people": [
     {
       "qid": "Q912811",
@@ -18,10 +18,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame",
-          "Brown University"
+          "University of Notre Dame"
         ],
         "employers": [
           {
@@ -64,8 +64,8 @@
         "birthPlace": "New Orleans",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Keynote%20%2826689303657%29.jpg",
         "occupations": [
-          "chief executive officer",
           "businessperson",
+          "chief executive officer",
           "entrepreneur"
         ],
         "education": [
@@ -311,9 +311,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Booth School of Business",
           "University of Chicago",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Booth School of Business"
         ],
         "employers": [
           {
@@ -383,8 +383,8 @@
           "astronomer"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Brown University"
+          "Brown University",
+          "University of Pennsylvania"
         ],
         "employers": [
           {
@@ -413,8 +413,8 @@
         "birthPlace": "Los Angeles",
         "image": null,
         "occupations": [
-          "newspaper editor",
-          "editor"
+          "editor",
+          "newspaper editor"
         ],
         "education": [
           "City College of San Francisco",
@@ -447,10 +447,10 @@
           "chief executive officer"
         ],
         "education": [
+          "Brown University",
           "Notre Dame Law School",
           "Marietta High School",
-          "University of Notre Dame",
-          "Brown University"
+          "University of Notre Dame"
         ],
         "employers": [
           {

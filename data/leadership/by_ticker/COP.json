@@ -1,6 +1,6 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-20T12:30:24.974335Z",
+  "fetchedAt": "2026-12-27T13:01:20.384486Z",
   "people": [
     {
       "qid": "Q7384237",
@@ -14,8 +14,8 @@
         "birthPlace": "Blytheville",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ConocoPhillips%20CEO%20Ryan%20Lance%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Montana Technological University",
@@ -219,8 +219,8 @@
         "birthPlace": "Blytheville",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ConocoPhillips%20CEO%20Ryan%20Lance%20%28cropped%29.jpg",
         "occupations": [
-          "businessperson",
-          "entrepreneur"
+          "entrepreneur",
+          "businessperson"
         ],
         "education": [
           "Montana Technological University",
@@ -242,13 +242,13 @@
         "birthPlace": null,
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Jody%20Freeman%20at%20Metcalf%20Institute.jpg",
         "occupations": [
-          "jurist",
-          "lawyer"
+          "lawyer",
+          "jurist"
         ],
         "education": [
           "University of Toronto",
-          "Harvard Law School",
-          "Stanford University"
+          "Stanford University",
+          "Harvard Law School"
         ],
         "employers": [
           {
@@ -289,9 +289,9 @@
         "birthPlace": "Pinehurst",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/ADM%20William%20H.%20McRaven%202012.jpg",
         "occupations": [
-          "admiral",
           "university teacher",
           "author",
+          "admiral",
           "military officer"
         ],
         "education": [
@@ -302,14 +302,14 @@
         ],
         "employers": [
           {
-            "company": "United States Navy",
-            "start": "1977-01-01",
-            "end": "2014-01-01"
-          },
-          {
             "company": "University of Texas System",
             "start": "2015-01-01",
             "end": "2018-01-01"
+          },
+          {
+            "company": "United States Navy",
+            "start": "1977-01-01",
+            "end": "2014-01-01"
           }
         ],
         "positions": []

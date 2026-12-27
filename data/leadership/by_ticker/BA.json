@@ -1,6 +1,6 @@
 {
   "ticker": "BA",
-  "fetchedAt": "2026-12-20T12:30:24.967013Z",
+  "fetchedAt": "2026-12-27T13:01:20.377487Z",
   "people": [
     {
       "qid": "Q104862847",
@@ -131,8 +131,8 @@
         "image": null,
         "occupations": [
           "cricketer",
-          "merchant",
           "businessperson",
+          "merchant",
           "engineer"
         ],
         "education": [
@@ -177,8 +177,8 @@
         "birthPlace": "Dublin",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Willie%20Walsh%20%28cropped%29.jpg",
         "occupations": [
-          "literary scholar",
           "entrepreneur",
+          "literary scholar",
           "businessperson"
         ],
         "education": [
@@ -242,10 +242,10 @@
         "birthPlace": "Troon",
         "image": null,
         "occupations": [
-          "manager",
           "university teacher",
-          "politician",
-          "economist"
+          "manager",
+          "economist",
+          "politician"
         ],
         "education": [
           "University of Glasgow",
@@ -304,8 +304,8 @@
         "birthPlace": "Brentwood",
         "image": null,
         "occupations": [
-          "politician",
-          "farmer"
+          "farmer",
+          "politician"
         ],
         "education": [],
         "employers": [],
