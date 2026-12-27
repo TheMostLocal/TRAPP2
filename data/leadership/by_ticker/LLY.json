@@ -219,9 +219,9 @@
             "end": "2007-01-01"
           },
           {
-            "company": "University of Chicago",
-            "start": "2017-01-01",
-            "end": null
+            "company": "Council of Economic Advisers",
+            "start": "2005-01-01",
+            "end": "2007-01-01"
           },
           {
             "company": "Dartmouth College",
@@ -309,6 +309,7 @@
           "businessperson"
         ],
         "education": [
+          "Princeton University",
           "Harvard Law School",
           "Princeton University",
           "Harvard Business School"
@@ -493,8 +494,8 @@
         "birthPlace": "New York City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/William%20G.%20Kaelin%20Jr.%20UNIST%20CGI%202019.jpg",
         "occupations": [
-          "oncologist",
           "researcher",
+          "oncologist",
           "university teacher"
         ],
         "education": [

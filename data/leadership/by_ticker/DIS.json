@@ -61,8 +61,8 @@
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
-          "businessperson",
-          "manager"
+          "manager",
+          "businessperson"
         ],
         "education": [
           "Joseph M. Katz Graduate School of Business",
@@ -120,6 +120,7 @@
           "Princeton School of Public and International Affairs",
           "St Antony's College",
           "Harvard Law School",
+          "University of Oxford",
           "The Branson School",
           "University of Oxford",
           "Princeton University"
@@ -391,8 +392,8 @@
         "birthPlace": "Pittsburgh",
         "image": null,
         "occupations": [
-          "businessperson",
-          "manager"
+          "manager",
+          "businessperson"
         ],
         "education": [
           "Joseph M. Katz Graduate School of Business",

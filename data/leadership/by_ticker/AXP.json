@@ -286,12 +286,12 @@
         "birthPlace": "Cedar City",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mike%20Leavitt.jpg",
         "occupations": [
-          "elector",
           "blogger",
+          "governor",
           "public figure",
           "politician",
-          "economist",
-          "governor"
+          "elector",
+          "economist"
         ],
         "education": [
           "Cedar High School",
@@ -440,13 +440,13 @@
         "birthPlace": "Brooklyn",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Leonsis%20headshot%202013.jpg",
         "occupations": [
-          "journalist",
-          "inventor"
+          "inventor",
+          "journalist"
         ],
         "education": [
+          "Lowell High School",
           "Brooklyn Technical High School",
-          "Georgetown University",
-          "Lowell High School"
+          "Georgetown University"
         ],
         "employers": [],
         "positions": []

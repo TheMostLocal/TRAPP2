@@ -10,7 +10,7 @@
     "banker",
     "entrepreneur",
     "computer scientist",
-    "writer"
+    "entrepreneur"
   ],
   "education": [
     "Stanford Law School",
@@ -39,7 +39,6 @@
     }
   ],
   "currentTickers": [
-    "META",
     "PLTR",
     "PLTR"
   ]

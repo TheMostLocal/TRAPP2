@@ -50,8 +50,8 @@
         "birthPlace": "Robesonia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Gelsinger.jpg",
         "occupations": [
-          "engineer",
-          "chief executive officer"
+          "chief executive officer",
+          "engineer"
         ],
         "education": [
           "Lincoln Group of Schools",
@@ -159,6 +159,9 @@
           "professor",
           "computer scientist",
           "engineer",
+          "computer scientist",
+          "professor",
+          "entrepreneur",
           "scientist",
           "writer"
         ],
@@ -168,6 +171,11 @@
         ],
         "employers": [
           {
+            "company": "Fairchild Semiconductor",
+            "start": null,
+            "end": "1968-01-01"
+          },
+          {
             "company": "Intel",
             "start": "1968-01-01",
             "end": "2004-01-01"
@@ -176,11 +184,6 @@
             "company": "Stanford University",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Fairchild Semiconductor",
-            "start": null,
-            "end": "1968-01-01"
           }
         ],
         "positions": [
@@ -348,8 +351,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "University of California, Los Angeles"
@@ -528,13 +531,14 @@
         "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Risa%20Lavizzo-Mourey%20at%20the%20World%20Economic%20Forum.jpg",
         "occupations": [
-          "administrator",
-          "physician"
+          "physician",
+          "administrator"
         ],
         "education": [
           "Stony Brook University",
           "The Bush School",
           "The Wharton School",
+          "University of Pennsylvania",
           "Harvard Medical School",
           "University of Pennsylvania",
           "Harvard University"
@@ -590,8 +594,8 @@
         "birthPlace": "Robesonia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pat%20Gelsinger.jpg",
         "occupations": [
-          "engineer",
-          "chief executive officer"
+          "chief executive officer",
+          "engineer"
         ],
         "education": [
           "Lincoln Group of Schools",
@@ -628,9 +632,9 @@
           "entrepreneur"
         ],
         "education": [
+          "Stanford University",
           "Strongsville High School",
-          "University of Cincinnati",
-          "Stanford University"
+          "University of Cincinnati"
         ],
         "employers": [],
         "positions": []
@@ -652,6 +656,9 @@
           "professor",
           "computer scientist",
           "engineer",
+          "computer scientist",
+          "professor",
+          "entrepreneur",
           "scientist",
           "writer"
         ],
@@ -661,6 +668,11 @@
         ],
         "employers": [
           {
+            "company": "Fairchild Semiconductor",
+            "start": null,
+            "end": "1968-01-01"
+          },
+          {
             "company": "Intel",
             "start": "1968-01-01",
             "end": "2004-01-01"
@@ -669,11 +681,6 @@
             "company": "Stanford University",
             "start": null,
             "end": null
-          },
-          {
-            "company": "Fairchild Semiconductor",
-            "start": null,
-            "end": "1968-01-01"
           }
         ],
         "positions": [

@@ -124,8 +124,8 @@
           "businessperson"
         ],
         "education": [
-          "Columbia University",
-          "Williams College"
+          "Williams College",
+          "Columbia University"
         ],
         "employers": [],
         "positions": []
@@ -210,8 +210,8 @@
           "lawyer"
         ],
         "education": [
-          "University of Pennsylvania",
-          "Yale University"
+          "Yale University",
+          "University of Pennsylvania"
         ],
         "employers": [],
         "positions": []
@@ -253,9 +253,9 @@
           "entrepreneur"
         ],
         "education": [
+          "University of Johannesburg",
           "University of South Africa",
-          "University of the Witwatersrand",
-          "University of Johannesburg"
+          "University of the Witwatersrand"
         ],
         "employers": [
           {
@@ -279,8 +279,8 @@
         "birthPlace": "United States",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Schnitzer.png",
         "occupations": [
-          "chairperson",
-          "lawyer"
+          "lawyer",
+          "chairperson"
         ],
         "education": [
           "The Wharton School",

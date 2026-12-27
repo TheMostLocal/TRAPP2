@@ -9,6 +9,9 @@
     "professor",
     "computer scientist",
     "engineer",
+    "computer scientist",
+    "professor",
+    "entrepreneur",
     "scientist",
     "writer"
   ],
@@ -18,6 +21,11 @@
   ],
   "employers": [
     {
+      "company": "Fairchild Semiconductor",
+      "start": null,
+      "end": "1968-01-01"
+    },
+    {
       "company": "Intel",
       "start": "1968-01-01",
       "end": "2004-01-01"
@@ -26,11 +34,6 @@
       "company": "Stanford University",
       "start": null,
       "end": null
-    },
-    {
-      "company": "Fairchild Semiconductor",
-      "start": null,
-      "end": "1968-01-01"
     }
   ],
   "positions": [

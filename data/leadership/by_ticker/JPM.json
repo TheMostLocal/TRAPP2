@@ -34,17 +34,17 @@
             "end": "1985-01-01"
           },
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           }
@@ -74,11 +74,16 @@
           "engineer"
         ],
         "education": [
+          "Indiana University",
           "Northwestern University",
-          "Rensselaer Polytechnic Institute",
-          "Indiana University"
+          "Rensselaer Polytechnic Institute"
         ],
         "employers": [
+          {
+            "company": "Amazon",
+            "start": "2019-01-01",
+            "end": "2022-01-01"
+          },
           {
             "company": "General Motors",
             "start": "1994-01-01",
@@ -194,8 +199,8 @@
         "birthPlace": "Scranton",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Mark%20Weinberger%20at%20the%20EY%20World%20Entrepreneur%20of%20the%20Year%202016.png",
         "occupations": [
-          "entrepreneur",
-          "politician"
+          "politician",
+          "entrepreneur"
         ],
         "education": [
           "Case Western Reserve University",
@@ -429,17 +434,17 @@
             "end": "1985-01-01"
           },
           {
-            "company": "Goldman Sachs",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "JPMorgan Chase",
             "start": "2004-07-01",
             "end": null
           },
           {
             "company": "Boston Consulting Group",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Goldman Sachs",
             "start": null,
             "end": null
           }

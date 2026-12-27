@@ -17,8 +17,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard Business School",
           "Scarsdale High School",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -119,8 +119,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard Business School",
           "Scarsdale High School",
+          "Harvard Business School",
           "Harvard University"
         ],
         "employers": [
@@ -337,12 +337,13 @@
           "computer scientist",
           "academic",
           "university teacher",
+          "computer scientist",
           "executive",
           "dean"
         ],
         "education": [
-          "University of Michigan",
-          "Massachusetts Institute of Technology"
+          "Massachusetts Institute of Technology",
+          "University of Michigan"
         ],
         "employers": [
           {

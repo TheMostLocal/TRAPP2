@@ -56,7 +56,9 @@
           "University of Wisconsin\u2013Madison",
           "Wisconsin School of Business",
           "Wauwatosa East High School",
-          "Stanford Graduate School of Business"
+          "Stanford Graduate School of Business",
+          "Stanford University",
+          "University of Wisconsin\u2013Madison"
         ],
         "employers": [
           {
@@ -322,7 +324,7 @@
         "qid": "Q18207172",
         "name": "Lisa Su",
         "dateOfBirth": "1969-11-07",
-        "birthPlace": "Tainan",
+        "birthPlace": "Tainan County",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/SXSW-2024-alih-OB7A0861-Lisa%20Su.jpg",
         "occupations": [
           "electrical engineer",
@@ -351,6 +353,11 @@
           {
             "company": "IBM Research",
             "start": "1995-01-01",
+            "end": null
+          },
+          {
+            "company": "AMD",
+            "start": "2012-01-01",
             "end": null
           }
         ],

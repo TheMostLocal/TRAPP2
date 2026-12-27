@@ -134,11 +134,16 @@
           "businessperson"
         ],
         "education": [
-          "University of Sydney",
           "Georges River College",
-          "University of New South Wales"
+          "University of New South Wales",
+          "University of Sydney"
         ],
         "employers": [
+          {
+            "company": "Sun Microsystems",
+            "start": "1996-01-01",
+            "end": "2007-08-01"
+          },
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
@@ -173,11 +178,6 @@
             "company": "ABB Group",
             "start": "2016-04-01",
             "end": "2017-04-01"
-          },
-          {
-            "company": "Sun Microsystems",
-            "start": "1996-01-01",
-            "end": "2007-08-01"
           }
         ],
         "positions": [
@@ -397,11 +397,16 @@
           "businessperson"
         ],
         "education": [
-          "University of Sydney",
           "Georges River College",
-          "University of New South Wales"
+          "University of New South Wales",
+          "University of Sydney"
         ],
         "employers": [
+          {
+            "company": "Sun Microsystems",
+            "start": "1996-01-01",
+            "end": "2007-08-01"
+          },
           {
             "company": "Toyota Australia",
             "start": "1989-01-01",
@@ -436,11 +441,6 @@
             "company": "ABB Group",
             "start": "2016-04-01",
             "end": "2017-04-01"
-          },
-          {
-            "company": "Sun Microsystems",
-            "start": "1996-01-01",
-            "end": "2007-08-01"
           }
         ],
         "positions": [
@@ -646,6 +646,7 @@
         "birthPlace": "The Bronx",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Larry%20Ellison%20picture.png",
         "occupations": [
+          "entrepreneur",
           "aircraft pilot",
           "entrepreneur",
           "businessperson",
@@ -709,13 +710,13 @@
         "birthPlace": "Wimbledon",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/James%20Murdoch%202008-%20NRKbeta%20%28cropped%29.jpg",
         "occupations": [
+          "businessperson",
           "karateka",
-          "publisher",
-          "businessperson"
+          "publisher"
         ],
         "education": [
-          "Horace Mann School",
-          "Harvard University"
+          "Harvard University",
+          "Horace Mann School"
         ],
         "employers": [],
         "positions": [

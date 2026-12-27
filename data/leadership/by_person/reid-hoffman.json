@@ -10,6 +10,7 @@
     "financier",
     "investor",
     "entrepreneur",
+    "investor",
     "businessperson",
     "writer"
   ],
@@ -20,17 +21,17 @@
   ],
   "employers": [
     {
-      "company": "PayPal",
-      "start": null,
-      "end": null
-    },
-    {
       "company": "Chaosium",
       "start": null,
       "end": null
     },
     {
       "company": "LinkedIn Corporation",
+      "start": null,
+      "end": null
+    },
+    {
+      "company": "PayPal",
       "start": null,
       "end": null
     }

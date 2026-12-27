@@ -11,7 +11,7 @@
         "qid": "Q19661212",
         "name": "Ted Sarandos",
         "dateOfBirth": "1964-07-30",
-        "birthPlace": "Long Branch",
+        "birthPlace": "Phoenix",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
           "chief content officer",
@@ -95,9 +95,9 @@
           "chief executive officer"
         ],
         "education": [
+          "Lyc\u00e9e Kl\u00e9ber",
           "HEC Paris",
-          "Prytan\u00e9e National Militaire",
-          "Lyc\u00e9e Kl\u00e9ber"
+          "Prytan\u00e9e National Militaire"
         ],
         "employers": [
           {
@@ -150,8 +150,8 @@
         "birthPlace": "Kingston",
         "image": null,
         "occupations": [
-          "businessperson",
-          "general director"
+          "general director",
+          "businessperson"
         ],
         "education": [
           "Harvard Graduate School of Education",
@@ -185,10 +185,10 @@
         "birthPlace": "Bonn",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/D%C3%B6pfner-Mathias%20%28cropped%29.jpg",
         "occupations": [
+          "supervisory board member",
           "musicologist",
           "lobbyist",
           "chairperson of the executive board",
-          "supervisory board member",
           "journalist",
           "businessperson",
           "editor-in-chief"
@@ -207,7 +207,7 @@
         "qid": "Q19661212",
         "name": "Ted Sarandos",
         "dateOfBirth": "1964-07-30",
-        "birthPlace": "Long Branch",
+        "birthPlace": "Phoenix",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ted%20Sarandos%20at%20TAFFF%202026-4.jpg",
         "occupations": [
           "chief content officer",

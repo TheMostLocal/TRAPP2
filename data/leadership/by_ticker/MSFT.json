@@ -14,11 +14,11 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MS-Exec-Nadella-Satya-2017-08-31-22%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "manager",
           "electrotechnician",
-          "chief executive officer",
           "entrepreneur",
-          "computer scientist",
+          "chief executive officer",
           "engineer"
         ],
         "education": [
@@ -273,9 +273,9 @@
         "birthPlace": "Chicago",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Penny%20Pritzker%20official%20portrait.jpg",
         "occupations": [
+          "business executive",
           "entrepreneur",
-          "politician",
-          "business executive"
+          "politician"
         ],
         "education": [
           "Stanford Graduate School of Business",
@@ -310,6 +310,7 @@
           "financier",
           "investor",
           "entrepreneur",
+          "investor",
           "businessperson",
           "writer"
         ],
@@ -320,17 +321,17 @@
         ],
         "employers": [
           {
-            "company": "PayPal",
-            "start": null,
-            "end": null
-          },
-          {
             "company": "Chaosium",
             "start": null,
             "end": null
           },
           {
             "company": "LinkedIn Corporation",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "PayPal",
             "start": null,
             "end": null
           }
@@ -395,11 +396,11 @@
         "birthPlace": "Hyderabad",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MS-Exec-Nadella-Satya-2017-08-31-22%20%28cropped%29.jpg",
         "occupations": [
+          "computer scientist",
           "manager",
           "electrotechnician",
-          "chief executive officer",
           "entrepreneur",
-          "computer scientist",
+          "chief executive officer",
           "engineer"
         ],
         "education": [
@@ -443,9 +444,9 @@
         "birthPlace": "Seattle",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Paul%20G.%20Allen%20%28cropped%29.jpg",
         "occupations": [
+          "co-founder",
           "philanthropist",
           "art collector",
-          "co-founder",
           "film producer",
           "programmer",
           "musician",

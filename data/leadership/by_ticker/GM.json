@@ -182,8 +182,8 @@
           "businessperson"
         ],
         "education": [
-          "Stanford University",
-          "Brown University"
+          "Brown University",
+          "Stanford University"
         ],
         "employers": [],
         "positions": [
@@ -217,9 +217,9 @@
           "businessperson"
         ],
         "education": [
+          "Yale University",
           "Yale School of Management",
-          "Yale College",
-          "Yale University"
+          "Yale College"
         ],
         "employers": [],
         "positions": []
@@ -318,8 +318,8 @@
         "birthPlace": "Minerva",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Wilson%20official%20DoD%20photo.jpg",
         "occupations": [
-          "politician",
           "engineer",
+          "politician",
           "businessperson"
         ],
         "education": [
@@ -540,9 +540,9 @@
           "entrepreneur"
         ],
         "education": [
+          "Massachusetts Institute of Technology",
           "Poly Prep Country Day School",
-          "New York University Tandon School of Engineering",
-          "Massachusetts Institute of Technology"
+          "New York University Tandon School of Engineering"
         ],
         "employers": [],
         "positions": []

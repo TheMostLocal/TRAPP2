@@ -128,8 +128,8 @@
         "birthPlace": "Nanjing",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/TechCrunch%20Disrupt%20NY%202016%20-%20Day%203%20%2826348657713%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "businessperson"
+          "businessperson",
+          "entrepreneur"
         ],
         "education": [
           "Lynbrook High School",
@@ -164,6 +164,16 @@
           "Massachusetts Institute of Technology"
         ],
         "employers": [
+          {
+            "company": "Commodore International",
+            "start": "1992-01-01",
+            "end": "1994-01-01"
+          },
+          {
+            "company": "PepsiCo",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Broadcom",
             "start": "2006-03-01",
@@ -286,8 +296,8 @@
           "computer scientist"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "Acton-Boxborough Regional High School"
+          "Acton-Boxborough Regional High School",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": [
@@ -407,11 +417,11 @@
         "birthPlace": "Washington, D.C.",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheryl%20Sandberg%20WEF%202013%20%28crop%20by%20James%20Tamim%29.jpg",
         "occupations": [
-          "executive",
           "economist",
+          "executive",
+          "businessperson",
           "computer scientist",
-          "entrepreneur",
-          "businessperson"
+          "entrepreneur"
         ],
         "education": [
           "North Miami Beach High School",
@@ -495,6 +505,7 @@
           "venture capitalist",
           "investor",
           "inventor",
+          "investor",
           "entrepreneur",
           "engineer",
           "computer scientist"

@@ -67,9 +67,9 @@
           "businessperson"
         ],
         "education": [
+          "University of Michigan Law School",
           "University of Michigan",
-          "Wesleyan University",
-          "University of Michigan Law School"
+          "Wesleyan University"
         ],
         "employers": [],
         "positions": []
@@ -90,8 +90,8 @@
           "entrepreneur"
         ],
         "education": [
-          "Harvard Law School",
-          "Harvard University"
+          "Harvard University",
+          "Harvard Law School"
         ],
         "employers": [],
         "positions": []
@@ -400,8 +400,8 @@
           "St Antony's College",
           "American University",
           "John F. Kennedy School of Government",
-          "University of Oxford",
-          "Harvard University"
+          "Harvard University",
+          "University of Oxford"
         ],
         "employers": [
           {

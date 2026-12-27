@@ -276,6 +276,11 @@
         ],
         "employers": [
           {
+            "company": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+            "start": "1981-01-01",
+            "end": "1983-01-01"
+          },
+          {
             "company": "Bouygues Telecom",
             "start": "2001-01-01",
             "end": "2005-01-01"
@@ -315,18 +320,6 @@
           {
             "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
             "company": null,
-            "start": "1997-02-01",
-            "end": "2000-01-01"
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2012-04-27",
-            "end": null
-          },
-          {
-            "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
-            "company": null,
             "start": "2016-02-19",
             "end": "2023-02-13"
           },
@@ -341,6 +334,18 @@
             "company": null,
             "start": "2004-02-01",
             "end": "2005-10-01"
+          },
+          {
+            "title": "pr\u00e9sident-directeur g\u00e9n\u00e9ral",
+            "company": null,
+            "start": "1997-02-01",
+            "end": "2000-01-01"
+          },
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2012-04-27",
+            "end": null
           },
           {
             "title": "director general",
@@ -412,8 +417,8 @@
         "birthPlace": "Portland",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/NancyMcKinstry.jpg",
         "occupations": [
-          "business executive",
-          "businessperson"
+          "businessperson",
+          "business executive"
         ],
         "education": [
           "University of Rhode Island",
