@@ -23,19 +23,19 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1434,
-    "risk_on_melt_up": 0.012,
-    "inflation_shock": 0.0166,
-    "recession_fear": 0.0082,
-    "risk_off": 0.0813,
-    "neutral": 0.7386
+    "expansion": 0.1515,
+    "risk_on_melt_up": 0.0133,
+    "inflation_shock": 0.0155,
+    "recession_fear": 0.0072,
+    "risk_off": 0.0744,
+    "neutral": 0.7381
   },
   "drivers": [
     {
       "signal": "volatility",
-      "score": 0.77,
+      "score": 0.824,
       "confidence": 1.0,
-      "weight": 0.77,
+      "weight": 0.824,
       "direction": "bullish"
     },
     {
@@ -61,13 +61,13 @@
     },
     "liquidity": {
       "t10y2y": 0.19,
-      "hy_spread": 3.55,
-      "hy_spread_z": 1.5,
+      "hy_spread": 3.53,
+      "hy_spread_z": 1.44,
       "hyg_minus_lqd_1m": 0.0064
     },
     "volatility": {
-      "vix_level": 15.68,
-      "vix9d_over_vix": 0.7468
+      "vix_level": 14.82,
+      "vix9d_over_vix": 0.7901
     },
     "valuation": {
       "spy_pe": 22.35,
