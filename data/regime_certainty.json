@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25",
- "generatedAt": "2026-12-25T21:28:55+00:00",
+ "asOf": "2026-12-28",
+ "generatedAt": "2026-12-28T13:08:32+00:00",
  "regime": "neutral",
  "quadNowcast": null,
  "quadOfficial": null,
@@ -10,7 +10,7 @@
  "mode": "regime-agnostic",
  "components": {
   "margin": {
-   "value": 0.6,
+   "value": 0.595,
    "score": 1.0,
    "weight": 0.3
   },
@@ -48,20 +48,6 @@
   "track record 56% right over 117 judged calls (naive base rate 48%)"
  ],
  "calls": [
-  {
-   "date": "2026-09-03",
-   "regime": "risk_on_melt_up",
-   "family": "up",
-   "fwd21Pct": 0.21,
-   "correct": true
-  },
-  {
-   "date": "2026-09-04",
-   "regime": "risk_on_melt_up",
-   "family": "up",
-   "fwd21Pct": 1.16,
-   "correct": true
-  },
   {
    "date": "2026-09-07",
    "regime": "risk_on_melt_up",
@@ -607,6 +593,16 @@
   },
   {
    "date": "2026-12-25",
+   "regime": "neutral",
+   "family": "flat"
+  },
+  {
+   "date": "2026-12-26",
+   "regime": "neutral",
+   "family": "flat"
+  },
+  {
+   "date": "2026-12-28",
    "regime": "neutral",
    "family": "flat"
   }
