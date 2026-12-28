@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "regime": "neutral",
   "confidence": 0.981,
   "scores": {
@@ -9,8 +9,8 @@
     "valuation": -0.156,
     "trend": 0.043,
     "breadth": -0.091,
-    "commodity": -0.405,
-    "crypto": -0.522
+    "commodity": -0.413,
+    "crypto": -0.472
   },
   "signal_confidences": {
     "macro": 1.0,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1379,
-    "risk_on_melt_up": 0.011,
-    "inflation_shock": 0.0173,
-    "recession_fear": 0.0086,
-    "risk_off": 0.087,
-    "neutral": 0.7382
+    "expansion": 0.1433,
+    "risk_on_melt_up": 0.0121,
+    "inflation_shock": 0.0165,
+    "recession_fear": 0.0082,
+    "risk_off": 0.0813,
+    "neutral": 0.7385
   },
   "drivers": [
     {
@@ -40,9 +40,9 @@
     },
     {
       "signal": "crypto",
-      "score": -0.522,
+      "score": -0.472,
       "confidence": 1.0,
-      "weight": 0.522,
+      "weight": 0.472,
       "direction": "bearish"
     },
     {
@@ -87,19 +87,19 @@
       "n_total": 11
     },
     "commodity": {
-      "copper_60d_return": -0.1486,
+      "copper_60d_return": -0.1577,
       "oil_60d_return": -0.2163,
       "gold_oil_ratio": 45.06,
       "gold_oil_zscore": -0.701,
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.1767,
-      "btc_pct_from_50dma": -0.139,
-      "eth_30d_return": -0.0702,
+      "btc_30d_return": -0.1776,
+      "btc_pct_from_50dma": -0.1136,
+      "eth_30d_return": -0.0503,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-26T00:57:15+00:00",
+  "computed_at": "2026-12-28T08:07:53+00:00",
   "inputs_complete": true
 }
