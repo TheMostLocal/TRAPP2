@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-30",
- "generatedAt": "2026-12-30T20:11:36+00:00",
+ "generatedAt": "2026-12-30T22:21:00+00:00",
  "regime": "neutral",
  "quadNowcast": null,
  "quadOfficial": null,
@@ -10,7 +10,7 @@
  "mode": "regime-agnostic",
  "components": {
   "margin": {
-   "value": 0.649,
+   "value": 0.65,
    "score": 1.0,
    "weight": 0.3
   },
