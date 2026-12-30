@@ -27,7 +27,7 @@
     "risk_on_melt_up": 0.0066,
     "inflation_shock": 0.0216,
     "recession_fear": 0.0142,
-    "risk_off": 0.1038,
+    "risk_off": 0.1037,
     "neutral": 0.7543
   },
   "drivers": [
@@ -94,12 +94,12 @@
       "n_components": 3
     },
     "crypto": {
-      "btc_30d_return": -0.1991,
-      "btc_pct_from_50dma": -0.1186,
-      "eth_30d_return": -0.0717,
+      "btc_30d_return": -0.1989,
+      "btc_pct_from_50dma": -0.1185,
+      "eth_30d_return": -0.0716,
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-30T15:00:05+00:00",
+  "computed_at": "2026-12-30T15:15:05+00:00",
   "inputs_complete": true
 }
