@@ -28,6 +28,9 @@ concurrency:
   group: trapp2-leadership
   cancel-in-progress: false
 
+env:
+  ARCHIVE_GONE: '1'                 # z373: this job's commit has data/archive/, so it may set a dropped ticker's files aside there
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -50,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/leadership/
+          git add -A data/leadership/ data/archive/
           git diff --staged --quiet && echo "No changes" && exit 0
           git commit -m "Leadership refresh $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           for i in 1 2 3; do
