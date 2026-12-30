@@ -4,8 +4,8 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.202,
-    "liquidity": -0.03,
-    "volatility": 0.786,
+    "liquidity": -0.026,
+    "volatility": 0.778,
     "valuation": -0.134,
     "trend": -0.015,
     "breadth": -0.091,
@@ -71,7 +71,7 @@
     },
     "valuation": {
       "spy_pe": 22.2,
-      "earnings_yield": 0.045,
+      "earnings_yield": 0.0451,
       "real_10y": 0.0131,
       "fed_model_spread": 0.032
     },
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-30T16:45:05+00:00",
+  "computed_at": "2026-12-30T17:00:06+00:00",
   "inputs_complete": true
 }
