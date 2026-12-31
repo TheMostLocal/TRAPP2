@@ -6,7 +6,7 @@
     "macro": 0.077,
     "liquidity": -0.072,
     "volatility": 0.699,
-    "valuation": -0.132,
+    "valuation": -0.131,
     "trend": -0.076,
     "breadth": -0.273,
     "commodity": -0.436,
@@ -25,7 +25,7 @@
   "current_probabilities": {
     "expansion": 0.0604,
     "risk_on_melt_up": 0.0031,
-    "inflation_shock": 0.0302,
+    "inflation_shock": 0.0303,
     "recession_fear": 0.0274,
     "risk_off": 0.1423,
     "neutral": 0.7366
@@ -72,8 +72,8 @@
     "valuation": {
       "spy_pe": 22.15,
       "earnings_yield": 0.0452,
-      "real_10y": 0.0134,
-      "fed_model_spread": 0.0318
+      "real_10y": 0.0133,
+      "fed_model_spread": 0.0319
     },
     "trend": {
       "spy_price": 729.61,
