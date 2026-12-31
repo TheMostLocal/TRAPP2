@@ -26,7 +26,7 @@
     "expansion": 0.0604,
     "risk_on_melt_up": 0.0031,
     "inflation_shock": 0.0304,
-    "recession_fear": 0.0273,
+    "recession_fear": 0.0274,
     "risk_off": 0.1423,
     "neutral": 0.7365
   },
@@ -70,7 +70,7 @@
       "vix9d_over_vix": 0.8799
     },
     "valuation": {
-      "spy_pe": 22.07,
+      "spy_pe": 22.08,
       "earnings_yield": 0.0453,
       "real_10y": 0.0134,
       "fed_model_spread": 0.0319
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-31T19:15:09+00:00",
+  "computed_at": "2026-12-31T19:30:09+00:00",
   "inputs_complete": true
 }
